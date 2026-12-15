@@ -1,0 +1,1413 @@
+=== Agent #1 log started 2026-12-13-20-21-51.328 ===
+20:21:51 - Application Started | PAPER MODE | BTC 15-minute AI direction strategy | provider: OPENAI | model: GPT-6.3 Astra | Obey model: YES | AI request at 15m remaining | order size: 500 | Agent PnL limits: +4000000.0000/-20000000.0000
+20:21:51 - PAPER MODE | current-ask simulated fills | no live orders
+20:21:52 - BTC New PAPER session (KXBTC15M-26DEC132230-30, shard 2)
+20:21:52 - BTC Requesting AI analytics with 8.13 minutes remaining
+20:21:52 - BTC Requesting OPENAI analysis and credit charge
+20:21:58 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=2120 | tokens in/out/reasoning=6855/246/141
+20:21:58 - BTC AI reason | BTC is at the live candle's low, 0.222% below its open (0.62 ATR), with 488 seconds remaining. Price broke the prior 20-minute low amid a consistent 1-minute downtrend (10-bar R² 0.82). Oversold RSI and rising adjusted spot suggest bounce risk, but falling raw spot and bearish 15-minute and hourly momentum favor a close below the open.
+20:21:58 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC132230-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:21:59 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.87 — placing PAPER order
+20:21:59 - BTC PAPER position confirmed | fill 0.87 | size 500 | simulated entry fees 0.0000 (current ask)
+20:21:59 - BTC Holding PAPER DOWN to market resolution
+20:29:37 - BTC Waiting for market data
+20:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+20:30:02 - BTC Waiting for market data
+20:30:04 - BTC PAPER DOWN closed | entry 0.87 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +65.0000 | held_to_resolution
+20:30:08 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC132230-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC132230-30-DOWN-1711867937
+20:30:25 - BTC New PAPER session (KXBTC15M-26DEC132245-45, shard 2)
+20:30:25 - BTC Requesting AI analytics with 14.58 minutes remaining
+20:30:25 - BTC Requesting OPENAI analysis and credit charge
+20:30:31 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=2099 | tokens in/out/reasoning=6884/238/119
+20:30:31 - BTC AI reason | BTC is just $0.03 above the open with 877 seconds remaining, negligible versus the $170.60 15m ATR. The 1m trend fell 0.55% over 20 bars with strong consistency (R² 0.94). Both spot series show negative 15-sample returns, while 15m and 1h momentum remains bearish. Oversold 1m RSI of 22.4 raises rebound risk, but selling pressure outweighs it.
+20:30:31 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC132245-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:30:31 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.48 — placing PAPER order
+20:30:31 - BTC PAPER position confirmed | fill 0.48 | size 500 | simulated entry fees 0.0000 (current ask)
+20:30:31 - BTC Holding PAPER DOWN to market resolution
+20:44:38 - BTC Waiting for market data
+20:45:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+20:45:02 - BTC Waiting for market data
+20:45:10 - BTC PAPER DOWN closed | entry 0.48 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -240.0000 | held_to_resolution
+20:45:11 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC132245-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC132245-45-DOWN-1712380328
+20:45:13 - BTC New PAPER session (KXBTC15M-26DEC132300-00, shard 2)
+20:45:13 - BTC Requesting AI analytics with 14.78 minutes remaining
+20:45:13 - BTC Requesting OPENAI analysis and credit charge
+20:45:19 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=2078 | tokens in/out/reasoning=6862/224/126
+20:45:19 - BTC AI reason | BTC is 2.63 below its open with 892 seconds remaining, a small gap versus 15m ATR of 167.43. The rebound is fading: three consecutive completed 1m candles closed at their lows, and both spot series show negative regression slopes. Negative MACD histograms and RSI below 43 on both 15m and 1h favor downside continuation.
+20:45:19 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC132300-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:45:19 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.46 — placing PAPER order
+20:45:19 - BTC PAPER position confirmed | fill 0.46 | size 500 | simulated entry fees 0.0000 (current ask)
+20:45:19 - BTC Holding PAPER DOWN to market resolution
+20:59:46 - BTC Waiting for market data
+21:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+21:00:01 - BTC Waiting for market data
+21:00:05 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC132300-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC132300-00-DOWN-1713268468
+21:00:07 - BTC PAPER DOWN closed | entry 0.46 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +270.0000 | held_to_resolution
+21:00:15 - BTC New PAPER session (KXBTC15M-26DEC132315-15, shard 2)
+21:00:15 - BTC Requesting AI analytics with 14.77 minutes remaining
+21:00:15 - BTC Requesting OPENAI analysis and credit charge
+21:00:22 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=2049 | tokens in/out/reasoning=6863/213/107
+21:00:22 - BTC AI reason | BTC is 0.026% below the open with 885 seconds remaining. Four consecutive 1m candles closed at their lows, and price has broken the prior 20-minute low. Negative raw spot returns, 1m RSI of 36.65 and bearish 15m and 1h trends favor continuation, despite an adjusted spot rebound and a stretched 1m Bollinger z-score of -2.21.
+21:00:22 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC132315-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+21:00:22 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.52 — placing PAPER order
+21:00:22 - BTC PAPER position confirmed | fill 0.52 | size 500 | simulated entry fees 0.0000 (current ask)
+21:00:22 - BTC Holding PAPER DOWN to market resolution
+21:14:39 - BTC Waiting for market data
+21:15:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+21:15:02 - BTC Waiting for market data
+21:15:08 - BTC PAPER DOWN closed | entry 0.52 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +240.0000 | held_to_resolution
+21:15:11 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC132315-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC132315-15-DOWN-1714171609
+21:15:24 - BTC New PAPER session (KXBTC15M-26DEC132330-30, shard 2)
+21:15:24 - BTC Requesting AI analytics with 14.60 minutes remaining
+21:15:24 - BTC Requesting OPENAI analysis and credit charge
+21:15:30 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=2028 | tokens in/out/reasoning=6873/279/182
+21:15:30 - BTC AI reason | BTC is only $2.93 below its open with 877 seconds remaining, so reversal is possible. However, price broke the prior 20-minute low, the 1-minute downtrend is consistent (10-bar R² 0.886), and both spot series show negative 5- and 15-observation returns. Bearish 15-minute and hourly momentum favors continuation.
+21:15:30 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC132330-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+21:15:31 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.54 — placing PAPER order
+21:15:31 - BTC PAPER position confirmed | fill 0.54 | size 500 | simulated entry fees 0.0000 (current ask)
+21:15:31 - BTC Holding PAPER DOWN to market resolution
+21:29:41 - BTC Waiting for market data
+21:30:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+21:30:02 - BTC Waiting for market data
+21:30:12 - BTC PAPER DOWN closed | entry 0.54 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +230.0000 | held_to_resolution
+21:30:12 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC132330-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC132330-30-DOWN-1715080265
+21:30:26 - BTC New PAPER session (KXBTC15M-26DEC132345-45, shard 2)
+21:30:26 - BTC Requesting AI analytics with 14.57 minutes remaining
+21:30:26 - BTC Requesting OPENAI analysis and credit charge
+21:30:34 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=2015 | tokens in/out/reasoning=6835/229/144
+21:30:34 - BTC AI reason | BTC is 0.010% below its open with 873 seconds left, so the deficit is readily reversible. However, both spot series are declining, and the 1-minute rebound lacks consistent upward drift. Negative 15-minute and hourly MACD histograms, bearish EMA ordering and RSI near 40 favor renewed selling.
+21:30:34 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC132345-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+21:30:35 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.67 — placing PAPER order
+21:30:35 - BTC PAPER position confirmed | fill 0.67 | size 500 | simulated entry fees 0.0000 (current ask)
+21:30:36 - BTC Holding PAPER DOWN to market resolution
+21:44:36 - BTC Waiting for market data
+21:45:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+21:45:02 - BTC Waiting for market data
+21:45:05 - BTC PAPER DOWN closed | entry 0.67 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +165.0000 | held_to_resolution
+21:45:08 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC132345-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC132345-45-DOWN-1715984281
+21:45:29 - BTC New PAPER session (KXBTC15M-26DEC140000-00, shard 2)
+21:45:29 - BTC Requesting AI analytics with 14.53 minutes remaining
+21:45:29 - BTC Requesting OPENAI analysis and credit charge
+21:45:35 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1994 | tokens in/out/reasoning=6848/234/133
+21:45:35 - BTC AI reason | BTC is just $6.42 above the open (4.3% of 15m ATR) with 871 seconds remaining. Despite a short-term spot rebound, the five-minute return is -0.104%, 1m RSI is 39.9, and price remains below all three 1m EMAs. Four consecutive red 15m candles and bearish hourly momentum favor renewed selling.
+21:45:35 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140000-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+21:45:35 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.44 — placing PAPER order
+21:45:35 - BTC PAPER position confirmed | fill 0.44 | size 500 | simulated entry fees 0.0000 (current ask)
+21:45:35 - BTC Holding PAPER DOWN to market resolution
+21:59:39 - BTC Waiting for market data
+22:00:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+22:00:02 - BTC Waiting for market data
+22:00:05 - BTC PAPER DOWN closed | entry 0.44 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -220.0000 | held_to_resolution
+22:00:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140000-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140000-00-DOWN-1716884031
+22:00:25 - BTC New PAPER session (KXBTC15M-26DEC140015-15, shard 2)
+22:00:25 - BTC Requesting AI analytics with 14.58 minutes remaining
+22:00:25 - BTC Requesting OPENAI analysis and credit charge
+22:00:34 - BTC OPENAI GPT-6.3 Astra decision | UP | credits charged | remaining credit=1973 | tokens in/out/reasoning=6843/337/232
+22:00:34 - BTC AI reason | BTC is $6.51 above the open with 873 seconds remaining. Both spot series show positive 1-, 5- and 15-sample returns. The live 1m candle is at its high, above all three EMAs, with RSI 56.2 and positive MACD histogram. Immediate buying pressure slightly outweighs bearish 15m and 1H trends, though the small lead remains vulnerable.
+22:00:34 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140015-15 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+22:00:35 - BTC OPENAI GPT-6.3 Astra chose UP | Obey_model=YES | trade side=UP | current ask 0.56 — placing PAPER order
+22:00:35 - BTC PAPER position confirmed | fill 0.56 | size 500 | simulated entry fees 0.0000 (current ask)
+22:00:35 - BTC Holding PAPER UP to market resolution
+22:14:36 - BTC Waiting for market data
+22:15:00 - BTC PAPER UP held to resolution | PnL settlement pending
+22:15:00 - BTC Waiting for market data
+22:15:11 - BTC PAPER UP closed | entry 0.56 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +220.0000 | held_to_resolution
+22:15:11 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140015-15 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140015-15-UP-1717783734
+22:15:21 - BTC New PAPER session (KXBTC15M-26DEC140030-30, shard 2)
+22:15:21 - BTC Requesting AI analytics with 14.65 minutes remaining
+22:15:21 - BTC Requesting OPENAI analysis and credit charge
+22:15:28 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1952 | tokens in/out/reasoning=6842/194/103
+22:15:28 - BTC AI reason | BTC is just 0.0156% above the open versus 0.3104% 15-minute ATR, with 882 seconds remaining. The rebound lacks confirmation: adjusted spot diverges from raw spot, and 1-minute MACD histogram and regression slopes are negative. Bearish 15-minute and hourly trends favor a reversal below the open.
+22:15:28 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140030-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+22:15:28 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.45 — placing PAPER order
+22:15:28 - BTC PAPER position confirmed | fill 0.45 | size 500 | simulated entry fees 0.0000 (current ask)
+22:15:28 - BTC Holding PAPER DOWN to market resolution
+22:29:38 - BTC Waiting for market data
+22:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+22:30:01 - BTC Waiting for market data
+22:30:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+22:30:04 - BTC PAPER DOWN closed | entry 0.45 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -225.0000 | held_to_resolution
+22:30:04 - BTC New PAPER session (KXBTC15M-26DEC140045-45, shard 2)
+22:30:04 - BTC Requesting AI analytics with 14.93 minutes remaining
+22:30:04 - BTC Requesting OPENAI analysis and credit charge
+22:30:11 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1931 | tokens in/out/reasoning=6848/317/214
+22:30:11 - BTC AI reason | BTC is exactly at its open with 900 seconds remaining. The last completed minute closed near its low, with negative 3-, 5- and 10-bar returns and a negative MACD histogram. Despite a small adjusted spot uptick, raw spot drifted lower. The prior two 15-minute candles rejected highs near 47,345, while bearish 15-minute and hourly EMA alignment favors further weakness.
+22:30:11 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140045-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+22:30:12 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.54 — placing PAPER order
+22:30:12 - BTC PAPER position confirmed | fill 0.54 | size 500 | simulated entry fees 0.0000 (current ask)
+22:30:12 - BTC Holding PAPER DOWN to market resolution
+22:30:12 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140030-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140030-30-DOWN-1718677093
+22:44:36 - BTC Waiting for market data
+22:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+22:45:00 - BTC Waiting for market data
+22:45:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+22:45:05 - BTC PAPER DOWN closed | entry 0.54 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -270.0000 | held_to_resolution
+22:45:05 - BTC New PAPER session (KXBTC15M-26DEC140100-00, shard 2)
+22:45:05 - BTC Requesting AI analytics with 14.92 minutes remaining
+22:45:05 - BTC Requesting OPENAI analysis and credit charge
+22:45:11 - BTC OPENAI GPT-6.3 Astra decision | UP | credits charged | remaining credit=1910 | tokens in/out/reasoning=6837/205/110
+22:45:11 - BTC AI reason | BTC is $2.70 above the open with 894 seconds remaining, a small lead relative to the $136.88 15m ATR. The last three completed 1m candles closed at their highs, price broke the prior 20-minute high, and both spot series show positive momentum. Four consecutive green 15m closes favor continuation despite the bearish hourly trend.
+22:45:11 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140100-00 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+22:45:11 - BTC OPENAI GPT-6.3 Astra chose UP | Obey_model=YES | trade side=UP | current ask 0.64 — placing PAPER order
+22:45:11 - BTC PAPER position confirmed | fill 0.64 | size 500 | simulated entry fees 0.0000 (current ask)
+22:45:11 - BTC Holding PAPER UP to market resolution
+22:45:11 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140045-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140045-45-DOWN-1719560843
+22:59:49 - BTC Waiting for market data
+23:00:01 - BTC PAPER UP held to resolution | PnL settlement pending
+23:00:01 - BTC Waiting for market data
+23:00:09 - BTC PAPER UP closed | entry 0.64 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +180.0000 | held_to_resolution
+23:00:12 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140100-00 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140100-00-UP-1720460515
+23:00:32 - BTC New PAPER session (KXBTC15M-26DEC140115-15, shard 2)
+23:00:32 - BTC Requesting AI analytics with 14.47 minutes remaining
+23:00:32 - BTC Requesting OPENAI analysis and credit charge
+23:00:39 - BTC OPENAI GPT-6.3 Astra decision | UP | credits charged | remaining credit=1889 | tokens in/out/reasoning=6811/242/141
+23:00:39 - BTC AI reason | BTC is 0.0395% above the open at the live high after five consecutive green 15m closes. The 1m breakout, 0.308% five-bar gain, strong rising regression (R² 0.84) and positive five-sample returns in both spot series favor continuation. RSI at 72, bearish higher timeframes and 869 seconds remaining increase reversal risk.
+23:00:39 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140115-15 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+23:00:39 - BTC OPENAI GPT-6.3 Astra chose UP | Obey_model=YES | trade side=UP | current ask 0.64 — placing PAPER order
+23:00:39 - BTC PAPER position confirmed | fill 0.64 | size 500 | simulated entry fees 0.0000 (current ask)
+23:00:39 - BTC Holding PAPER UP to market resolution
+23:14:40 - BTC Waiting for market data
+23:15:01 - BTC PAPER UP held to resolution | PnL settlement pending
+23:15:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+23:15:04 - BTC PAPER UP closed | entry 0.64 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +180.0000 | held_to_resolution
+23:15:04 - BTC New PAPER session (KXBTC15M-26DEC140130-30, shard 2)
+23:15:04 - BTC Requesting AI analytics with 14.93 minutes remaining
+23:15:04 - BTC Requesting OPENAI analysis and credit charge
+23:15:12 - BTC OPENAI GPT-6.3 Astra decision | UP | credits charged | remaining credit=1868 | tokens in/out/reasoning=6843/241/144
+23:15:12 - BTC AI reason | BTC is only 0.23 below the open with 898 seconds remaining, negligible against a 15-minute ATR of 137.57. Six consecutive green 15-minute candles, a 0.159% five-minute gain and a consistent rising 1-minute trend (20-bar R² 0.79) favor continuation despite weakening spot returns and bearish higher-timeframe trends.
+23:15:12 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140130-30 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+23:15:13 - BTC OPENAI GPT-6.3 Astra chose UP | Obey_model=YES | trade side=UP | current ask 0.48 — placing PAPER order
+23:15:13 - BTC PAPER position confirmed | fill 0.48 | size 500 | simulated entry fees 0.0000 (current ask)
+23:15:13 - BTC Holding PAPER UP to market resolution
+23:15:13 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140115-15 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140115-15-UP-1721388171
+23:30:02 - BTC PAPER UP held to resolution | PnL settlement pending
+23:30:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+23:30:13 - BTC PAPER UP closed | entry 0.48 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -240.0000 | held_to_resolution
+23:30:14 - BTC New PAPER session (KXBTC15M-26DEC140145-45, shard 2)
+23:30:14 - BTC Requesting AI analytics with 14.77 minutes remaining
+23:30:14 - BTC Requesting OPENAI analysis and credit charge
+23:30:20 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1847 | tokens in/out/reasoning=6839/222/119
+23:30:20 - BTC AI reason | BTC is only $0.08 above the open with 889 seconds remaining, negligible against the $136.77 15-minute ATR. The previous 15-minute candle closed at its low. Negative 1-minute returns across all measured windows, RSI of 44, a negative MACD histogram and a consistent downward regression align with bearish 1-hour and 6-hour trends, outweighing the adjusted spot rebound.
+23:30:20 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140145-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+23:30:20 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.43 — placing PAPER order
+23:30:20 - BTC PAPER position confirmed | fill 0.43 | size 500 | simulated entry fees 0.0000 (current ask)
+23:30:20 - BTC Holding PAPER DOWN to market resolution
+23:30:20 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140130-30 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140130-30-UP-1722261765
+23:44:37 - BTC Waiting for market data
+23:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+23:45:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+23:45:03 - BTC PAPER DOWN closed | entry 0.43 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -215.0000 | held_to_resolution
+23:45:03 - BTC New PAPER session (KXBTC15M-26DEC140200-00, shard 2)
+23:45:03 - BTC Requesting AI analytics with 14.95 minutes remaining
+23:45:03 - BTC Requesting OPENAI analysis and credit charge
+23:45:08 - BTC OPENAI GPT-6.3 Astra decision | UP | credits charged | remaining credit=1826 | tokens in/out/reasoning=6833/168/90
+23:45:08 - BTC AI reason | With only 1 second remaining, BTC is 23.98 (0.0505%) above the open, a cushion 1.66 times the 1-minute ATR. Despite bearish short-term momentum and upper-wick rejection, the remaining time makes a reversal below the open unlikely.
+23:45:08 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140200-00 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+23:45:08 - BTC OPENAI GPT-6.3 Astra chose UP | Obey_model=YES | trade side=UP | current ask 0.52 — placing PAPER order
+23:45:08 - BTC PAPER position confirmed | fill 0.52 | size 500 | simulated entry fees 0.0000 (current ask)
+23:45:08 - BTC Holding PAPER UP to market resolution
+23:45:09 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140145-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140145-45-DOWN-1723169281
+00:00:00 - BTC PAPER UP held to resolution | PnL settlement pending
+00:00:00 - BTC Waiting for market data
+00:00:03 - BTC PAPER UP closed | entry 0.52 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -260.0000 | held_to_resolution
+00:00:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140200-00 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140200-00-UP-1724057406
+00:00:34 - BTC New PAPER session (KXBTC15M-26DEC140215-15, shard 2)
+00:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+00:00:34 - BTC Requesting OPENAI analysis and credit charge
+00:00:42 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1805 | tokens in/out/reasoning=6835/229/119
+00:00:42 - BTC AI reason | BTC is 37.73 below the open (0.29 of 15m ATR) with 865 seconds remaining. Price broke 1m support and sits at the live low, with a -0.222% five-minute return, falling raw spot and bearish 1H and 6H trends. Rising adjusted spot and a 1m Bollinger z-score of -2.70 suggest rebound risk, but selling pressure favors continuation.
+00:00:42 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140215-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+00:00:43 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.69 — placing PAPER order
+00:00:43 - BTC PAPER position confirmed | fill 0.69 | size 500 | simulated entry fees 0.0000 (current ask)
+00:00:43 - BTC Holding PAPER DOWN to market resolution
+00:14:37 - BTC Waiting for market data
+00:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+00:15:01 - BTC Waiting for market data
+00:15:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+00:15:09 - BTC PAPER DOWN closed | entry 0.69 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -345.0000 | held_to_resolution
+00:15:09 - BTC New PAPER session (KXBTC15M-26DEC140230-30, shard 2)
+00:15:09 - BTC Requesting AI analytics with 14.85 minutes remaining
+00:15:09 - BTC Requesting OPENAI analysis and credit charge
+00:15:16 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1784 | tokens in/out/reasoning=6850/196/98
+00:15:16 - BTC AI reason | BTC is 1.66 below the open with 893 seconds remaining. The gap is small relative to volatility, but negative 3- and 5-bar 1M returns, declining raw and adjusted spot regressions, and rejection near 47553.83 favor downside. Bearish 1H and 6H EMA alignment reinforces this despite positive 15M MACD momentum.
+00:15:16 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140230-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+00:15:17 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.55 — placing PAPER order
+00:15:17 - BTC PAPER position confirmed | fill 0.55 | size 500 | simulated entry fees 0.0000 (current ask)
+00:15:17 - BTC Holding PAPER DOWN to market resolution
+00:15:17 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140215-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140215-15-DOWN-1724991812
+00:29:42 - BTC Waiting for market data
+00:30:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+00:30:00 - BTC Waiting for market data
+00:30:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+00:30:07 - BTC PAPER DOWN closed | entry 0.55 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +225.0000 | held_to_resolution
+00:30:08 - BTC New PAPER session (KXBTC15M-26DEC140245-45, shard 2)
+00:30:08 - BTC Requesting AI analytics with 14.87 minutes remaining
+00:30:08 - BTC Requesting OPENAI analysis and credit charge
+00:30:14 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1763 | tokens in/out/reasoning=6877/219/109
+00:30:14 - BTC AI reason | BTC is only $5.13 above the open versus a $141.32 15-minute ATR, with 892 seconds remaining. Both spot series are rising and 1-minute RSI is oversold at 22, but the 10-minute return is -0.433% and the 20-bar downtrend is consistent (R² 0.93). Bearish EMA alignment across all four timeframes favors downside continuation over a sustained rebound.
+00:30:14 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140245-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+00:30:15 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.27 — placing PAPER order
+00:30:15 - BTC PAPER position confirmed | fill 0.27 | size 500 | simulated entry fees 0.0000 (current ask)
+00:30:15 - BTC Holding PAPER DOWN to market resolution
+00:30:15 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140230-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140230-30-DOWN-1725866000
+00:44:36 - BTC Waiting for market data
+00:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+00:45:01 - BTC Waiting for market data
+00:45:03 - BTC PAPER DOWN closed | entry 0.27 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -135.0000 | held_to_resolution
+00:45:07 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140245-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140245-45-DOWN-1726763578
+00:45:35 - BTC New PAPER session (KXBTC15M-26DEC140300-00, shard 2)
+00:45:36 - BTC Requesting AI analytics with 14.42 minutes remaining
+00:45:36 - BTC Requesting OPENAI analysis and credit charge
+00:45:43 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1734 | tokens in/out/reasoning=6867/319/215
+00:45:43 - BTC AI reason | BTC is 7.35 below the open with 865 seconds remaining, leaving ample reversal potential. However, five of the last six completed 1m candles were red, the 10-bar regression slope is negative (R² 0.75), and raw spot is falling despite adjusted spot gains. The prior 15m candle's long upper wick and bearish EMA alignment across all four timeframes favor continued selling.
+00:45:43 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140300-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+00:45:43 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.57 — placing PAPER order
+00:45:43 - BTC PAPER position confirmed | fill 0.57 | size 500 | simulated entry fees 0.0000 (current ask)
+00:45:43 - BTC Holding PAPER DOWN to market resolution
+00:59:46 - BTC Waiting for market data
+01:00:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+01:00:00 - BTC Waiting for market data
+01:00:05 - BTC PAPER DOWN closed | entry 0.57 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +215.0000 | held_to_resolution
+01:00:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140300-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140300-00-DOWN-1727692203
+01:00:34 - BTC New PAPER session (KXBTC15M-26DEC140315-15, shard 2)
+01:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+01:00:34 - BTC Requesting OPENAI analysis and credit charge
+01:00:40 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1721 | tokens in/out/reasoning=6865/166/63
+01:00:40 - BTC AI reason | BTC is only $7.97 above its open, about 5.5% of 15-minute ATR, with 867 seconds remaining. Despite a short rebound, 1-minute RSI is 44.9 and five- and twenty-bar returns are negative. Adjusted spot is below the open and declining. Bearish EMA alignment across 15M, 1H and 6H favors renewed selling.
+01:00:40 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140315-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+01:00:41 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.46 — placing PAPER order
+01:00:41 - BTC PAPER position confirmed | fill 0.46 | size 500 | simulated entry fees 0.0000 (current ask)
+01:00:41 - BTC Holding PAPER DOWN to market resolution
+01:14:39 - BTC Waiting for market data
+01:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+01:15:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+01:15:05 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140315-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140315-15-DOWN-1728589859
+01:15:06 - BTC PAPER DOWN closed | entry 0.46 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -230.0000 | held_to_resolution
+01:15:07 - BTC New PAPER session (KXBTC15M-26DEC140330-30, shard 2)
+01:15:07 - BTC Requesting AI analytics with 14.88 minutes remaining
+01:15:07 - BTC Requesting OPENAI analysis and credit charge
+01:15:13 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1700 | tokens in/out/reasoning=6886/196/100
+01:15:13 - BTC AI reason | BTC is $0.46 below the open with 895 seconds remaining, negligible relative to the $137.84 15m ATR. All five 1m return horizons and both 15-sample spot returns are negative. Bearish EMA ordering across all four timeframes and rejection near 47,347 outweigh positive 1m and 15m MACD histograms.
+01:15:13 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140330-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+01:15:14 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.47 — placing PAPER order
+01:15:14 - BTC PAPER position confirmed | fill 0.47 | size 500 | simulated entry fees 0.0000 (current ask)
+01:15:14 - BTC Holding PAPER DOWN to market resolution
+01:29:34 - BTC Waiting for market data
+01:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+01:30:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+01:30:04 - BTC PAPER DOWN closed | entry 0.47 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +265.0000 | held_to_resolution
+01:30:04 - BTC New PAPER session (KXBTC15M-26DEC140345-45, shard 2)
+01:30:04 - BTC Requesting AI analytics with 14.93 minutes remaining
+01:30:04 - BTC Requesting OPENAI analysis and credit charge
+01:30:10 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1679 | tokens in/out/reasoning=6849/253/143
+01:30:10 - BTC AI reason | BTC is 2.39 below its open with 897 seconds remaining. The 1m ten-bar return is -0.345% with a consistent downward trend (R² 0.90). Both spot series are falling, and price has broken prior 15m and 1h support. Oversold 1m RSI of 18.1 raises rebound risk, but sustained selling and bearish alignment across all four timeframes favor continuation.
+01:30:10 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140345-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+01:30:11 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.53 — placing PAPER order
+01:30:11 - BTC PAPER position confirmed | fill 0.53 | size 500 | simulated entry fees 0.0000 (current ask)
+01:30:11 - BTC Holding PAPER DOWN to market resolution
+01:30:11 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140330-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140330-30-DOWN-1729462531
+01:44:44 - BTC Waiting for market data
+01:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+01:45:01 - BTC Waiting for market data
+01:45:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+01:45:13 - BTC PAPER DOWN closed | entry 0.53 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +235.0000 | held_to_resolution
+01:45:13 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140345-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140345-45-DOWN-1730360093
+01:45:13 - BTC New PAPER session (KXBTC15M-26DEC140400-00, shard 2)
+01:45:13 - BTC Requesting AI analytics with 14.78 minutes remaining
+01:45:13 - BTC Requesting OPENAI analysis and credit charge
+01:45:19 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1658 | tokens in/out/reasoning=6851/205/112
+01:45:19 - BTC AI reason | BTC is 4.64 below the open with 887 seconds remaining, making reversal possible. However, the 1-minute rebound has stalled, both spot series show negative 20-observation slopes, and the 15-minute downtrend is consistent (R² 0.84 over 10 bars). Price remains below prior hourly support, reinforcing the bearish outlook.
+01:45:19 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140400-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+01:45:19 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.55 — placing PAPER order
+01:45:19 - BTC PAPER position confirmed | fill 0.55 | size 500 | simulated entry fees 0.0000 (current ask)
+01:45:19 - BTC Holding PAPER DOWN to market resolution
+01:59:34 - BTC Waiting for market data
+02:00:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+02:00:00 - BTC Waiting for market data
+02:00:05 - BTC PAPER DOWN closed | entry 0.55 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -275.0000 | held_to_resolution
+02:00:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140400-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140400-00-DOWN-1731267875
+02:00:34 - BTC New PAPER session (KXBTC15M-26DEC140415-15, shard 2)
+02:00:34 - BTC Requesting AI analytics with 14.45 minutes remaining
+02:00:34 - BTC Requesting OPENAI analysis and credit charge
+02:00:39 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1637 | tokens in/out/reasoning=6875/206/108
+02:00:39 - BTC AI reason | BTC is 0.0416% below the open with 866 seconds remaining. The 1m rebound is weakening: one- and three-bar returns are negative, price is below both short EMAs, and the live bar is at its low. Raw and adjusted spot returns are negative across all reported windows, reinforcing bearish 15m, 1h and 6h trends.
+02:00:39 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140415-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+02:00:39 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.66 — placing PAPER order
+02:00:39 - BTC PAPER position confirmed | fill 0.66 | size 500 | simulated entry fees 0.0000 (current ask)
+02:00:39 - BTC Holding PAPER DOWN to market resolution
+02:14:36 - BTC Waiting for market data
+02:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+02:15:00 - BTC Waiting for market data
+02:15:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+02:15:09 - BTC PAPER DOWN closed | entry 0.66 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +170.0000 | held_to_resolution
+02:15:10 - BTC New PAPER session (KXBTC15M-26DEC140430-30, shard 2)
+02:15:10 - BTC Requesting AI analytics with 14.83 minutes remaining
+02:15:10 - BTC Requesting OPENAI analysis and credit charge
+02:15:18 - BTC OPENAI GPT-6.3 Astra decision | UP | credits charged | remaining credit=1616 | tokens in/out/reasoning=6860/315/212
+02:15:18 - BTC AI reason | BTC is only $1.88 above its open with 892 seconds remaining, but the rebound from $46,799.16 reclaimed hourly support. One-minute returns gained 0.20% over 10 bars, with an upward regression R² of 0.84 and positive MACD histogram. Both spot series show positive 15-period returns, favoring continued recovery despite the bearish higher-timeframe regime.
+02:15:18 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140430-30 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+02:15:18 - BTC OPENAI GPT-6.3 Astra chose UP | Obey_model=YES | trade side=UP | current ask 0.62 — placing PAPER order
+02:15:18 - BTC PAPER position confirmed | fill 0.62 | size 500 | simulated entry fees 0.0000 (current ask)
+02:15:18 - BTC Holding PAPER UP to market resolution
+02:15:18 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140415-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140415-15-DOWN-1732187968
+02:29:42 - BTC Waiting for market data
+02:30:00 - BTC PAPER UP held to resolution | PnL settlement pending
+02:30:00 - BTC Waiting for market data
+02:30:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+02:30:03 - BTC PAPER UP closed | entry 0.62 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -310.0000 | held_to_resolution
+02:30:04 - BTC New PAPER session (KXBTC15M-26DEC140445-45, shard 2)
+02:30:04 - BTC Requesting AI analytics with 14.93 minutes remaining
+02:30:04 - BTC Requesting OPENAI analysis and credit charge
+02:30:10 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1595 | tokens in/out/reasoning=6894/206/103
+02:30:10 - BTC AI reason | BTC is only 0.0016% below the open with 896 seconds remaining, so the initial deficit is negligible. However, the 1-minute price fell 0.302% over 10 bars with strong downward regression consistency (R² 0.85). Both spot series show negative five-sample returns, and bearish EMA ordering across all four timeframes favors continuation despite a modest bounce near support.
+02:30:10 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140445-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+02:30:11 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.64 — placing PAPER order
+02:30:11 - BTC PAPER position confirmed | fill 0.64 | size 500 | simulated entry fees 0.0000 (current ask)
+02:30:11 - BTC Holding PAPER DOWN to market resolution
+02:30:11 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140430-30 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140430-30-UP-1733067343
+02:44:51 - BTC Waiting for market data
+02:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+02:45:00 - BTC Waiting for market data
+02:45:01 - BTC Waiting for prior-session PnL settlement before starting the next session
+02:45:09 - BTC PAPER DOWN closed | entry 0.64 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +180.0000 | held_to_resolution
+02:45:09 - BTC New PAPER session (KXBTC15M-26DEC140500-00, shard 2)
+02:45:09 - BTC Requesting AI analytics with 14.85 minutes remaining
+02:45:09 - BTC Requesting OPENAI analysis and credit charge
+02:45:16 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1574 | tokens in/out/reasoning=6890/291/190
+02:45:16 - BTC AI reason | BTC is $1.86 below the open with 892 seconds remaining. Despite a short-term rebound, 1m RSI is 40.7 and price remains below the 21-bar EMA. Both spot series have negative 15-sample returns. The consistent 15m downtrend (10-bar R² 0.91), breached hourly support and bearish 6H regime favor further downside.
+02:45:16 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140500-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+02:45:17 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.51 — placing PAPER order
+02:45:17 - BTC PAPER position confirmed | fill 0.51 | size 500 | simulated entry fees 0.0000 (current ask)
+02:45:17 - BTC Holding PAPER DOWN to market resolution
+02:45:17 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140445-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140445-45-DOWN-1733960109
+02:59:59 - BTC Waiting for market data
+03:00:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+03:00:02 - BTC Waiting for market data
+03:00:04 - BTC PAPER DOWN closed | entry 0.51 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +245.0000 | held_to_resolution
+03:00:05 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140500-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140500-00-DOWN-1734866062
+03:00:35 - BTC New PAPER session (KXBTC15M-26DEC140515-15, shard 2)
+03:00:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+03:00:35 - BTC Requesting OPENAI analysis and credit charge
+03:00:42 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1553 | tokens in/out/reasoning=6830/305/200
+03:00:42 - BTC AI reason | BTC is just 0.025% above the open versus a 0.304% 15-minute ATR, with 14:24 remaining. Both spot series are rising, but the 1-minute 10-bar slope remains negative, RSI is 45.7, and price is below the 21 EMA. Four consecutive red 15-minute candles and bearish 1H and 6H trends favor renewed selling.
+03:00:42 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140515-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+03:00:42 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.38 — placing PAPER order
+03:00:42 - BTC PAPER position confirmed | fill 0.38 | size 500 | simulated entry fees 0.0000 (current ask)
+03:00:42 - BTC Holding PAPER DOWN to market resolution
+03:14:41 - BTC Waiting for market data
+03:15:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+03:15:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+03:15:04 - BTC PAPER DOWN closed | entry 0.38 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -190.0000 | held_to_resolution
+03:15:04 - BTC New PAPER session (KXBTC15M-26DEC140530-30, shard 2)
+03:15:05 - BTC Requesting AI analytics with 14.93 minutes remaining
+03:15:05 - BTC Requesting OPENAI analysis and credit charge
+03:15:11 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1532 | tokens in/out/reasoning=6845/283/182
+03:15:11 - BTC AI reason | BTC is only 0.47 above the open with 898 seconds remaining, negligible against a 15-minute ATR of 139.62. Four consecutive red 1-minute candles followed rejection at 46,907.69, with the five-bar return at -0.090%. This renewed selling pressure aligns with bearish 15-minute, 1-hour and 6-hour trends despite mixed spot signals.
+03:15:11 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140530-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+03:15:12 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.50 — placing PAPER order
+03:15:12 - BTC PAPER position confirmed | fill 0.50 | size 500 | simulated entry fees 0.0000 (current ask)
+03:15:12 - BTC Holding PAPER DOWN to market resolution
+03:15:12 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140515-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140515-15-DOWN-1735791328
+03:29:39 - BTC Waiting for market data
+03:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+03:30:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+03:30:09 - BTC PAPER DOWN closed | entry 0.50 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +250.0000 | held_to_resolution
+03:30:10 - BTC New PAPER session (KXBTC15M-26DEC140545-45, shard 2)
+03:30:10 - BTC Requesting AI analytics with 14.83 minutes remaining
+03:30:10 - BTC Requesting OPENAI analysis and credit charge
+03:30:17 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1511 | tokens in/out/reasoning=6853/217/125
+03:30:17 - BTC AI reason | BTC is only $1.40 above its open versus a $137.43 15-minute ATR, with 890 seconds remaining. The last four completed 1-minute candles closed at their lows, and the five-bar return is -0.226%. Adjusted spot suggests a rebound, but raw spot is nearly flat and all four timeframes remain bearish.
+03:30:17 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140545-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+03:30:17 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.38 — placing PAPER order
+03:30:17 - BTC PAPER position confirmed | fill 0.38 | size 500 | simulated entry fees 0.0000 (current ask)
+03:30:17 - BTC Holding PAPER DOWN to market resolution
+03:30:17 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140530-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140530-30-DOWN-1736660859
+03:44:39 - BTC Waiting for market data
+03:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+03:45:00 - BTC Waiting for market data
+03:45:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+03:45:03 - BTC PAPER DOWN closed | entry 0.38 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -190.0000 | held_to_resolution
+03:45:04 - BTC New PAPER session (KXBTC15M-26DEC140600-00, shard 2)
+03:45:04 - BTC Requesting AI analytics with 14.93 minutes remaining
+03:45:04 - BTC Requesting OPENAI analysis and credit charge
+03:45:11 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1490 | tokens in/out/reasoning=6837/345/248
+03:45:12 - BTC AI reason | BTC is exactly at its open with 900 seconds remaining. Bullish 1m momentum and rising spot returns face resistance at 46,909.99, just 0.008% above current price. The 15m, 1h and 6h trends remain bearish. With competing signals and no cushion above the open, the equality tiebreaker favors DOWN.
+03:45:12 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140600-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+03:45:12 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.47 — placing PAPER order
+03:45:12 - BTC PAPER position confirmed | fill 0.47 | size 500 | simulated entry fees 0.0000 (current ask)
+03:45:12 - BTC Holding PAPER DOWN to market resolution
+03:45:13 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140545-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140545-45-DOWN-1737566203
+03:59:39 - BTC Waiting for market data
+04:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+04:00:01 - BTC Waiting for market data
+04:00:06 - BTC PAPER DOWN closed | entry 0.47 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +265.0000 | held_to_resolution
+04:00:07 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140600-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140600-00-DOWN-1738461375
+04:00:40 - BTC New PAPER session (KXBTC15M-26DEC140615-15, shard 2)
+04:00:40 - BTC Requesting AI analytics with 14.33 minutes remaining
+04:00:40 - BTC Requesting OPENAI analysis and credit charge
+04:00:45 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1469 | tokens in/out/reasoning=6864/220/118
+04:00:45 - BTC AI reason | BTC is 15.89 below the open at the live candle's low. The gap is only 0.12 of 15-minute ATR with 861 seconds remaining, leaving reversal risk. However, raw and adjusted spot returns are negative across all reported windows. The fading rebound, negative 1-minute MACD histogram and declining regression slopes align with bearish 15-minute, hourly and 6-hour trends.
+04:00:45 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140615-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+04:00:46 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.65 — placing PAPER order
+04:00:46 - BTC PAPER position confirmed | fill 0.65 | size 500 | simulated entry fees 0.0000 (current ask)
+04:00:46 - BTC Holding PAPER DOWN to market resolution
+04:14:39 - BTC Waiting for market data
+04:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+04:15:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+04:15:05 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140615-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140615-15-DOWN-1739395078
+04:15:06 - BTC PAPER DOWN closed | entry 0.65 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +175.0000 | held_to_resolution
+04:15:07 - BTC New PAPER session (KXBTC15M-26DEC140630-30, shard 2)
+04:15:07 - BTC Requesting AI analytics with 14.90 minutes remaining
+04:15:07 - BTC Requesting OPENAI analysis and credit charge
+04:15:12 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1448 | tokens in/out/reasoning=6884/222/114
+04:15:12 - BTC AI reason | BTC is only $0.54 above the open with 894 seconds remaining, negligible against a $132.62 15-minute ATR. The prior candle rejected $46,968 and closed near its low. One-minute five-bar returns are -0.155%, with a consistent negative ten-bar slope (R² 0.87) and negative MACD histogram. Adjusted spot weakness and bearish higher-timeframe trends favor further selling.
+04:15:12 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140630-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+04:15:13 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.52 — placing PAPER order
+04:15:13 - BTC PAPER position confirmed | fill 0.52 | size 500 | simulated entry fees 0.0000 (current ask)
+04:15:13 - BTC Holding PAPER DOWN to market resolution
+04:29:45 - BTC Waiting for market data
+04:30:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+04:30:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+04:30:08 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140630-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140630-30-DOWN-1740261562
+04:30:09 - BTC PAPER DOWN closed | entry 0.52 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -260.0000 | held_to_resolution
+04:30:10 - BTC New PAPER session (KXBTC15M-26DEC140645-45, shard 2)
+04:30:10 - BTC Requesting AI analytics with 14.83 minutes remaining
+04:30:10 - BTC Requesting OPENAI analysis and credit charge
+04:30:17 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1427 | tokens in/out/reasoning=6853/201/108
+04:30:17 - BTC AI reason | BTC is $5.26 below the open with 891 seconds remaining, a small 0.04 of 15M ATR. Despite bullish 1M EMA alignment, the rebound has stalled, with a negative three-bar return and declining raw and adjusted spot prices over five and fifteen samples. Bearish 1H and 6H trends favor renewed downside.
+04:30:17 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140645-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+04:30:17 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.61 — placing PAPER order
+04:30:17 - BTC PAPER position confirmed | fill 0.61 | size 500 | simulated entry fees 0.0000 (current ask)
+04:30:17 - BTC Holding PAPER DOWN to market resolution
+04:44:35 - BTC Waiting for market data
+04:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+04:45:00 - BTC Waiting for market data
+04:45:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+04:45:09 - BTC PAPER DOWN closed | entry 0.61 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +195.0000 | held_to_resolution
+04:45:09 - BTC New PAPER session (KXBTC15M-26DEC140700-00, shard 2)
+04:45:09 - BTC Requesting AI analytics with 14.85 minutes remaining
+04:45:09 - BTC Requesting OPENAI analysis and credit charge
+04:45:15 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1406 | tokens in/out/reasoning=6861/228/117
+04:45:15 - BTC AI reason | BTC is just $2.81 above the open, roughly 2% of 15-minute ATR, with 893 seconds remaining. Despite a short rebound, 1-minute returns over 5, 10 and 20 bars remain negative, RSI is 43, and the MACD histogram is negative. Adjusted spot does not confirm the raw spot rally over 15 observations. Bearish 1-hour and 6-hour trends favor renewed selling.
+04:45:15 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140700-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+04:45:16 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.50 — placing PAPER order
+04:45:16 - BTC PAPER position confirmed | fill 0.50 | size 500 | simulated entry fees 0.0000 (current ask)
+04:45:16 - BTC Holding PAPER DOWN to market resolution
+04:45:16 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140645-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140645-45-DOWN-1741166156
+04:59:44 - BTC Waiting for market data
+05:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+05:00:01 - BTC Waiting for market data
+05:00:12 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140700-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140700-00-DOWN-1742064828
+05:00:12 - BTC PAPER DOWN closed | entry 0.50 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -250.0000 | held_to_resolution
+05:00:37 - BTC New PAPER session (KXBTC15M-26DEC140715-15, shard 2)
+05:00:37 - BTC Requesting AI analytics with 14.38 minutes remaining
+05:00:37 - BTC Requesting OPENAI analysis and credit charge
+05:00:42 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1377 | tokens in/out/reasoning=6840/197/100
+05:00:42 - BTC AI reason | BTC is 0.049% below the open at the live candle's low. The gap is reversible at just 0.17 ATR with 96% of the candle remaining, but three consecutive red 1-minute closes, a -0.151% three-bar return, declining raw and adjusted spot prices, and bearish 1H and 6H trends favor continued selling.
+05:00:42 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140715-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+05:00:43 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.69 — placing PAPER order
+05:00:43 - BTC PAPER position confirmed | fill 0.69 | size 500 | simulated entry fees 0.0000 (current ask)
+05:00:43 - BTC Holding PAPER DOWN to market resolution
+05:14:34 - BTC Waiting for market data
+05:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+05:15:02 - BTC Waiting for market data
+05:15:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+05:15:06 - BTC PAPER DOWN closed | entry 0.69 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +155.0000 | held_to_resolution
+05:15:07 - BTC New PAPER session (KXBTC15M-26DEC140730-30, shard 2)
+05:15:07 - BTC Requesting AI analytics with 14.88 minutes remaining
+05:15:07 - BTC Requesting OPENAI analysis and credit charge
+05:15:11 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1364 | tokens in/out/reasoning=6883/199/100
+05:15:11 - BTC AI reason | BTC is only $2.48 below the open with 895 seconds remaining, but six consecutive red 1-minute candles preceded a break below the prior 20-minute low. Negative 1-minute MACD, RSI of 31.76 and bearish trends across all four timeframes favor continuation. Nearby support at 46,726.88 and a brief adjusted-spot rebound temper the signal.
+05:15:11 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140730-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+05:15:12 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.44 — placing PAPER order
+05:15:12 - BTC PAPER position confirmed | fill 0.44 | size 500 | simulated entry fees 0.0000 (current ask)
+05:15:12 - BTC Holding PAPER DOWN to market resolution
+05:15:12 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140715-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140715-15-DOWN-1742992093
+05:29:43 - BTC Waiting for market data
+05:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+05:30:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+05:30:09 - BTC PAPER DOWN closed | entry 0.44 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -220.0000 | held_to_resolution
+05:30:09 - BTC New PAPER session (KXBTC15M-26DEC140745-45, shard 2)
+05:30:09 - BTC Requesting AI analytics with 14.85 minutes remaining
+05:30:09 - BTC Requesting OPENAI analysis and credit charge
+05:30:16 - BTC OPENAI GPT-6.3 Astra decision | UP | credits charged | remaining credit=1343 | tokens in/out/reasoning=6853/284/182
+05:30:16 - BTC AI reason | BTC is 2.83 above the open with 892 seconds remaining. The prior 15-minute candle rebounded near support and closed near its high. Price has broken the prior 20-minute high, with 1-minute RSI at 56.4, positive MACD histogram and positive 15-sample returns in both spot series. Immediate buying pressure slightly outweighs bearish hourly and 6-hour trends.
+05:30:16 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140745-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+05:30:16 - BTC OPENAI GPT-6.3 Astra chose UP | Obey_model=YES | trade side=UP | current ask 0.55 — placing PAPER order
+05:30:16 - BTC PAPER position confirmed | fill 0.55 | size 500 | simulated entry fees 0.0000 (current ask)
+05:30:16 - BTC Holding PAPER UP to market resolution
+05:30:16 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140730-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140730-30-DOWN-1743860750
+05:44:39 - BTC Waiting for market data
+05:45:00 - BTC PAPER UP held to resolution | PnL settlement pending
+05:45:00 - BTC Waiting for market data
+05:45:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+05:45:07 - BTC PAPER UP closed | entry 0.55 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -275.0000 | held_to_resolution
+05:45:07 - BTC New PAPER session (KXBTC15M-26DEC140800-00, shard 2)
+05:45:07 - BTC Requesting AI analytics with 14.88 minutes remaining
+05:45:07 - BTC Requesting OPENAI analysis and credit charge
+05:45:13 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1322 | tokens in/out/reasoning=6897/229/126
+05:45:13 - BTC AI reason | BTC is $1.20 below the open with 893 seconds remaining, so the gap is readily reversible. However, the last three completed 1m candles closed red near their lows, raw spot drifted lower, and price remains below all three EMAs across every timeframe. Bearish 15m, 1H and 6H trends outweigh the positive adjusted spot returns and improving short-term MACD.
+05:45:13 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140800-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+05:45:14 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.45 — placing PAPER order
+05:45:14 - BTC PAPER position confirmed | fill 0.45 | size 500 | simulated entry fees 0.0000 (current ask)
+05:45:14 - BTC Holding PAPER DOWN to market resolution
+05:45:14 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140745-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140745-45-UP-1744765406
+05:59:37 - BTC Waiting for market data
+06:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+06:00:01 - BTC Waiting for market data
+06:00:04 - BTC PAPER DOWN closed | entry 0.45 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -225.0000 | held_to_resolution
+06:00:07 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140800-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140800-00-DOWN-1745662765
+06:00:33 - BTC New PAPER session (KXBTC15M-26DEC140815-15, shard 2)
+06:00:33 - BTC Requesting AI analytics with 14.45 minutes remaining
+06:00:33 - BTC Requesting OPENAI analysis and credit charge
+06:00:40 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1301 | tokens in/out/reasoning=6900/228/133
+06:00:40 - BTC AI reason | BTC is $2.22 below the open with 866 seconds remaining, leaving ample reversal time. However, rejection near $46,900, a negative 1-minute MACD histogram, RSI of 45.5 and a five-bar decline of 0.0885% favor selling pressure. Bearish trends across all four timeframes outweigh modest short-term spot gains.
+06:00:40 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140815-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+06:00:41 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.48 — placing PAPER order
+06:00:41 - BTC PAPER position confirmed | fill 0.48 | size 500 | simulated entry fees 0.0000 (current ask)
+06:00:41 - BTC Holding PAPER DOWN to market resolution
+06:14:36 - BTC Waiting for market data
+06:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+06:15:01 - BTC Waiting for market data
+06:15:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140815-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140815-15-DOWN-1746589718
+06:15:06 - BTC PAPER DOWN closed | entry 0.48 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +260.0000 | held_to_resolution
+06:15:36 - BTC New PAPER session (KXBTC15M-26DEC140830-30, shard 2)
+06:15:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+06:15:36 - BTC Requesting OPENAI analysis and credit charge
+06:15:42 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1280 | tokens in/out/reasoning=6899/220/118
+06:15:42 - BTC AI reason | BTC is $17.95 below the open at the live candle's low. The gap is only 14% of 15m ATR with 867 seconds remaining, but the recent rebound has weakened. Both spot series have negative 20-observation slopes, 1m RSI is 47.2, and bearish EMA alignment across 15m, 1h and 6h favors continued downside.
+06:15:42 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140830-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+06:15:43 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.55 — placing PAPER order
+06:15:43 - BTC PAPER position confirmed | fill 0.55 | size 500 | simulated entry fees 0.0000 (current ask)
+06:15:43 - BTC Holding PAPER DOWN to market resolution
+06:29:37 - BTC Waiting for market data
+06:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+06:30:01 - BTC Waiting for market data
+06:30:03 - BTC PAPER DOWN closed | entry 0.55 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -275.0000 | held_to_resolution
+06:30:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140830-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140830-30-DOWN-1747492078
+06:30:36 - BTC New PAPER session (KXBTC15M-26DEC140845-45, shard 2)
+06:30:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+06:30:36 - BTC Requesting OPENAI analysis and credit charge
+06:30:43 - BTC OPENAI GPT-6.3 Astra decision | UP | credits charged | remaining credit=1259 | tokens in/out/reasoning=6875/298/204
+06:30:44 - BTC AI reason | BTC is $7.29 above the open with 866 seconds remaining. The 1-minute trend favors continuation: 10-bar return +0.232%, positive regression slope (R² 0.80), RSI 63.2 and bullish EMA ordering. Both spot series show positive 15-step returns. Recent pullback and bearish higher timeframes temper confidence.
+06:30:44 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140845-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+06:30:44 - BTC OPENAI GPT-6.3 Astra chose UP | Obey_model=YES | trade side=UP | current ask 0.62 — placing PAPER order
+06:30:44 - BTC PAPER position confirmed | fill 0.62 | size 500 | simulated entry fees 0.0000 (current ask)
+06:30:44 - BTC Holding PAPER UP to market resolution
+06:44:36 - BTC Waiting for market data
+06:45:01 - BTC PAPER UP held to resolution | PnL settlement pending
+06:45:01 - BTC Waiting for market data
+06:45:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140845-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140845-45-UP-1748393109
+06:45:06 - BTC PAPER UP closed | entry 0.62 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +190.0000 | held_to_resolution
+06:45:35 - BTC New PAPER session (KXBTC15M-26DEC140900-00, shard 2)
+06:45:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+06:45:35 - BTC Requesting OPENAI analysis and credit charge
+06:45:41 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1238 | tokens in/out/reasoning=6868/209/106
+06:45:41 - BTC AI reason | BTC is $1.75 below the open with 866 seconds remaining, a negligible gap versus the $127.78 15-minute ATR. Rejection near $46,949.53, a negative 1-minute MACD histogram and negative latest returns in both spot series favor a pullback despite positive 3- and 5-minute returns. Bearish hourly and 6-hour trends reinforce the downside bias.
+06:45:41 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140900-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+06:45:41 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.52 — placing PAPER order
+06:45:41 - BTC PAPER position confirmed | fill 0.52 | size 500 | simulated entry fees 0.0000 (current ask)
+06:45:41 - BTC Holding PAPER DOWN to market resolution
+06:59:58 - BTC Waiting for market data
+07:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+07:00:01 - BTC Waiting for market data
+07:00:02 - BTC PAPER DOWN closed | entry 0.52 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +240.0000 | held_to_resolution
+07:00:02 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140900-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140900-00-DOWN-1749290500
+07:00:32 - BTC New PAPER session (KXBTC15M-26DEC140915-15, shard 2)
+07:00:32 - BTC Requesting AI analytics with 14.47 minutes remaining
+07:00:32 - BTC Requesting OPENAI analysis and credit charge
+07:00:40 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1217 | tokens in/out/reasoning=6861/267/174
+07:00:40 - BTC AI reason | BTC is 0.0456% below the open, a reversible deficit with 868 seconds remaining. However, six consecutive bearish 1-minute closes preceded a break below the prior 20-minute low. The 10-minute return is -0.358%, both spot series show continued selling, and bearish 1H and 6H trends favor downside continuation.
+07:00:40 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140915-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+07:00:41 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.65 — placing PAPER order
+07:00:41 - BTC PAPER position confirmed | fill 0.65 | size 500 | simulated entry fees 0.0000 (current ask)
+07:00:41 - BTC Holding PAPER DOWN to market resolution
+07:14:41 - BTC Waiting for market data
+07:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+07:15:01 - BTC Waiting for market data
+07:15:04 - BTC PAPER DOWN closed | entry 0.65 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +175.0000 | held_to_resolution
+07:15:05 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140915-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140915-15-DOWN-1750189640
+07:15:37 - BTC New PAPER session (KXBTC15M-26DEC140930-30, shard 2)
+07:15:37 - BTC Requesting AI analytics with 14.38 minutes remaining
+07:15:37 - BTC Requesting OPENAI analysis and credit charge
+07:15:43 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1196 | tokens in/out/reasoning=6881/182/90
+07:15:43 - BTC AI reason | BTC is 0.014% below the open with 865 seconds remaining, so reversal is possible. However, both spot series show consistent declines, the 1-minute three-bar return is -0.106%, and the last two completed 1-minute candles closed at their lows. Bearish 1-hour and 6-hour trends reinforce immediate selling pressure.
+07:15:43 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140930-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+07:15:44 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.60 — placing PAPER order
+07:15:44 - BTC PAPER position confirmed | fill 0.60 | size 500 | simulated entry fees 0.0000 (current ask)
+07:15:44 - BTC Holding PAPER DOWN to market resolution
+07:29:37 - BTC Waiting for market data
+07:30:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+07:30:00 - BTC Waiting for market data
+07:30:10 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140930-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140930-30-DOWN-1751092640
+07:30:10 - BTC PAPER DOWN closed | entry 0.60 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +200.0000 | held_to_resolution
+07:30:35 - BTC New PAPER session (KXBTC15M-26DEC140945-45, shard 2)
+07:30:35 - BTC Requesting AI analytics with 14.43 minutes remaining
+07:30:35 - BTC Requesting OPENAI analysis and credit charge
+07:30:41 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1175 | tokens in/out/reasoning=6892/219/117
+07:30:41 - BTC AI reason | BTC is only $5.97 above the open, 4.7% of 15-minute ATR, with 866 seconds remaining. Despite a short rebound and positive spot returns, 1-minute momentum remains bearish with RSI 39.7, a negative MACD histogram and a 0.21% decline over 20 bars. Bearish 1-hour and 6-hour trends favor renewed selling.
+07:30:41 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140945-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+07:30:42 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.36 — placing PAPER order
+07:30:42 - BTC PAPER position confirmed | fill 0.36 | size 500 | simulated entry fees 0.0000 (current ask)
+07:30:42 - BTC Holding PAPER DOWN to market resolution
+07:44:36 - BTC Waiting for market data
+07:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+07:45:01 - BTC Waiting for market data
+07:45:03 - BTC PAPER DOWN closed | entry 0.36 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +320.0000 | held_to_resolution
+07:45:05 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC140945-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140945-45-DOWN-1751990671
+07:45:35 - BTC New PAPER session (KXBTC15M-26DEC141000-00, shard 2)
+07:45:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+07:45:35 - BTC Requesting OPENAI analysis and credit charge
+07:45:42 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1154 | tokens in/out/reasoning=6876/191/81
+07:45:42 - BTC AI reason | BTC is only 0.051% above the open, roughly 0.18 of 15-minute ATR, with 864 seconds remaining. Despite positive short-term spot returns, the 1-minute five-bar return is -0.393%, RSI is 39.1 and MACD histogram is negative. The previous 15-minute candle rejected 46956 and closed at its low. Bearish trends across all four timeframes favor renewed selling.
+07:45:42 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141000-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+07:45:43 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.43 — placing PAPER order
+07:45:43 - BTC PAPER position confirmed | fill 0.43 | size 500 | simulated entry fees 0.0000 (current ask)
+07:45:43 - BTC Holding PAPER DOWN to market resolution
+07:59:35 - BTC Waiting for market data
+08:00:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+08:00:02 - BTC Waiting for market data
+08:00:11 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141000-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141000-00-DOWN-1752891484
+08:00:13 - BTC PAPER DOWN closed | entry 0.43 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +285.0000 | held_to_resolution
+08:00:35 - BTC New PAPER session (KXBTC15M-26DEC141015-15, shard 2)
+08:00:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+08:00:35 - BTC Requesting OPENAI analysis and credit charge
+08:00:41 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1133 | tokens in/out/reasoning=6853/199/100
+08:00:41 - BTC AI reason | BTC is only 8.28 above the open, about 6% of 15-minute ATR, with 866 seconds remaining. Both spot series show a modest rebound, but 1-minute returns are -0.29% over 10 bars and -0.65% over 20. Five consecutive red 15-minute candles and bearish trends across all four timeframes favor renewed selling.
+08:00:41 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141015-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+08:00:42 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.44 — placing PAPER order
+08:00:42 - BTC PAPER position confirmed | fill 0.44 | size 500 | simulated entry fees 0.0000 (current ask)
+08:00:42 - BTC Holding PAPER DOWN to market resolution
+08:14:44 - BTC Waiting for market data
+08:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+08:15:00 - BTC Waiting for market data
+08:15:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+08:15:05 - BTC PAPER DOWN closed | entry 0.44 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -220.0000 | held_to_resolution
+08:15:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141015-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141015-15-DOWN-1753790484
+08:15:06 - BTC New PAPER session (KXBTC15M-26DEC141030-30, shard 2)
+08:15:06 - BTC Requesting AI analytics with 14.90 minutes remaining
+08:15:06 - BTC Requesting OPENAI analysis and credit charge
+08:15:13 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1112 | tokens in/out/reasoning=6868/214/111
+08:15:13 - BTC AI reason | BTC is only 1.17 above the open with 897 seconds remaining, negligible versus the 15-minute ATR of 145.32. Despite a modest spot rebound, negative 5- and 10-minute returns, a declining 1-minute regression (R² 0.79), and a negative MACD histogram favor renewed selling. Bearish 1-hour and 6-hour trends reinforce that outlook.
+08:15:13 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141030-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+08:15:13 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.49 — placing PAPER order
+08:15:13 - BTC PAPER position confirmed | fill 0.49 | size 500 | simulated entry fees 0.0000 (current ask)
+08:15:13 - BTC Holding PAPER DOWN to market resolution
+08:29:43 - BTC Waiting for market data
+08:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+08:30:01 - BTC Waiting for market data
+08:30:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141030-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141030-30-DOWN-1754662281
+08:30:06 - BTC PAPER DOWN closed | entry 0.49 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -245.0000 | held_to_resolution
+08:30:36 - BTC New PAPER session (KXBTC15M-26DEC141045-45, shard 2)
+08:30:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+08:30:36 - BTC Requesting OPENAI analysis and credit charge
+08:30:42 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1091 | tokens in/out/reasoning=6859/285/174
+08:30:42 - BTC AI reason | BTC is only $4.02 above the open with 866 seconds remaining, versus a $158.35 15m ATR. Despite bullish 1m momentum, both spot series show negative recent returns, and adjusted spot is $29.49 below the open. A 15m Bollinger z-score of +2.56 near resistance at $47,169.57 and bearish 1H and 6H trends favor a pullback.
+08:30:42 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141045-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+08:30:43 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.58 — placing PAPER order
+08:30:43 - BTC PAPER position confirmed | fill 0.58 | size 500 | simulated entry fees 0.0000 (current ask)
+08:30:43 - BTC Holding PAPER DOWN to market resolution
+08:44:39 - BTC Waiting for market data
+08:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+08:45:00 - BTC Waiting for market data
+08:45:03 - BTC PAPER DOWN closed | entry 0.58 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +210.0000 | held_to_resolution
+08:45:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141045-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141045-45-DOWN-1755591828
+08:45:41 - BTC New PAPER session (KXBTC15M-26DEC141100-00, shard 2)
+08:45:41 - BTC Requesting AI analytics with 14.32 minutes remaining
+08:45:41 - BTC Requesting OPENAI analysis and credit charge
+08:45:48 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1070 | tokens in/out/reasoning=6843/314/204
+08:45:48 - BTC AI reason | BTC is 30.04 below its open, just 0.19 times the 15-minute ATR with 859 seconds remaining. The rebound stalled below 47,174.75 resistance, the live 1-minute bar is at its low, and both spot series show negative 5- and 15-sample returns. Negative 1-minute MACD histogram and bearish 1-hour and 6-hour trends favor downside despite the recent rebound.
+08:45:48 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141100-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+08:45:48 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.63 — placing PAPER order
+08:45:48 - BTC PAPER position confirmed | fill 0.63 | size 500 | simulated entry fees 0.0000 (current ask)
+08:45:48 - BTC Holding PAPER DOWN to market resolution
+09:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+09:00:01 - BTC Waiting for market data
+09:00:02 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141100-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141100-00-DOWN-1756497406
+09:00:04 - BTC PAPER DOWN closed | entry 0.63 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +185.0000 | held_to_resolution
+09:00:36 - BTC New PAPER session (KXBTC15M-26DEC141115-15, shard 2)
+09:00:36 - BTC Requesting AI analytics with 14.42 minutes remaining
+09:00:36 - BTC Requesting OPENAI analysis and credit charge
+09:00:42 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1049 | tokens in/out/reasoning=6846/285/186
+09:00:42 - BTC AI reason | BTC is 0.030% below the open with 864 seconds left, a small gap relative to 0.352% ATR. The rebound stalled near the 1-minute EMA 21. Both spot series show negative 20-sample slopes, while 1-minute RSI of 47.1 and a negative MACD histogram align with bearish 1H and 6H trends.
+09:00:42 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141115-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+09:00:43 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.56 — placing PAPER order
+09:00:43 - BTC PAPER position confirmed | fill 0.56 | size 500 | simulated entry fees 0.0000 (current ask)
+09:00:43 - BTC Holding PAPER DOWN to market resolution
+09:14:36 - BTC Waiting for market data
+09:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+09:15:00 - BTC Waiting for market data
+09:15:11 - BTC PAPER DOWN closed | entry 0.56 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -280.0000 | held_to_resolution
+09:15:11 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141115-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141115-15-DOWN-1757391656
+09:15:35 - BTC New PAPER session (KXBTC15M-26DEC141130-30, shard 2)
+09:15:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+09:15:35 - BTC Requesting OPENAI analysis and credit charge
+09:15:42 - BTC OPENAI GPT-6.3 Astra decision | UP | credits charged | remaining credit=1028 | tokens in/out/reasoning=6827/305/192
+09:15:42 - BTC AI reason | BTC is 23.52 above the open at the live candle high. Bullish 1m EMA alignment, a 0.419% gain over 20 minutes, positive 1m and 15m MACD histograms, and positive five-observation returns in both spot series favor continuation. The lead is only 0.14 of 15m ATR with 865 seconds remaining, and bearish 1h and 6h trends limit confidence.
+09:15:42 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141130-30 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+09:15:42 - BTC OPENAI GPT-6.3 Astra chose UP | Obey_model=YES | trade side=UP | current ask 0.59 — placing PAPER order
+09:15:42 - BTC PAPER position confirmed | fill 0.59 | size 500 | simulated entry fees 0.0000 (current ask)
+09:15:42 - BTC Holding PAPER UP to market resolution
+09:29:45 - BTC Waiting for market data
+09:30:01 - BTC PAPER UP held to resolution | PnL settlement pending
+09:30:01 - BTC Waiting for market data
+09:30:03 - BTC PAPER UP closed | entry 0.59 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -295.0000 | held_to_resolution
+09:30:05 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141130-30 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141130-30-UP-1758290781
+09:30:36 - BTC New PAPER session (KXBTC15M-26DEC141145-45, shard 2)
+09:30:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+09:30:36 - BTC Requesting OPENAI analysis and credit charge
+09:30:42 - BTC OPENAI GPT-6.3 Astra decision | UP | credits charged | remaining credit=1007 | tokens in/out/reasoning=6827/194/107
+09:30:42 - BTC AI reason | BTC is 0.083% above the open, with a 0.154% three-minute rebound and the live candle at its high. Positive raw spot momentum, bullish 15-minute EMA alignment and a positive MACD histogram favor continuation. Bearish longer-term trends, mixed adjusted spot returns and 865 seconds remaining limit conviction.
+09:30:42 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141145-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+09:30:42 - BTC OPENAI GPT-6.3 Astra chose UP | Obey_model=YES | trade side=UP | current ask 0.65 — placing PAPER order
+09:30:42 - BTC PAPER position confirmed | fill 0.65 | size 500 | simulated entry fees 0.0000 (current ask)
+09:30:42 - BTC Holding PAPER UP to market resolution
+09:44:38 - BTC Waiting for market data
+09:45:01 - BTC PAPER UP held to resolution | PnL settlement pending
+09:45:01 - BTC Waiting for market data
+09:45:03 - BTC PAPER UP closed | entry 0.65 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -325.0000 | held_to_resolution
+09:45:05 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141145-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141145-45-UP-1759191031
+09:45:36 - BTC New PAPER session (KXBTC15M-26DEC141200-00, shard 2)
+09:45:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+09:45:36 - BTC Requesting OPENAI analysis and credit charge
+09:45:42 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=986 | tokens in/out/reasoning=6884/225/127
+09:45:42 - BTC AI reason | BTC is only $3.49 below the open with 866 seconds remaining, and 1m RSI of 24.3 suggests rebound risk. However, four consecutive red 1m candles closed near their lows, price breached prior 1m support, and both spot series show negative 15-sample returns. Bearish 1h and 6h trends favor continued selling.
+09:45:42 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141200-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+09:45:43 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.55 — placing PAPER order
+09:45:43 - BTC PAPER position confirmed | fill 0.55 | size 500 | simulated entry fees 0.0000 (current ask)
+09:45:43 - BTC Holding PAPER DOWN to market resolution
+09:59:41 - BTC Waiting for market data
+10:00:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+10:00:02 - BTC Waiting for market data
+10:00:11 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141200-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141200-00-DOWN-1760091671
+10:00:12 - BTC PAPER DOWN closed | entry 0.55 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -275.0000 | held_to_resolution
+10:00:34 - BTC New PAPER session (KXBTC15M-26DEC141215-15, shard 2)
+10:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+10:00:34 - BTC Requesting OPENAI analysis and credit charge
+10:00:45 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=965 | tokens in/out/reasoning=6890/339/236
+10:00:45 - BTC AI reason | BTC is $7.14 below the open with 865 seconds remaining, a small deficit relative to the $187.75 ATR. The eight-minute rebound stalled below the 1m EMA55, both spot series have negative 1- and 15-step returns, and the live bar is near its low. Bearish EMA alignment across 15m, 1h and 6h favors renewed selling.
+10:00:45 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141215-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+10:00:45 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.56 — placing PAPER order
+10:00:45 - BTC PAPER position confirmed | fill 0.56 | size 500 | simulated entry fees 0.0000 (current ask)
+10:00:45 - BTC Holding PAPER DOWN to market resolution
+10:14:39 - BTC Waiting for market data
+10:15:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+10:15:02 - BTC Waiting for market data
+10:15:05 - BTC PAPER DOWN closed | entry 0.56 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +220.0000 | held_to_resolution
+10:15:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141215-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141215-15-DOWN-1760994390
+10:15:38 - BTC New PAPER session (KXBTC15M-26DEC141230-30, shard 2)
+10:15:38 - BTC Requesting AI analytics with 14.37 minutes remaining
+10:15:38 - BTC Requesting OPENAI analysis and credit charge
+10:15:43 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=944 | tokens in/out/reasoning=6849/200/104
+10:15:43 - BTC AI reason | BTC is only 0.025% above the open, equivalent to 6.3% of 15-minute ATR, with 863 seconds remaining. Despite the initial bounce, adjusted spot is below the open. The 1-minute regression slopes are negative, RSI is 41, and MACD histogram is negative. Bearish alignment across all four timeframes favors renewed selling.
+10:15:43 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141230-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+10:15:44 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.48 — placing PAPER order
+10:15:44 - BTC PAPER position confirmed | fill 0.48 | size 500 | simulated entry fees 0.0000 (current ask)
+10:15:44 - BTC Holding PAPER DOWN to market resolution
+10:29:57 - BTC Waiting for market data
+10:30:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+10:30:02 - BTC Waiting for market data
+10:30:04 - BTC PAPER DOWN closed | entry 0.48 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +260.0000 | held_to_resolution
+10:30:05 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141230-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141230-30-DOWN-1761892578
+10:30:37 - BTC New PAPER session (KXBTC15M-26DEC141245-45, shard 2)
+10:30:37 - BTC Requesting AI analytics with 14.38 minutes remaining
+10:30:37 - BTC Requesting OPENAI analysis and credit charge
+10:30:43 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=923 | tokens in/out/reasoning=6875/323/208
+10:30:43 - BTC AI reason | BTC is only 4.08 above the open versus a 15-minute ATR of 183.33, with 866 seconds remaining. Despite a 0.027% rebound over three 1-minute bars, BTC is down 0.198% over ten. Both spot series have negative 20-sample slopes, and the 15-minute downtrend (10-bar R² of 0.91) aligns with bearish 1-hour and 6-hour trends.
+10:30:44 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141245-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+10:30:44 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.44 — placing PAPER order
+10:30:44 - BTC PAPER position confirmed | fill 0.44 | size 500 | simulated entry fees 0.0000 (current ask)
+10:30:44 - BTC Holding PAPER DOWN to market resolution
+10:44:39 - BTC Waiting for market data
+10:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+10:45:00 - BTC Waiting for market data
+10:45:09 - BTC PAPER DOWN closed | entry 0.44 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -220.0000 | held_to_resolution
+10:45:11 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141245-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141245-45-DOWN-1762793390
+10:45:35 - BTC New PAPER session (KXBTC15M-26DEC141300-00, shard 2)
+10:45:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+10:45:35 - BTC Requesting OPENAI analysis and credit charge
+10:45:43 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=902 | tokens in/out/reasoning=6856/316/214
+10:45:43 - BTC AI reason | BTC is $15.38 below the open at the live candle's low. The gap is small with 866 seconds remaining, but the rebound is fading: three- and five-minute returns are -0.13% and -0.12%, and both spot series have negative five-observation returns. Bearish EMA ordering on 15M, 1H and 6H reinforces the downside bias.
+10:45:43 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141300-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+10:45:44 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.61 — placing PAPER order
+10:45:44 - BTC PAPER position confirmed | fill 0.61 | size 500 | simulated entry fees 0.0000 (current ask)
+10:45:44 - BTC Holding PAPER DOWN to market resolution
+10:59:41 - BTC Waiting for market data
+11:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+11:00:01 - BTC Waiting for market data
+11:00:06 - BTC PAPER DOWN closed | entry 0.61 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +195.0000 | held_to_resolution
+11:00:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141300-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141300-00-DOWN-1763693031
+11:00:31 - BTC New PAPER session (KXBTC15M-26DEC141315-15, shard 2)
+11:00:31 - BTC Requesting AI analytics with 14.48 minutes remaining
+11:00:31 - BTC Requesting OPENAI analysis and credit charge
+11:00:39 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=873 | tokens in/out/reasoning=6860/268/164
+11:00:39 - BTC AI reason | BTC is only $1.29 below the open with 869 seconds remaining, but 13 consecutive red 1-minute candles, a consistent downward regression (R² 0.95), and a break below 15-minute support favor continuation. Both spot series trend lower over 20 observations, and all four timeframes are bearish, outweighing rebound risk from oversold 1-minute RSI of 21.3.
+11:00:39 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141315-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+11:00:39 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.47 — placing PAPER order
+11:00:39 - BTC PAPER position confirmed | fill 0.47 | size 500 | simulated entry fees 0.0000 (current ask)
+11:00:39 - BTC Holding PAPER DOWN to market resolution
+11:14:39 - BTC Waiting for market data
+11:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+11:15:00 - BTC Waiting for market data
+11:15:08 - BTC PAPER DOWN closed | entry 0.47 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +265.0000 | held_to_resolution
+11:15:12 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141315-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141315-15-DOWN-1764588218
+11:15:36 - BTC New PAPER session (KXBTC15M-26DEC141330-30, shard 2)
+11:15:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+11:15:36 - BTC Requesting OPENAI analysis and credit charge
+11:15:45 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=860 | tokens in/out/reasoning=6871/306/202
+11:15:45 - BTC AI reason | BTC is 0.027% below the open with 864 seconds remaining, a small gap versus 15m ATR of 0.394%. However, BTC fell 0.191% over five 1m bars, both spot series show negative five-interval returns, and price sits at the live candle's low below prior hourly support. Bearish alignment across all four timeframes favors continuation despite rebound risk.
+11:15:45 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141330-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+11:15:46 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.59 — placing PAPER order
+11:15:46 - BTC PAPER position confirmed | fill 0.59 | size 500 | simulated entry fees 0.0000 (current ask)
+11:15:46 - BTC Holding PAPER DOWN to market resolution
+11:29:42 - BTC Waiting for market data
+11:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+11:30:01 - BTC Waiting for market data
+11:30:11 - BTC PAPER DOWN closed | entry 0.59 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -295.0000 | held_to_resolution
+11:30:11 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141330-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141330-30-DOWN-1765494437
+11:30:35 - BTC New PAPER session (KXBTC15M-26DEC141345-45, shard 2)
+11:30:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+11:30:35 - BTC Requesting OPENAI analysis and credit charge
+11:30:43 - BTC OPENAI GPT-6.3 Astra decision | UP | credits charged | remaining credit=839 | tokens in/out/reasoning=6849/428/322
+11:30:43 - BTC AI reason | BTC is $15.13 above the open at the live candle's high. Both spot series gained over 5 and 15 observations, while the positive 1-minute 20-bar slope (R² 0.77), RSI of 57.6 and positive MACD histogram favor continued recovery. The edge is slight given negative 3- and 5-minute returns, bearish higher timeframes and 865 seconds remaining.
+11:30:43 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141345-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+11:30:44 - BTC OPENAI GPT-6.3 Astra chose UP | Obey_model=YES | trade side=UP | current ask 0.60 — placing PAPER order
+11:30:44 - BTC PAPER position confirmed | fill 0.60 | size 500 | simulated entry fees 0.0000 (current ask)
+11:30:44 - BTC Holding PAPER UP to market resolution
+11:44:51 - BTC Waiting for market data
+11:45:00 - BTC PAPER UP held to resolution | PnL settlement pending
+11:45:00 - BTC Waiting for market data
+11:45:06 - BTC PAPER UP closed | entry 0.60 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +200.0000 | held_to_resolution
+11:45:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141345-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141345-45-UP-1766393046
+11:45:35 - BTC New PAPER session (KXBTC15M-26DEC141400-00, shard 2)
+11:45:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+11:45:35 - BTC Requesting OPENAI analysis and credit charge
+11:45:42 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=818 | tokens in/out/reasoning=6866/248/154
+11:45:42 - BTC AI reason | BTC is 5.48 below the open with 864 seconds remaining. Despite a strong 1-minute uptrend, momentum has faded near 46,741.72 resistance. One- and three-bar returns are negative, both spot series declined over five samples, and bearish EMA ordering across 15-minute, hourly and 6-hour timeframes favors a pullback.
+11:45:42 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141400-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+11:45:42 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.64 — placing PAPER order
+11:45:42 - BTC PAPER position confirmed | fill 0.64 | size 500 | simulated entry fees 0.0000 (current ask)
+11:45:42 - BTC Holding PAPER DOWN to market resolution
+11:59:41 - BTC Waiting for market data
+12:00:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+12:00:02 - BTC Waiting for market data
+12:00:11 - BTC PAPER DOWN closed | entry 0.64 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +180.0000 | held_to_resolution
+12:00:12 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141400-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141400-00-DOWN-1767291203
+12:00:31 - BTC New PAPER session (KXBTC15M-26DEC141415-15, shard 2)
+12:00:31 - BTC Requesting AI analytics with 14.48 minutes remaining
+12:00:31 - BTC Requesting OPENAI analysis and credit charge
+12:00:38 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=797 | tokens in/out/reasoning=6841/221/110
+12:00:38 - BTC AI reason | BTC is only 0.006% above the open versus 0.369% 15m ATR, with 870 seconds remaining. Both spot series are rising, but the last two completed 1m bars closed at their lows after rejection near 46,741. Negative 3- and 5-minute returns and bearish 1m and 15m MACD histograms align with broader 1h and 6h downtrends.
+12:00:38 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141415-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+12:00:39 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.45 — placing PAPER order
+12:00:39 - BTC PAPER position confirmed | fill 0.45 | size 500 | simulated entry fees 0.0000 (current ask)
+12:00:39 - BTC Holding PAPER DOWN to market resolution
+12:14:39 - BTC Waiting for market data
+12:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+12:15:02 - BTC Waiting for market data
+12:15:05 - BTC PAPER DOWN closed | entry 0.45 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +275.0000 | held_to_resolution
+12:15:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141415-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141415-15-DOWN-1768187953
+12:15:34 - BTC New PAPER session (KXBTC15M-26DEC141430-30, shard 2)
+12:15:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+12:15:34 - BTC Requesting OPENAI analysis and credit charge
+12:15:44 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=776 | tokens in/out/reasoning=6832/349/251
+12:15:44 - BTC AI reason | BTC is $17.02 above the open, only 10% of 15-minute ATR, with 866 seconds remaining. The rebound has mixed spot confirmation. The negative 1-minute MACD histogram, declining 20-bar regression (R² 0.68), and bearish EMA ordering across 15M, 1H and 6H favor a reversal below the open.
+12:15:44 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141430-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+12:15:45 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.40 — placing PAPER order
+12:15:45 - BTC PAPER position confirmed | fill 0.40 | size 500 | simulated entry fees 0.0000 (current ask)
+12:15:45 - BTC Holding PAPER DOWN to market resolution
+12:29:37 - BTC Waiting for market data
+12:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+12:30:01 - BTC Waiting for market data
+12:30:08 - BTC PAPER DOWN closed | entry 0.40 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -200.0000 | held_to_resolution
+12:30:12 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141430-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141430-30-DOWN-1769093500
+12:30:36 - BTC New PAPER session (KXBTC15M-26DEC141445-45, shard 2)
+12:30:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+12:30:36 - BTC Requesting OPENAI analysis and credit charge
+12:30:41 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=755 | tokens in/out/reasoning=6846/234/134
+12:30:41 - BTC AI reason | BTC is only $11.66 above the open, 7.3% of 15-minute ATR, with 865 seconds remaining. Negative 3-, 5- and 10-minute returns and a negative 1-minute MACD histogram align with bearish hourly and 6-hour trends. Adjusted spot does not confirm the raw spot rebound over 15 samples, weakening the case for continuation.
+12:30:41 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141445-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+12:30:42 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.46 — placing PAPER order
+12:30:42 - BTC PAPER position confirmed | fill 0.46 | size 500 | simulated entry fees 0.0000 (current ask)
+12:30:42 - BTC Holding PAPER DOWN to market resolution
+12:44:44 - BTC Waiting for market data
+12:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+12:45:00 - BTC Waiting for market data
+12:45:09 - BTC PAPER DOWN closed | entry 0.46 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -230.0000 | held_to_resolution
+12:45:11 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141445-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141445-45-DOWN-1769991000
+12:45:39 - BTC New PAPER session (KXBTC15M-26DEC141500-00, shard 2)
+12:45:39 - BTC Requesting AI analytics with 14.35 minutes remaining
+12:45:39 - BTC Requesting OPENAI analysis and credit charge
+12:45:48 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=734 | tokens in/out/reasoning=6851/348/251
+12:45:48 - BTC AI reason | BTC is $11.12 below the open and at the live candle's low. Both spot series show negative returns, and the rally stalled near 46,797 with a 1m Bollinger z-score of 1.90. Strong 1m momentum and 862 seconds remaining allow a rebound, but bearish 1h and 6h trends favor a pullback.
+12:45:48 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141500-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+12:45:48 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.63 — placing PAPER order
+12:45:48 - BTC PAPER position confirmed | fill 0.63 | size 500 | simulated entry fees 0.0000 (current ask)
+12:45:48 - BTC Holding PAPER DOWN to market resolution
+12:59:46 - BTC Waiting for market data
+13:00:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+13:00:03 - BTC Waiting for market data
+13:00:06 - BTC PAPER DOWN closed | entry 0.63 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +185.0000 | held_to_resolution
+13:00:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141500-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141500-00-DOWN-1770896906
+13:00:33 - BTC New PAPER session (KXBTC15M-26DEC141515-15, shard 2)
+13:00:33 - BTC Requesting AI analytics with 14.45 minutes remaining
+13:00:33 - BTC Requesting OPENAI analysis and credit charge
+13:00:39 - BTC OPENAI GPT-6.3 Astra decision | UP | credits charged | remaining credit=713 | tokens in/out/reasoning=6823/216/123
+13:00:39 - BTC AI reason | BTC is at the live candle high, 0.039% above open. All five 1-minute return windows are positive, RSI is 62.3, and both spot series gained over 15 samples. Positive 15-minute momentum favors continuation, though the lead is only 0.12 ATR with 867 seconds remaining and bearish higher-timeframe trends.
+13:00:39 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141515-15 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+13:00:40 - BTC OPENAI GPT-6.3 Astra chose UP | Obey_model=YES | trade side=UP | current ask 0.76 — placing PAPER order
+13:00:40 - BTC PAPER position confirmed | fill 0.76 | size 500 | simulated entry fees 0.0000 (current ask)
+13:00:40 - BTC Holding PAPER UP to market resolution
+13:14:40 - BTC Waiting for market data
+13:15:01 - BTC PAPER UP held to resolution | PnL settlement pending
+13:15:01 - BTC Waiting for market data
+13:15:04 - BTC PAPER UP closed | entry 0.76 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -380.0000 | held_to_resolution
+13:15:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141515-15 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141515-15-UP-1771788609
+13:15:41 - BTC New PAPER session (KXBTC15M-26DEC141530-30, shard 2)
+13:15:41 - BTC Requesting AI analytics with 14.32 minutes remaining
+13:15:41 - BTC Requesting OPENAI analysis and credit charge
+13:15:51 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=684 | tokens in/out/reasoning=6854/244/140
+13:15:51 - BTC AI reason | BTC is 0.068% below the open and trading at the live candle low after breaking 1-minute support at 46,575.52. The 10-minute decline of 0.406% has strong consistency (R² 0.94). Falling raw spot and bearish trends across all four timeframes favor continuation despite oversold 1-minute RSI of 24.4 and an adjusted spot rebound.
+13:15:51 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141530-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+13:15:52 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.61 — placing PAPER order
+13:15:52 - BTC PAPER position confirmed | fill 0.61 | size 500 | simulated entry fees 0.0000 (current ask)
+13:15:52 - BTC Holding PAPER DOWN to market resolution
+13:29:44 - BTC Waiting for market data
+13:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+13:30:01 - BTC Waiting for market data
+13:30:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141530-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141530-30-DOWN-1772700781
+13:30:06 - BTC PAPER DOWN closed | entry 0.61 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +195.0000 | held_to_resolution
+13:30:36 - BTC New PAPER session (KXBTC15M-26DEC141545-45, shard 2)
+13:30:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+13:30:36 - BTC Requesting OPENAI analysis and credit charge
+13:30:45 - BTC OPENAI GPT-6.3 Astra decision | UP | credits charged | remaining credit=671 | tokens in/out/reasoning=6846/326/231
+13:30:45 - BTC AI reason | BTC is 0.067% above the open at the live candle's high after two rebounds near 46,500. Both spot series show positive 5- and 15-interval returns, and the 1-minute MACD histogram is positive. Immediate buying pressure gives UP a slight edge, though bearish higher timeframes and 866 seconds remaining leave substantial reversal risk.
+13:30:45 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141545-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+13:30:45 - BTC OPENAI GPT-6.3 Astra chose UP | Obey_model=YES | trade side=UP | current ask 0.68 — placing PAPER order
+13:30:45 - BTC PAPER position confirmed | fill 0.68 | size 500 | simulated entry fees 0.0000 (current ask)
+13:30:45 - BTC Holding PAPER UP to market resolution
+13:44:48 - BTC Waiting for market data
+13:45:01 - BTC PAPER UP held to resolution | PnL settlement pending
+13:45:01 - BTC Waiting for market data
+13:45:11 - BTC PAPER UP closed | entry 0.68 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +160.0000 | held_to_resolution
+13:45:11 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141545-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141545-45-UP-1773594312
+13:45:37 - BTC New PAPER session (KXBTC15M-26DEC141600-00, shard 2)
+13:45:37 - BTC Requesting AI analytics with 14.38 minutes remaining
+13:45:37 - BTC Requesting OPENAI analysis and credit charge
+13:45:43 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1150 | tokens in/out/reasoning=6865/216/110
+13:45:43 - BTC AI reason | BTC is just $0.87 below the open with 864 seconds remaining, a negligible gap relative to the $146.53 ATR. Despite improving raw spot returns, five of the last six completed 1m candles were red after rejection near $46,592. Negative 3m and 5m returns, RSI below 50 and bearish 15m, 1h and 6h trends favor downside continuation.
+13:45:43 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141600-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+13:45:44 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.45 — placing PAPER order
+13:45:45 - BTC PAPER position confirmed | fill 0.45 | size 500 | simulated entry fees 0.0000 (current ask)
+13:45:45 - BTC Holding PAPER DOWN to market resolution
+13:59:37 - BTC Waiting for market data
+14:00:03 - BTC PAPER DOWN held to resolution | PnL settlement pending
+14:00:03 - BTC Waiting for market data
+14:00:08 - BTC PAPER DOWN closed | entry 0.45 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +275.0000 | held_to_resolution
+14:00:12 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141600-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141600-00-DOWN-1774493375
+14:00:33 - BTC New PAPER session (KXBTC15M-26DEC141615-15, shard 2)
+14:00:33 - BTC Requesting AI analytics with 14.45 minutes remaining
+14:00:33 - BTC Requesting OPENAI analysis and credit charge
+14:00:40 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1129 | tokens in/out/reasoning=6863/223/130
+14:00:40 - BTC AI reason | BTC is $11.92 below the open with 868 seconds remaining. Although adjusted spot shows a short-term rebound, raw spot continues falling. Price broke the prior 20-minute low, with negative 1-minute MACD and a strong downward regression (R² 0.82). Bearish 15-minute, hourly and 6-hour trends favor continuation.
+14:00:40 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141615-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+14:00:41 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.53 — placing PAPER order
+14:00:41 - BTC PAPER position confirmed | fill 0.53 | size 500 | simulated entry fees 0.0000 (current ask)
+14:00:41 - BTC Holding PAPER DOWN to market resolution
+14:14:36 - BTC Waiting for market data
+14:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+14:15:01 - BTC Waiting for market data
+14:15:09 - BTC PAPER DOWN closed | entry 0.53 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +235.0000 | held_to_resolution
+14:15:11 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141615-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141615-15-DOWN-1775389500
+14:15:40 - BTC New PAPER session (KXBTC15M-26DEC141630-30, shard 2)
+14:15:40 - BTC Requesting AI analytics with 14.33 minutes remaining
+14:15:40 - BTC Requesting OPENAI analysis and credit charge
+14:15:48 - BTC OPENAI GPT-6.3 Astra decision | UP | credits charged | remaining credit=1108 | tokens in/out/reasoning=6858/336/237
+14:15:48 - BTC AI reason | BTC is 0.025% above the open at the live candle's high. The prior 15m candle recovered $252 from its low, 1m returns are positive over 1, 3, 5 and 10 bars, and both spot series are rising. This favors rebound continuation, though the small lead, 862 seconds remaining and bearish higher timeframes limit conviction.
+14:15:48 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141630-30 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+14:15:48 - BTC OPENAI GPT-6.3 Astra chose UP | Obey_model=YES | trade side=UP | current ask 0.59 — placing PAPER order
+14:15:48 - BTC PAPER position confirmed | fill 0.59 | size 500 | simulated entry fees 0.0000 (current ask)
+14:15:48 - BTC Holding PAPER UP to market resolution
+14:29:43 - BTC Waiting for market data
+14:30:01 - BTC PAPER UP held to resolution | PnL settlement pending
+14:30:01 - BTC Waiting for market data
+14:30:06 - BTC PAPER UP closed | entry 0.59 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -295.0000 | held_to_resolution
+14:30:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141630-30 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141630-30-UP-1776297062
+14:30:41 - BTC New PAPER session (KXBTC15M-26DEC141645-45, shard 2)
+14:30:41 - BTC Requesting AI analytics with 14.33 minutes remaining
+14:30:41 - BTC Requesting OPENAI analysis and credit charge
+14:30:46 - BTC OPENAI GPT-6.3 Astra decision | UP | credits charged | remaining credit=1087 | tokens in/out/reasoning=6865/256/158
+14:30:46 - BTC AI reason | BTC is 25.70 above the open at the live candle's high. The last three completed 1-minute bars closed at their highs, the MACD histogram is positive, and both spot series show positive returns across all supplied horizons. Immediate buying pressure favors continuation, though the lead is only 0.17 of 15-minute ATR with 861 seconds remaining and broader trends bearish.
+14:30:46 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141645-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+14:30:47 - BTC OPENAI GPT-6.3 Astra chose UP | Obey_model=YES | trade side=UP | current ask 0.61 — placing PAPER order
+14:30:47 - BTC PAPER position confirmed | fill 0.61 | size 500 | simulated entry fees 0.0000 (current ask)
+14:30:47 - BTC Holding PAPER UP to market resolution
+14:44:35 - BTC Waiting for market data
+14:45:00 - BTC PAPER UP held to resolution | PnL settlement pending
+14:45:00 - BTC Waiting for market data
+14:45:11 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141645-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141645-45-UP-1777196015
+14:45:12 - BTC PAPER UP closed | entry 0.61 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -305.0000 | held_to_resolution
+14:45:35 - BTC New PAPER session (KXBTC15M-26DEC141700-00, shard 2)
+14:45:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+14:45:35 - BTC Requesting OPENAI analysis and credit charge
+14:45:41 - BTC OPENAI GPT-6.3 Astra decision | UP | credits charged | remaining credit=1066 | tokens in/out/reasoning=6872/199/103
+14:45:41 - BTC AI reason | BTC is 0.129% above the open at the live candle's high, about 0.39 of 15-minute ATR. The three-minute return is +0.170%, 1-minute RSI is 53.9, and both spot series show positive momentum. Immediate buying pressure favors UP despite bearish higher timeframes and 865 seconds remaining for a possible reversal.
+14:45:41 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141700-00 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+14:45:41 - BTC OPENAI GPT-6.3 Astra chose UP | Obey_model=YES | trade side=UP | current ask 0.77 — placing PAPER order
+14:45:41 - BTC PAPER position confirmed | fill 0.77 | size 500 | simulated entry fees 0.0000 (current ask)
+14:45:41 - BTC Holding PAPER UP to market resolution
+14:59:37 - BTC Waiting for market data
+15:00:02 - BTC PAPER UP held to resolution | PnL settlement pending
+15:00:02 - BTC Waiting for market data
+15:00:09 - BTC PAPER UP closed | entry 0.77 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +115.0000 | held_to_resolution
+15:00:10 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141700-00 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141700-00-UP-1778090265
+15:00:34 - BTC New PAPER session (KXBTC15M-26DEC141715-15, shard 2)
+15:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+15:00:34 - BTC Requesting OPENAI analysis and credit charge
+15:00:41 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1045 | tokens in/out/reasoning=6845/291/189
+15:00:41 - BTC AI reason | BTC is only 0.033% above its open, roughly 10% of the 15-minute ATR, with 866 seconds remaining. Despite the spot rebound, 3-, 5- and 10-minute returns remain negative. The previous 15-minute candle rejected a rally and closed near its low. Bearish EMA alignment and negative MACD histograms across all four timeframes favor renewed selling.
+15:00:41 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141715-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+15:00:42 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.43 — placing PAPER order
+15:00:42 - BTC PAPER position confirmed | fill 0.43 | size 500 | simulated entry fees 0.0000 (current ask)
+15:00:42 - BTC Holding PAPER DOWN to market resolution
+15:14:51 - BTC Waiting for market data
+15:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+15:15:02 - BTC Waiting for market data
+15:15:12 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141715-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141715-15-DOWN-1778990968
+15:15:12 - BTC PAPER DOWN closed | entry 0.43 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +285.0000 | held_to_resolution
+15:15:36 - BTC New PAPER session (KXBTC15M-26DEC141730-30, shard 2)
+15:15:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+15:15:36 - BTC Requesting OPENAI analysis and credit charge
+15:15:42 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=1024 | tokens in/out/reasoning=6838/206/106
+15:15:43 - BTC AI reason | BTC is 0.0148% below the open with 866 seconds remaining. Despite rebound risk from 1M RSI of 29.1, the last three completed 1M candles closed at their lows, price broke prior 20-minute support, and both spot series show negative returns. Six consecutive red 15M candles and bearish 1H and 6H trends favor continuation.
+15:15:43 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141730-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+15:15:43 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.52 — placing PAPER order
+15:15:43 - BTC PAPER position confirmed | fill 0.52 | size 500 | simulated entry fees 0.0000 (current ask)
+15:15:43 - BTC Holding PAPER DOWN to market resolution
+15:29:37 - BTC Waiting for market data
+15:30:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+15:30:00 - BTC Waiting for market data
+15:30:12 - BTC PAPER DOWN closed | entry 0.52 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +240.0000 | held_to_resolution
+15:30:16 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141730-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141730-30-DOWN-1779892156
+15:30:36 - BTC New PAPER session (KXBTC15M-26DEC141745-45, shard 2)
+15:30:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+15:30:36 - BTC Requesting OPENAI analysis and credit charge
+15:30:43 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=995 | tokens in/out/reasoning=6846/285/187
+15:30:43 - BTC AI reason | BTC is only 11.32 above the open, just 7.8% of 15-minute ATR, with 865 seconds remaining. Raw spot is rising, but adjusted spot slipped over five samples. Negative 1-minute returns over 5, 10 and 20 bars, seven consecutive red 15-minute candles and bearish higher-timeframe trends favor a reversal below the open.
+15:30:43 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141745-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+15:30:44 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.37 — placing PAPER order
+15:30:44 - BTC PAPER position confirmed | fill 0.37 | size 500 | simulated entry fees 0.0000 (current ask)
+15:30:44 - BTC Holding PAPER DOWN to market resolution
+15:44:37 - BTC Waiting for market data
+15:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+15:45:00 - BTC Waiting for market data
+15:45:05 - BTC PAPER DOWN closed | entry 0.37 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +315.0000 | held_to_resolution
+15:45:05 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141745-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141745-45-DOWN-1780792984
+15:45:33 - BTC New PAPER session (KXBTC15M-26DEC141800-00, shard 2)
+15:45:33 - BTC Requesting AI analytics with 14.45 minutes remaining
+15:45:33 - BTC Requesting OPENAI analysis and credit charge
+15:45:40 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=982 | tokens in/out/reasoning=6845/189/102
+15:45:40 - BTC AI reason | BTC is 0.057% below the open, trading at the live candle low beneath prior support. Five consecutive closed 1m candles were red, both spot series show negative five-period returns, and all four timeframes are bearish. Oversold RSI and 866 seconds remaining create rebound risk, but sustained selling pressure favors continuation.
+15:45:40 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141800-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+15:45:41 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.57 — placing PAPER order
+15:45:41 - BTC PAPER position confirmed | fill 0.57 | size 500 | simulated entry fees 0.0000 (current ask)
+15:45:41 - BTC Holding PAPER DOWN to market resolution
+15:59:37 - BTC Waiting for market data
+16:00:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+16:00:02 - BTC Waiting for market data
+16:00:05 - BTC PAPER DOWN closed | entry 0.57 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +215.0000 | held_to_resolution
+16:00:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141800-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141800-00-DOWN-1781689750
+16:00:32 - BTC New PAPER session (KXBTC15M-26DEC141815-15, shard 2)
+16:00:32 - BTC Requesting AI analytics with 14.47 minutes remaining
+16:00:32 - BTC Requesting OPENAI analysis and credit charge
+16:00:39 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=961 | tokens in/out/reasoning=6846/211/100
+16:00:39 - BTC AI reason | BTC is 0.029% below the open with 866 seconds remaining. The deficit is small relative to 15-minute ATR, but the rebound stalled below the 1-minute EMA8. Raw spot trends lower, 1-minute returns are negative over 10 and 20 bars, and all four timeframes are bearish. Oversold RSI and improving 1-minute MACD suggest rebound risk, but the 6-hour support break favors continued selling.
+16:00:39 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141815-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+16:00:40 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.61 — placing PAPER order
+16:00:40 - BTC PAPER position confirmed | fill 0.61 | size 500 | simulated entry fees 0.0000 (current ask)
+16:00:40 - BTC Holding PAPER DOWN to market resolution
+16:14:54 - BTC Waiting for market data
+16:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+16:15:01 - BTC Waiting for market data
+16:15:06 - BTC PAPER DOWN closed | entry 0.61 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -305.0000 | held_to_resolution
+16:15:07 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141815-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141815-15-DOWN-1782588421
+16:15:36 - BTC New PAPER session (KXBTC15M-26DEC141830-30, shard 2)
+16:15:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+16:15:36 - BTC Requesting OPENAI analysis and credit charge
+16:15:44 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=940 | tokens in/out/reasoning=6854/286/181
+16:15:44 - BTC AI reason | BTC is 0.064% below the open with 864 seconds remaining. The rebound stalled at 45,369, followed by a 0.183% three-minute decline. Price is below all three 1m EMAs, and raw spot is falling. Bearish 15m, 1h and 6h trends outweigh rising adjusted spot and oversold 15m RSI, though reversal risk remains.
+16:15:44 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141830-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+16:15:44 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.52 — placing PAPER order
+16:15:44 - BTC PAPER position confirmed | fill 0.52 | size 500 | simulated entry fees 0.0000 (current ask)
+16:15:44 - BTC Holding PAPER DOWN to market resolution
+16:29:47 - BTC Waiting for market data
+16:30:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+16:30:00 - BTC Waiting for market data
+16:30:05 - BTC PAPER DOWN closed | entry 0.52 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -260.0000 | held_to_resolution
+16:30:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141830-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141830-30-DOWN-1783493296
+16:30:39 - BTC New PAPER session (KXBTC15M-26DEC141845-45, shard 2)
+16:30:39 - BTC Requesting AI analytics with 14.35 minutes remaining
+16:30:39 - BTC Requesting OPENAI analysis and credit charge
+16:30:45 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=919 | tokens in/out/reasoning=6852/212/107
+16:30:45 - BTC AI reason | BTC is 0.018% below its open with 860 seconds remaining, a small gap relative to 15m ATR. Despite positive 1m RSI and MACD, the 10-bar regression is nearly flat and both spot series show consistent declines. Price remains below broken 6h support at 45,660, with bearish 15m, 1h and 6h trends favoring renewed selling.
+16:30:45 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141845-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+16:30:46 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.61 — placing PAPER order
+16:30:46 - BTC PAPER position confirmed | fill 0.61 | size 500 | simulated entry fees 0.0000 (current ask)
+16:30:46 - BTC Holding PAPER DOWN to market resolution
+16:44:36 - BTC Waiting for market data
+16:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+16:45:00 - BTC Waiting for market data
+16:45:06 - BTC PAPER DOWN closed | entry 0.61 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -305.0000 | held_to_resolution
+16:45:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141845-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141845-45-DOWN-1784394453
+16:45:36 - BTC New PAPER session (KXBTC15M-26DEC141900-00, shard 2)
+16:45:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+16:45:36 - BTC Requesting OPENAI analysis and credit charge
+16:45:42 - BTC OPENAI GPT-6.3 Astra decision | UP | credits charged | remaining credit=898 | tokens in/out/reasoning=6826/239/146
+16:45:42 - BTC AI reason | BTC is $15.48 above the open at the live candle high. Five consecutive green 1m candles preceded a breakout above the prior 20-minute high. Positive 1m returns across all measured horizons and rising 15-sample spot returns favor continuation, despite bearish higher timeframes and a small 0.074 ATR cushion with 865 seconds remaining.
+16:45:42 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141900-00 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+16:45:43 - BTC OPENAI GPT-6.3 Astra chose UP | Obey_model=YES | trade side=UP | current ask 0.64 — placing PAPER order
+16:45:43 - BTC PAPER position confirmed | fill 0.64 | size 500 | simulated entry fees 0.0000 (current ask)
+16:45:43 - BTC Holding PAPER UP to market resolution
+16:59:37 - BTC Waiting for market data
+17:00:01 - BTC PAPER UP held to resolution | PnL settlement pending
+17:00:01 - BTC Waiting for market data
+17:00:09 - BTC PAPER UP closed | entry 0.64 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -320.0000 | held_to_resolution
+17:00:12 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141900-00 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141900-00-UP-1785292031
+17:00:34 - BTC New PAPER session (KXBTC15M-26DEC141915-15, shard 2)
+17:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+17:00:34 - BTC Requesting OPENAI analysis and credit charge
+17:00:40 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=877 | tokens in/out/reasoning=6869/226/109
+17:00:40 - BTC AI reason | BTC is $8.14 below its open with 867 seconds remaining, a small gap relative to the $202.35 15m ATR. However, the prior 15m candle rejected $45,811 and closed near its low. Negative 3-, 5- and 10-bar 1m returns, a negative MACD histogram and declining 20-sample spot trends reinforce the bearish 1h and 6h regime despite a brief adjusted-spot rebound.
+17:00:40 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141915-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+17:00:40 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.57 — placing PAPER order
+17:00:40 - BTC PAPER position confirmed | fill 0.57 | size 500 | simulated entry fees 0.0000 (current ask)
+17:00:40 - BTC Holding PAPER DOWN to market resolution
+17:14:35 - BTC Waiting for market data
+17:15:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+17:15:02 - BTC Waiting for market data
+17:15:09 - BTC PAPER DOWN closed | entry 0.57 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -285.0000 | held_to_resolution
+17:15:12 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141915-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141915-15-DOWN-1786189234
+17:15:35 - BTC New PAPER session (KXBTC15M-26DEC141930-30, shard 2)
+17:15:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+17:15:35 - BTC Requesting OPENAI analysis and credit charge
+17:15:41 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=856 | tokens in/out/reasoning=6876/259/170
+17:15:41 - BTC AI reason | BTC is at the live candle's low, 0.060% below its open. All five 1-minute return windows are negative, with RSI at 43.24 and a negative MACD histogram. Falling raw spot and bearish trends across all four timeframes favor continuation, though nearby support and 866 seconds remaining leave room for reversal.
+17:15:42 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141930-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+17:15:42 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.60 — placing PAPER order
+17:15:42 - BTC PAPER position confirmed | fill 0.60 | size 500 | simulated entry fees 0.0000 (current ask)
+17:15:42 - BTC Holding PAPER DOWN to market resolution
+17:29:35 - BTC Waiting for market data
+17:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+17:30:01 - BTC Waiting for market data
+17:30:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141930-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141930-30-DOWN-1787090953
+17:30:06 - BTC PAPER DOWN closed | entry 0.60 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +200.0000 | held_to_resolution
+17:30:41 - BTC New PAPER session (KXBTC15M-26DEC141945-45, shard 2)
+17:30:41 - BTC Requesting AI analytics with 14.32 minutes remaining
+17:30:41 - BTC Requesting OPENAI analysis and credit charge
+17:30:46 - BTC OPENAI GPT-6.3 Astra decision | UP | credits charged | remaining credit=835 | tokens in/out/reasoning=6853/173/66
+17:30:46 - BTC AI reason | BTC is 0.041% above the open at the live candle high. One-minute returns are positive over 1, 3, 5 and 10 bars, with a rising 10-bar regression (R² 0.798), RSI 53.5 and positive MACD histogram. Both spot series gained over 15 samples. Immediate buying pressure narrowly outweighs bearish higher timeframes, though 862 seconds remain.
+17:30:46 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141945-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+17:30:46 - BTC OPENAI GPT-6.3 Astra chose UP | Obey_model=YES | trade side=UP | current ask 0.64 — placing PAPER order
+17:30:46 - BTC PAPER position confirmed | fill 0.64 | size 500 | simulated entry fees 0.0000 (current ask)
+17:30:46 - BTC Holding PAPER UP to market resolution
+17:44:40 - BTC Waiting for market data
+17:45:00 - BTC PAPER UP held to resolution | PnL settlement pending
+17:45:00 - BTC Waiting for market data
+17:45:10 - BTC PAPER UP closed | entry 0.64 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +180.0000 | held_to_resolution
+17:45:12 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC141945-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141945-45-UP-1787995187
+17:45:36 - BTC New PAPER session (KXBTC15M-26DEC142000-00, shard 2)
+17:45:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+17:45:36 - BTC Requesting OPENAI analysis and credit charge
+17:45:42 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=814 | tokens in/out/reasoning=6857/215/114
+17:45:42 - BTC AI reason | BTC is just 0.0067% above the open versus a 0.401% 15-minute ATR, with 868 seconds remaining. Both spot series show negative short-term returns, and adjusted spot is below the open. Despite bullish 1-minute momentum, weak regression consistency, 15-minute RSI of 36.8 and bearish 1-hour and 6-hour trends favor a reversal.
+17:45:42 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142000-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+17:45:43 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.52 — placing PAPER order
+17:45:43 - BTC PAPER position confirmed | fill 0.52 | size 500 | simulated entry fees 0.0000 (current ask)
+17:45:43 - BTC Holding PAPER DOWN to market resolution
+17:59:51 - BTC Waiting for market data
+18:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+18:00:01 - BTC Waiting for market data
+18:00:08 - BTC PAPER DOWN closed | entry 0.52 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +240.0000 | held_to_resolution
+18:00:13 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142000-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142000-00-DOWN-1788891328
+18:00:34 - BTC New PAPER session (KXBTC15M-26DEC142015-15, shard 2)
+18:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+18:00:34 - BTC Requesting OPENAI analysis and credit charge
+18:00:40 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=793 | tokens in/out/reasoning=6883/257/170
+18:00:40 - BTC AI reason | BTC is 0.024% below the open with 868 seconds remaining. The five-minute rebound stalled at 45,706, with the last completed 1m candle closing at its low. Both spot series show negative 15-sample returns, while bearish 1h and 6h trends reinforce a modest downside edge.
+18:00:40 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142015-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+18:00:41 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.57 — placing PAPER order
+18:00:41 - BTC PAPER position confirmed | fill 0.57 | size 500 | simulated entry fees 0.0000 (current ask)
+18:00:41 - BTC Holding PAPER DOWN to market resolution
+18:14:35 - BTC Waiting for market data
+18:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+18:15:01 - BTC Waiting for market data
+18:15:10 - BTC PAPER DOWN closed | entry 0.57 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +215.0000 | held_to_resolution
+18:15:10 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142015-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142015-15-DOWN-1789789531
+18:15:36 - BTC New PAPER session (KXBTC15M-26DEC142030-30, shard 2)
+18:15:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+18:15:36 - BTC Requesting OPENAI analysis and credit charge
+18:15:45 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=772 | tokens in/out/reasoning=6851/323/222
+18:15:45 - BTC AI reason | BTC is only $1.01 above the open with 864 seconds remaining, negligible against the $180.33 15-minute ATR. Despite strong 1-minute rebound momentum, both spot series show negative 5- and 15-sample returns. Adjusted spot is below the open, while 15-minute RSI is 34.3 and bearish hourly and 6-hour trends favor renewed selling.
+18:15:45 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142030-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+18:15:46 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.54 — placing PAPER order
+18:15:46 - BTC PAPER position confirmed | fill 0.54 | size 500 | simulated entry fees 0.0000 (current ask)
+18:15:46 - BTC Holding PAPER DOWN to market resolution
+18:29:45 - BTC Waiting for market data
+18:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+18:30:01 - BTC Waiting for market data
+18:30:04 - BTC PAPER DOWN closed | entry 0.54 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +230.0000 | held_to_resolution
+18:30:05 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142030-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142030-30-DOWN-1790694593
+18:30:35 - BTC New PAPER session (KXBTC15M-26DEC142045-45, shard 2)
+18:30:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+18:30:35 - BTC Requesting OPENAI analysis and credit charge
+18:30:43 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=743 | tokens in/out/reasoning=6852/276/165
+18:30:43 - BTC AI reason | BTC is $13.80 below the open with 876 seconds remaining. Although the deficit is small relative to 15m ATR and spot returns diverge, price broke below 1m support at 45,514.57. The last two completed 1m candles closed at their lows. Negative MACD, a consistent 10-bar decline (R²=0.84), and bearish 1h and 6h trends favor continuation.
+18:30:43 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142045-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+18:30:43 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.55 — placing PAPER order
+18:30:43 - BTC PAPER position confirmed | fill 0.55 | size 500 | simulated entry fees 0.0000 (current ask)
+18:30:43 - BTC Holding PAPER DOWN to market resolution
+18:44:43 - BTC Waiting for market data
+18:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+18:45:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+18:45:04 - BTC PAPER DOWN closed | entry 0.55 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -275.0000 | held_to_resolution
+18:45:04 - BTC New PAPER session (KXBTC15M-26DEC142100-00, shard 2)
+18:45:04 - BTC Requesting AI analytics with 14.93 minutes remaining
+18:45:04 - BTC Requesting OPENAI analysis and credit charge
+18:45:10 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=730 | tokens in/out/reasoning=6871/215/113
+18:45:10 - BTC AI reason | BTC is just 0.0016% below its open with 897 seconds remaining, so the gap is easily reversible. However, the rebound stalled near 45,601, the last two completed 1m candles closed at their lows, and both raw and adjusted spot returns are negative across all supplied windows. This selling pressure aligns with bearish 15m, 1h and 6h trends.
+18:45:10 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142100-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+18:45:11 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.44 — placing PAPER order
+18:45:11 - BTC PAPER position confirmed | fill 0.44 | size 500 | simulated entry fees 0.0000 (current ask)
+18:45:11 - BTC Holding PAPER DOWN to market resolution
+18:45:11 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142045-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC142045-45-DOWN-1791592234
+18:59:35 - BTC Waiting for market data
+19:00:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+19:00:02 - BTC Waiting for market data
+19:00:09 - BTC PAPER DOWN closed | entry 0.44 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +280.0000 | held_to_resolution
+19:00:11 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142100-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142100-00-DOWN-1792459375
+19:00:36 - BTC New PAPER session (KXBTC15M-26DEC142115-15, shard 2)
+19:00:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+19:00:36 - BTC Requesting OPENAI analysis and credit charge
+19:00:44 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=709 | tokens in/out/reasoning=6844/283/185
+19:00:44 - BTC AI reason | BTC is only $2.47 above its open versus a $167.73 15-minute ATR, with 864 seconds remaining. The 1-minute return is -0.121% over 10 bars, with negative MACD histogram and RSI at 41.7. Raw spot does not confirm the adjusted rebound, while bearish EMA ordering across all four timeframes favors renewed selling.
+19:00:44 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142115-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+19:00:44 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.37 — placing PAPER order
+19:00:44 - BTC PAPER position confirmed | fill 0.37 | size 500 | simulated entry fees 0.0000 (current ask)
+19:00:44 - BTC Holding PAPER DOWN to market resolution
+19:14:37 - BTC Waiting for market data
+19:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+19:15:01 - BTC Waiting for market data
+19:15:08 - BTC PAPER DOWN closed | entry 0.37 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +315.0000 | held_to_resolution
+19:15:12 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142115-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142115-15-DOWN-1793393078
+19:15:36 - BTC New PAPER session (KXBTC15M-26DEC142130-30, shard 2)
+19:15:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+19:15:36 - BTC Requesting OPENAI analysis and credit charge
+19:15:42 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=680 | tokens in/out/reasoning=6873/289/196
+19:15:42 - BTC AI reason | BTC is only $1.14 below the open with 867 seconds remaining, but seven consecutive red 1m candles closed near their lows and price broke the prior 20-minute low. Both spot series declined over five samples. The previous 15m candle rejected a rally and closed at its low, consistent with bearish 1h and 6h trends.
+19:15:42 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142130-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+19:15:43 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.49 — placing PAPER order
+19:15:43 - BTC PAPER position confirmed | fill 0.49 | size 500 | simulated entry fees 0.0000 (current ask)
+19:15:43 - BTC Holding PAPER DOWN to market resolution
+19:29:35 - BTC Waiting for market data
+19:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+19:30:01 - BTC Waiting for market data
+19:30:03 - BTC PAPER DOWN closed | entry 0.49 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -245.0000 | held_to_resolution
+19:30:05 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142130-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC142130-30-DOWN-1794291406
+19:30:35 - BTC New PAPER session (KXBTC15M-26DEC142145-45, shard 2)
+19:30:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+19:30:35 - BTC Requesting OPENAI analysis and credit charge
+19:30:42 - BTC OPENAI GPT-6.3 Astra decision | UP | credits charged | remaining credit=667 | tokens in/out/reasoning=6851/325/213
+19:30:42 - BTC AI reason | BTC is only 0.0166% above the open with 869 seconds remaining, but the prior 15m candle closed at its high. The 1m gain of 0.341% over 10 bars (trend R² 0.87), RSI of 62.1, positive MACD histogram and positive 15-interval returns in both spot series favor continuation despite nearby resistance and bearish 1h and 6h trends.
+19:30:42 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142145-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+19:30:43 - BTC OPENAI GPT-6.3 Astra chose UP | Obey_model=YES | trade side=UP | current ask 0.52 — placing PAPER order
+19:30:43 - BTC PAPER position confirmed | fill 0.52 | size 500 | simulated entry fees 0.0000 (current ask)
+19:30:43 - BTC Holding PAPER UP to market resolution
+19:44:45 - BTC Waiting for market data
+19:45:01 - BTC PAPER UP held to resolution | PnL settlement pending
+19:45:01 - BTC Waiting for market data
+19:45:10 - BTC PAPER UP closed | entry 0.52 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -260.0000 | held_to_resolution
+19:45:10 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142145-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC142145-45-UP-1795191625
+19:45:36 - BTC New PAPER session (KXBTC15M-26DEC142200-00, shard 2)
+19:45:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+19:45:36 - BTC Requesting OPENAI analysis and credit charge
+19:45:43 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=646 | tokens in/out/reasoning=6860/273/153
+19:45:43 - BTC AI reason | BTC is only $6.33 above the open, about 3.6% of 15-minute ATR, with 867 seconds remaining. The prior 15-minute candle fell $226 and closed near its low. Despite the early bounce, the 1-minute 10-bar return is -0.426%, RSI is 33.6 and MACD histogram is negative. Adjusted spot returns remain negative over 5 and 15 samples, while both higher timeframes reinforce the bearish trend.
+19:45:43 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142200-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+19:45:44 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.50 — placing PAPER order
+19:45:44 - BTC PAPER position confirmed | fill 0.50 | size 500 | simulated entry fees 0.0000 (current ask)
+19:45:44 - BTC Holding PAPER DOWN to market resolution
+19:59:35 - BTC Waiting for market data
+20:00:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+20:00:00 - BTC Waiting for market data
+20:00:06 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142200-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142200-00-DOWN-1796092500
+20:00:07 - BTC PAPER DOWN closed | entry 0.50 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +250.0000 | held_to_resolution
+20:00:36 - BTC New PAPER session (KXBTC15M-26DEC142215-15, shard 2)
+20:00:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+20:00:36 - BTC Requesting OPENAI analysis and credit charge
+20:00:42 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=617 | tokens in/out/reasoning=6844/210/108
+20:00:42 - BTC AI reason | BTC is 0.057% below the open with 864 seconds remaining. The live 1m bar broke the prior 20-bar low without a lower wick, and the 10-minute return is -0.467%. Both spot series show negative 5- and 15-sample returns. Bearish alignment across all four timeframes favors continuation despite oversold RSI and the small initial candle body.
+20:00:42 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142215-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:00:43 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.63 — placing PAPER order
+20:00:43 - BTC PAPER position confirmed | fill 0.63 | size 500 | simulated entry fees 0.0000 (current ask)
+20:00:43 - BTC Holding PAPER DOWN to market resolution
+20:14:37 - BTC Waiting for market data
+20:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+20:15:00 - BTC Waiting for market data
+20:15:05 - BTC PAPER DOWN closed | entry 0.63 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -315.0000 | held_to_resolution
+20:15:05 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142215-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC142215-15-DOWN-1796992218
+20:15:36 - BTC New PAPER session (KXBTC15M-26DEC142230-30, shard 2)
+20:15:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+20:15:36 - BTC Requesting OPENAI analysis and credit charge
+20:15:42 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=604 | tokens in/out/reasoning=6872/196/98
+20:15:42 - BTC AI reason | BTC is 0.044% below the open, a reversible 0.11 ATR deficit with 864 seconds remaining. However, the last two completed 1m candles closed at their lows, the live candle is at its low, and raw spot continues falling. Despite positive adjusted spot returns, renewed selling aligns with bearish 15m, 1h and 6h trends.
+20:15:42 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142230-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:15:43 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.56 — placing PAPER order
+20:15:43 - BTC PAPER position confirmed | fill 0.56 | size 500 | simulated entry fees 0.0000 (current ask)
+20:15:43 - BTC Holding PAPER DOWN to market resolution
+20:29:39 - BTC Waiting for market data
+20:30:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+20:30:02 - BTC Waiting for market data
+20:30:11 - BTC PAPER DOWN closed | entry 0.56 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +220.0000 | held_to_resolution
+20:30:12 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142230-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142230-30-DOWN-1797891875
+20:30:37 - BTC New PAPER session (KXBTC15M-26DEC142245-45, shard 2)
+20:30:37 - BTC Requesting AI analytics with 14.38 minutes remaining
+20:30:37 - BTC Requesting OPENAI analysis and credit charge
+20:30:43 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=575 | tokens in/out/reasoning=6882/195/99
+20:30:43 - BTC AI reason | BTC is 0.040% below the open with 864 seconds remaining. Although the deficit is only 0.10 of the 15-minute ATR, five consecutive red 1-minute candles closed at their lows, and the live minute broke prior 20-bar support. Both spot series show negative returns across all supplied horizons, reinforced by bearish trends on all four timeframes.
+20:30:44 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142245-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:30:44 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.67 — placing PAPER order
+20:30:44 - BTC PAPER position confirmed | fill 0.67 | size 500 | simulated entry fees 0.0000 (current ask)
+20:30:44 - BTC Holding PAPER DOWN to market resolution
+20:44:37 - BTC Waiting for market data
+20:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+20:45:01 - BTC Waiting for market data
+20:45:01 - BTC PAPER DOWN closed | entry 0.67 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +165.0000 | held_to_resolution
+20:45:02 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142245-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142245-45-DOWN-1798793093
+20:45:03 - BTC New PAPER session (KXBTC15M-26DEC142300-00, shard 2)
+20:45:03 - BTC Requesting AI analytics with 14.95 minutes remaining
+20:45:03 - BTC Requesting OPENAI analysis and credit charge
+20:45:09 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=554 | tokens in/out/reasoning=6891/195/98
+20:45:09 - BTC AI reason | BTC is 1.25 below its open with 896 seconds remaining, so the initial gap is easily reversible. Both spot series show negative 5- and 15-observation returns. Negative 1-minute regression slopes, RSI of 35.15 and bearish MACD reinforce the downtrend across all four timeframes. Nearby support raises rebound risk, but continued selling is favored.
+20:45:09 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142300-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:45:10 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.54 — placing PAPER order
+20:45:11 - BTC PAPER position confirmed | fill 0.54 | size 500 | simulated entry fees 0.0000 (current ask)
+20:45:11 - BTC Holding PAPER DOWN to market resolution
+20:59:39 - BTC Waiting for market data
+21:00:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+21:00:00 - BTC Waiting for market data
+21:00:05 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142300-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142300-00-DOWN-1799659281
+21:00:07 - BTC PAPER DOWN closed | entry 0.54 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +230.0000 | held_to_resolution
+21:00:35 - BTC New PAPER session (KXBTC15M-26DEC142315-15, shard 2)
+21:00:35 - BTC Requesting AI analytics with 14.43 minutes remaining
+21:00:35 - BTC Requesting OPENAI analysis and credit charge
+21:00:40 - BTC OPENAI GPT-6.3 Astra decision | DOWN | credits charged | remaining credit=541 | tokens in/out/reasoning=6877/212/112
+21:00:40 - BTC AI reason | BTC is only $3.69 above the open, just 2.2% of 15m ATR, with 867 seconds remaining. Despite a positive 1m MACD histogram, the five-bar return is -0.134%, price remains below all three 1m EMAs, and adjusted spot is below the open. Bearish trends across all four timeframes favor renewed selling.
+21:00:40 - MODEL PREDICTION AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142315-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+21:00:41 - BTC OPENAI GPT-6.3 Astra chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.42 — placing PAPER order
+21:00:41 - BTC PAPER position confirmed | fill 0.42 | size 500 | simulated entry fees 0.0000 (current ask)
+21:00:41 - BTC Holding PAPER DOWN to market resolution
+21:14:40 - BTC Waiting for market data
+21:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+21:15:01 - BTC Waiting for market data
+21:15:08 - BTC PAPER DOWN closed | entry 0.42 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +290.0000 | held_to_resolution
+21:15:11 - MODEL OUTCOME AUDIT | provider=OPENAI | model=openai/gpt-6.3-astra | asset=BTC | market=KXBTC15M-26DEC142315-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142315-15-DOWN-1800589625

@@ -1,0 +1,1413 @@
+=== Agent #3 log started 2026-12-13-20-21-54.109 ===
+20:21:54 - Application Started | PAPER MODE | BTC 15-minute AI direction strategy | provider: GOOGLE | model: Gemini 4 Neon | Obey model: YES | AI request at 15m remaining | order size: 500 | Agent PnL limits: +4000000.0000/-20000000.0000
+20:21:54 - PAPER MODE | current-ask simulated fills | no live orders
+20:21:55 - BTC New PAPER session (KXBTC15M-26DEC132230-30, shard 2)
+20:21:55 - BTC Requesting AI analytics with 8.08 minutes remaining
+20:21:55 - BTC Requesting GOOGLE analysis and credit charge
+20:22:21 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=2107 | tokens in/out/reasoning=11235/2636/2415
+20:22:21 - BTC AI reason | BTC is 0.222% below the 15m open (47423.13 vs 47528.85, ~0.61x 15m ATR) with 45.8% of the candle elapsed and closing at its low (range_position 0, no lower wick). Bearish momentum aligns across 1m, 15m, and 1h (EMA8<EMA21, negative MACD histograms, 1m reg_10 slope -0.029% with R2 0.823, 1m broke 20-bar low). While 1m RSI (26.98), Bollinger z (-2.48), and positive adjusted spot returns flag bounce risk, 15m/1h RSI (~43) and distance below open favor closing below open.
+20:22:21 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC132230-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:22:21 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.90 — placing PAPER order
+20:22:21 - BTC PAPER position confirmed | fill 0.90 | size 500 | simulated entry fees 0.0000 (current ask)
+20:22:21 - BTC Holding PAPER DOWN to market resolution
+20:29:50 - BTC Waiting for market data
+20:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+20:30:01 - BTC Waiting for market data
+20:30:05 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC132230-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC132230-30-DOWN-1711890390
+20:30:07 - BTC PAPER DOWN closed | entry 0.90 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +50.0000 | held_to_resolution
+20:30:25 - BTC New PAPER session (KXBTC15M-26DEC132245-45, shard 2)
+20:30:25 - BTC Requesting AI analytics with 14.58 minutes remaining
+20:30:25 - BTC Requesting GOOGLE analysis and credit charge
+20:30:52 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=2086 | tokens in/out/reasoning=11295/2603/2437
+20:30:52 - BTC AI reason | Active 15M candle is barely above open (+0.00007%) with 877s remaining and already shows upper-wick rejection (range position 0.011). Immediate pressure is strongly bearish: 1M regression slopes are consistently negative (20-bar R2 0.941), EMAs are bearishly stacked, raw spot drifts lower, and adjusted spot sits below the open. Higher timeframes confirm downside continuation (15M/1H trend scores -5, negative MACD histograms, non-oversold RSIs ~39-41) with support 0.30% below, outweighing 1M RSI oversold bou
+20:30:52 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC132245-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:30:53 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.31 — placing PAPER order
+20:30:53 - BTC PAPER position confirmed | fill 0.31 | size 500 | simulated entry fees 0.0000 (current ask)
+20:30:53 - BTC Holding PAPER DOWN to market resolution
+20:44:42 - BTC Waiting for market data
+20:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+20:45:03 - BTC Waiting for market data
+20:45:09 - BTC PAPER DOWN closed | entry 0.31 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -155.0000 | held_to_resolution
+20:45:12 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC132245-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC132245-45-DOWN-1712401734
+20:45:14 - BTC New PAPER session (KXBTC15M-26DEC132300-00, shard 2)
+20:45:14 - BTC Requesting AI analytics with 14.77 minutes remaining
+20:45:14 - BTC Requesting GOOGLE analysis and credit charge
+20:45:48 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=2065 | tokens in/out/reasoning=11251/3668/3470
+20:45:48 - BTC AI reason | Bearish multi-timeframe alignment favors DOWN. After a countertrend bounce to 47410.83 near 1M resistance (47425.85), price rolled over with four consecutive red 1M bars closing at lows (47378.57 vs 47382.58 open) and consistent negative raw spot drift (R2 0.996). 1M RSI (46.55) and EMA order remain bearish, confirming strongly bearish 15M (RSI 42.70, MACD hist -14.55) and 1H (RSI 42.40, MACD hist -64.71, 10-bar slope -0.15% with R2 0.682) regimes.
+20:45:48 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC132300-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:45:49 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.30 — placing PAPER order
+20:45:49 - BTC PAPER position confirmed | fill 0.30 | size 500 | simulated entry fees 0.0000 (current ask)
+20:45:49 - BTC Holding PAPER DOWN to market resolution
+20:59:37 - BTC Waiting for market data
+21:00:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+21:00:02 - BTC Waiting for market data
+21:00:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC132300-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC132300-00-DOWN-1713297984
+21:00:07 - BTC PAPER DOWN closed | entry 0.30 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +350.0000 | held_to_resolution
+21:00:15 - BTC New PAPER session (KXBTC15M-26DEC132315-15, shard 2)
+21:00:15 - BTC Requesting AI analytics with 14.75 minutes remaining
+21:00:15 - BTC Requesting GOOGLE analysis and credit charge
+21:00:40 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=2044 | tokens in/out/reasoning=11241/2485/2296
+21:00:40 - BTC AI reason | Price is below the active 15M open (-0.026%) at its bar low following a bearish upper-wick rejection on the prior 15M candle. Bearish momentum aligns across 1M, 15M, and 1H (all score -5) with price below stacked EMAs, negative MACD histograms, RSI 36.7-41.7, consistent downward 10-bar regressions (1M R2=0.72, 1H R2=0.71), and a 1M breakdown below 20-bar support (47346.10). Despite 1M z-score stretch (-2.21) and minor adjusted-spot uptick, multi-timeframe selling pressure favors a close below open.
+21:00:40 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC132315-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+21:00:40 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.56 — placing PAPER order
+21:00:40 - BTC PAPER position confirmed | fill 0.56 | size 500 | simulated entry fees 0.0000 (current ask)
+21:00:41 - BTC Holding PAPER DOWN to market resolution
+21:14:36 - BTC Waiting for market data
+21:15:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+21:15:02 - BTC Waiting for market data
+21:15:08 - BTC PAPER DOWN closed | entry 0.56 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +220.0000 | held_to_resolution
+21:15:11 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC132315-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC132315-15-DOWN-1714189421
+21:15:24 - BTC New PAPER session (KXBTC15M-26DEC132330-30, shard 2)
+21:15:24 - BTC Requesting AI analytics with 14.60 minutes remaining
+21:15:24 - BTC Requesting GOOGLE analysis and credit charge
+21:15:45 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=2023 | tokens in/out/reasoning=11263/2021/1831
+21:15:45 - BTC AI reason | Strong bearish alignment across 1M, 15M, and 1H timeframes (weighted score -4.5). Price is already below the 15M open (47274.78 vs 47277.71) with zero lower wick and a 1M breakdown below prior 20-bar support. Downward momentum is highly consistent in 1M (10-bar R2 0.89), raw spot (R2 0.84), and adjusted spot (R2 0.88, trading 0.058% below raw). Bearish EMAs, negative MACD histograms, and 15M/1H RSI near 40 leave room to fall toward 47131.59 support.
+21:15:45 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC132330-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+21:15:45 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.68 — placing PAPER order
+21:15:45 - BTC PAPER position confirmed | fill 0.68 | size 500 | simulated entry fees 0.0000 (current ask)
+21:15:45 - BTC Holding PAPER DOWN to market resolution
+21:30:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+21:30:02 - BTC Waiting for market data
+21:30:12 - BTC PAPER DOWN closed | entry 0.68 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +160.0000 | held_to_resolution
+21:30:12 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC132330-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC132330-30-DOWN-1715094265
+21:30:27 - BTC New PAPER session (KXBTC15M-26DEC132345-45, shard 2)
+21:30:27 - BTC Requesting AI analytics with 14.55 minutes remaining
+21:30:27 - BTC Requesting GOOGLE analysis and credit charge
+21:30:55 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=2002 | tokens in/out/reasoning=11211/2805/2569
+21:30:55 - BTC AI reason | Immediate spot pressure is strongly bearish: both raw (R2 0.983) and adjusted (R2 0.858) spot series decline across 1-, 5-, and 15-bar horizons, with adjusted spot at 47215.87 (-0.043% vs raw) already well below the 47240.99 open. The brief 1M bounce stalled below EMA 21 with RSI 41.56 and bearish 20-bar regression (R2 0.564). Higher timeframes confirm bearish momentum: 15M (EMA 8<21<55, RSI 39.09, MACD hist -24.06, reg10 R2 0.785) and 1H (trend score -5, MACD hist -74.35, reg10 R2 0.743).
+21:30:55 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC132345-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+21:30:55 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.59 — placing PAPER order
+21:30:55 - BTC PAPER position confirmed | fill 0.59 | size 500 | simulated entry fees 0.0000 (current ask)
+21:30:55 - BTC Holding PAPER DOWN to market resolution
+21:44:39 - BTC Waiting for market data
+21:45:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+21:45:02 - BTC Waiting for market data
+21:45:05 - BTC PAPER DOWN closed | entry 0.59 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +205.0000 | held_to_resolution
+21:45:05 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC132345-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC132345-45-DOWN-1716004593
+21:45:28 - BTC New PAPER session (KXBTC15M-26DEC140000-00, shard 2)
+21:45:28 - BTC Requesting AI analytics with 14.53 minutes remaining
+21:45:28 - BTC Requesting GOOGLE analysis and credit charge
+21:45:57 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1981 | tokens in/out/reasoning=11228/2649/2442
+21:45:57 - BTC AI reason | With 871s remaining, the tiny +0.014% lead above open is minimal versus 0.319% 15M ATR. Multi-timeframe structure is strongly bearish across 1M, 15M, and 1H (all trend_score -5) with bearish EMA stacks, negative MACD histograms, RSI 37.7-39.9, and consistent negative 10-bar regressions (15M R2 0.83, 1H R2 0.75). Four straight red 15M bars and 1H/6H range positions under 0.10 frame the brief 1M bounce below EMA8—with adjusted spot return_1 already turning -0.007%—as a countertrend move likely to fade.
+21:45:57 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140000-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+21:45:57 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.44 — placing PAPER order
+21:45:57 - BTC PAPER position confirmed | fill 0.44 | size 500 | simulated entry fees 0.0000 (current ask)
+21:45:57 - BTC Holding PAPER DOWN to market resolution
+21:59:37 - BTC Waiting for market data
+22:00:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+22:00:02 - BTC Waiting for market data
+22:00:04 - BTC PAPER DOWN closed | entry 0.44 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -220.0000 | held_to_resolution
+22:00:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140000-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140000-00-DOWN-1716906593
+22:00:25 - BTC New PAPER session (KXBTC15M-26DEC140015-15, shard 2)
+22:00:25 - BTC Requesting AI analytics with 14.58 minutes remaining
+22:00:25 - BTC Requesting GOOGLE analysis and credit charge
+22:01:29 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1960 | tokens in/out/reasoning=11258/6559/6346
+22:01:29 - BTC AI reason | With 97% of the 15M bar remaining (873s), the +0.0138% gain above open is tiny versus 0.3165% 15M ATR. Despite a brief spot uptick and lagging 1M bullishness, 1M printed five consecutive red closed bars (bar_5 -0.0955%, reg_10 R2 0.011) after rejecting 15M EMA8 (47304.7) with an upper wick. Strong 15M (reg_10 -0.081%, R2 0.634, RSI 41.4) and 1H (reg_10 -0.165%, R2 0.728, MACD -72.1) downtrends plus bearish 6H structure favor DOWN.
+22:01:29 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140015-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+22:01:30 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.22 — placing PAPER order
+22:01:30 - BTC PAPER position confirmed | fill 0.22 | size 500 | simulated entry fees 0.0000 (current ask)
+22:01:30 - BTC Holding PAPER DOWN to market resolution
+22:14:44 - BTC Waiting for market data
+22:15:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+22:15:02 - BTC Waiting for market data
+22:15:11 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140015-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140015-15-DOWN-1717839000
+22:15:13 - BTC PAPER DOWN closed | entry 0.22 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -110.0000 | held_to_resolution
+22:15:20 - BTC New PAPER session (KXBTC15M-26DEC140030-30, shard 2)
+22:15:21 - BTC Requesting AI analytics with 14.67 minutes remaining
+22:15:21 - BTC Requesting GOOGLE analysis and credit charge
+22:15:52 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1939 | tokens in/out/reasoning=11275/2788/2586
+22:15:52 - BTC AI reason | Only 2% of the 15M candle has elapsed, making the +0.016% lead negligible vs 0.310% 15M ATR. While raw spot and a 2-bar 1M rebound lifted 1M RSI to 53.2, adjusted spot disagrees with negative 1-bar/15-bar returns and slope, and 1M MACD histogram (-4.84) and regressions remain negative. The 15M and 1H regimes are strongly bearish (bearish EMA stacks, RSI 42.0/41.0, negative MACD histograms, 1H 10-bar slope -0.163% at R2 0.72), with price below 15M EMA8 and 6H near its range low, favoring downside reversal.
+22:15:52 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140030-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+22:15:53 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.38 — placing PAPER order
+22:15:53 - BTC PAPER position confirmed | fill 0.38 | size 500 | simulated entry fees 0.0000 (current ask)
+22:15:53 - BTC Holding PAPER DOWN to market resolution
+22:29:51 - BTC Waiting for market data
+22:30:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+22:30:00 - BTC Waiting for market data
+22:30:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+22:30:02 - BTC PAPER DOWN closed | entry 0.38 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -190.0000 | held_to_resolution
+22:30:03 - BTC New PAPER session (KXBTC15M-26DEC140045-45, shard 2)
+22:30:04 - BTC Requesting AI analytics with 14.95 minutes remaining
+22:30:04 - BTC Requesting GOOGLE analysis and credit charge
+22:30:32 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1918 | tokens in/out/reasoning=11253/2493/2291
+22:30:32 - BTC AI reason | The active 15M candle just opened at 47288.11 after two consecutive 15M bars rejected ~47343-47346 with large upper wicks. Immediate 1M pressure is bearish: negative 3/5/10-bar returns, a red prior bar closing near its low, negative MACD histogram (-4.66), RSI 47.96, up-ratio 0.3, and steady raw spot downward drift (R^2 0.71). Bearish 15M and 1H regimes (all EMAs stacked lower, negative MACDs, 1H 10-bar regression R^2 0.72, RSI 42.3/41.1) reinforce continuation lower.
+22:30:32 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140045-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+22:30:32 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.61 — placing PAPER order
+22:30:32 - BTC PAPER position confirmed | fill 0.61 | size 500 | simulated entry fees 0.0000 (current ask)
+22:30:32 - BTC Holding PAPER DOWN to market resolution
+22:30:32 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140030-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140030-30-DOWN-1718701953
+22:44:37 - BTC Waiting for market data
+22:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+22:45:00 - BTC Waiting for market data
+22:45:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+22:45:05 - BTC PAPER DOWN closed | entry 0.61 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -305.0000 | held_to_resolution
+22:45:05 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140045-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140045-45-DOWN-1719581250
+22:45:06 - BTC New PAPER session (KXBTC15M-26DEC140100-00, shard 2)
+22:45:06 - BTC Requesting AI analytics with 14.90 minutes remaining
+22:45:06 - BTC Requesting GOOGLE analysis and credit charge
+22:45:44 - BTC GOOGLE Gemini 4 Neon decision | UP | credits charged | remaining credit=1897 | tokens in/out/reasoning=11252/3855/3677
+22:45:44 - BTC AI reason | Immediate buying pressure favors UP despite the bearish 1H regime. Raw and adjusted spot series both rise across 1/5/15 horizons, with adjusted spot leading at 47347.02. The 1M chart is bullish (EMA 8>21>55, RSI 58.4, MACD hist +5.72, 10-bar slope +0.014%, R2 0.54) and broke its 20-bar high after three wickless green closes. Four straight green 15M bars, a +5.93 MACD histogram, and a -0.38 Bollinger z-score support continuation above 47330.24.
+22:45:44 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140100-00 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+22:45:45 - BTC GOOGLE Gemini 4 Neon chose UP | Obey_model=YES | trade side=UP | current ask 0.47 — placing PAPER order
+22:45:45 - BTC PAPER position confirmed | fill 0.47 | size 500 | simulated entry fees 0.0000 (current ask)
+22:45:45 - BTC Holding PAPER UP to market resolution
+22:59:39 - BTC Waiting for market data
+23:00:00 - BTC PAPER UP held to resolution | PnL settlement pending
+23:00:00 - BTC Waiting for market data
+23:00:08 - BTC PAPER UP closed | entry 0.47 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +265.0000 | held_to_resolution
+23:00:12 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140100-00 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140100-00-UP-1720494062
+23:00:33 - BTC New PAPER session (KXBTC15M-26DEC140115-15, shard 2)
+23:00:33 - BTC Requesting AI analytics with 14.45 minutes remaining
+23:00:33 - BTC Requesting GOOGLE analysis and credit charge
+23:01:14 - BTC GOOGLE Gemini 4 Neon decision | UP | credits charged | remaining credit=1876 | tokens in/out/reasoning=11193/4406/4221
+23:01:14 - BTC AI reason | Strong 1M bullish momentum (5 consecutive green bars plus live bar closing at highs with no upper wick, EMA8>21>55, MACD +14.33, reg10 R2 0.84, 20-bar high breakout) aligns with an accelerating 5-bar green 15M recovery above EMA21 (MACD +22.08, neutral RSI 49.4, z-score 0.31) and steady raw spot drift (R2 0.96). This outweighs the bearish 1H/6H regime, 1M stretch (RSI 72.1, z 2.32), and mixed adjusted spot returns, with price already +0.04% above open.
+23:01:14 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140115-15 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+23:01:14 - BTC GOOGLE Gemini 4 Neon chose UP | Obey_model=YES | trade side=UP | current ask 0.74 — placing PAPER order
+23:01:14 - BTC PAPER position confirmed | fill 0.74 | size 500 | simulated entry fees 0.0000 (current ask)
+23:01:14 - BTC Holding PAPER UP to market resolution
+23:14:37 - BTC Waiting for market data
+23:15:01 - BTC PAPER UP held to resolution | PnL settlement pending
+23:15:01 - BTC Waiting for market data
+23:15:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+23:15:04 - BTC PAPER UP closed | entry 0.74 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +130.0000 | held_to_resolution
+23:15:05 - BTC New PAPER session (KXBTC15M-26DEC140130-30, shard 2)
+23:15:05 - BTC Requesting AI analytics with 14.92 minutes remaining
+23:15:05 - BTC Requesting GOOGLE analysis and credit charge
+23:15:42 - BTC GOOGLE Gemini 4 Neon decision | UP | credits charged | remaining credit=1855 | tokens in/out/reasoning=11253/3597/3404
+23:15:42 - BTC AI reason | With 895s left and price flat at open (-0.0004%), strong 1M and 15M momentum favors UP. 1M shows a bullish EMA stack, +3.33 MACD histogram, and consistent upward drift (20-bar R2 0.79). 15M prints six straight green bars with the latest closing near its high, +42.42 MACD histogram, 10-bar R2 0.74, and non-stretched RSI (54.7) and Bollinger z-score (1.10). Despite bearish 1H/6H regimes, near-70 1M RSI, and a tiny spot dip, live 1H/6H bars hold near highs (0.95 range position).
+23:15:42 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140130-30 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+23:15:42 - BTC GOOGLE Gemini 4 Neon chose UP | Obey_model=YES | trade side=UP | current ask 0.46 — placing PAPER order
+23:15:42 - BTC PAPER position confirmed | fill 0.46 | size 500 | simulated entry fees 0.0000 (current ask)
+23:15:42 - BTC Holding PAPER UP to market resolution
+23:15:43 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140115-15 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140115-15-UP-1721423328
+23:29:37 - BTC Waiting for market data
+23:30:02 - BTC PAPER UP held to resolution | PnL settlement pending
+23:30:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+23:30:14 - BTC PAPER UP closed | entry 0.46 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -230.0000 | held_to_resolution
+23:30:14 - BTC New PAPER session (KXBTC15M-26DEC140145-45, shard 2)
+23:30:14 - BTC Requesting AI analytics with 14.77 minutes remaining
+23:30:14 - BTC Requesting GOOGLE analysis and credit charge
+23:30:43 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1834 | tokens in/out/reasoning=11230/2804/2641
+23:30:43 - BTC AI reason | Only 1.6% of the 15M candle has elapsed (+0.0013% vs 0.288% ATR), leaving ample time for reversal. Immediate 1M pressure is strongly bearish (R-squared 0.79 downtrend, close below EMA8/21, MACD histogram -12.42, RSI 44.1) after the prior 15M candle rejected EMA55 near 47603 and closed at its exact low. Both 1H and 6H regimes confirm bearish alignment with heavy upper rejection wicks (range position 0.156), outweighing adjusted spot divergence.
+23:30:43 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140145-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+23:30:43 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.41 — placing PAPER order
+23:30:43 - BTC PAPER position confirmed | fill 0.41 | size 500 | simulated entry fees 0.0000 (current ask)
+23:30:43 - BTC Holding PAPER DOWN to market resolution
+23:30:43 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140130-30 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140130-30-UP-1722291468
+23:44:36 - BTC Waiting for market data
+23:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+23:45:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+23:45:04 - BTC PAPER DOWN closed | entry 0.41 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -205.0000 | held_to_resolution
+23:45:04 - BTC New PAPER session (KXBTC15M-26DEC140200-00, shard 2)
+23:45:04 - BTC Requesting AI analytics with 14.93 minutes remaining
+23:45:04 - BTC Requesting GOOGLE analysis and credit charge
+23:45:44 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1813 | tokens in/out/reasoning=11217/3606/3380
+23:45:44 - BTC AI reason | With 896s remaining and price just below open (-0.0014%), immediate 1M momentum is bearish (negative 1/3/5/10-bar returns, RSI 44.97, MACD histogram -3.43, 10-bar slope -0.0054% R2 0.46, prior bar closed at its low) alongside a steady raw spot decline (R2 0.99). The prior 15M bounce rejected 47526.80 with a large upper wick following a sharp drop from 47595, and both 1H and 6H regimes remain firmly bearish (stacked EMAs, RSI ~45.6, 1H MACD -47.66, live range position 0.29), outweighing lagging 15M gains and
+23:45:44 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140200-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+23:45:45 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.44 — placing PAPER order
+23:45:45 - BTC PAPER position confirmed | fill 0.44 | size 500 | simulated entry fees 0.0000 (current ask)
+23:45:45 - BTC Holding PAPER DOWN to market resolution
+23:45:45 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140145-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140145-45-DOWN-1723192140
+23:59:42 - BTC Waiting for market data
+00:00:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+00:00:00 - BTC Waiting for market data
+00:00:03 - BTC PAPER DOWN closed | entry 0.44 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +280.0000 | held_to_resolution
+00:00:05 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140200-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140200-00-DOWN-1724094328
+00:00:34 - BTC New PAPER session (KXBTC15M-26DEC140215-15, shard 2)
+00:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+00:00:34 - BTC Requesting GOOGLE analysis and credit charge
+00:01:00 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1792 | tokens in/out/reasoning=11192/2714/2514
+00:01:00 - BTC AI reason | Price sits 0.08% below the 47451.77 open at the live bar low with no lower wick, and adjusted spot is even lower at 47391.87. 1M momentum is strongly bearish (EMA stack, MACD hist -10.05, 10-bar slope -0.027% with R2 0.80, broke 20-bar low) and raw spot is falling steadily. Although 1M is short-term stretched (RSI 30.2, z -2.7), 15M is neutral (z 0.00, bearish EMA stack, prior upper-wick rejection) and aligns with bearish 1H (-5) and 6H (-3) regimes.
+00:01:00 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140215-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+00:01:01 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.68 — placing PAPER order
+00:01:01 - BTC PAPER position confirmed | fill 0.68 | size 500 | simulated entry fees 0.0000 (current ask)
+00:01:01 - BTC Holding PAPER DOWN to market resolution
+00:14:40 - BTC Waiting for market data
+00:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+00:15:01 - BTC Waiting for market data
+00:15:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+00:15:10 - BTC PAPER DOWN closed | entry 0.68 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -340.0000 | held_to_resolution
+00:15:10 - BTC New PAPER session (KXBTC15M-26DEC140230-30, shard 2)
+00:15:10 - BTC Requesting AI analytics with 14.83 minutes remaining
+00:15:10 - BTC Requesting GOOGLE analysis and credit charge
+00:15:48 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1771 | tokens in/out/reasoning=11273/4084/3853
+00:15:48 - BTC AI reason | Immediate pressure and higher-timeframe regimes favor DOWN with 893s left and price at 47512.88 below the 47514.54 open (-0.0035%). Raw and adjusted spot 20-bar regressions are negative (r^2 0.80 and 0.69) with adjusted spot -0.0164% below raw, while 1M momentum rolled over from 47553.83 (1/3/5-bar returns -0.004%/-0.025%/-0.076%, close below EMA8). Both 1H and 6H regimes remain bearish (EMA 8<21<55, RSI 46.4/45.9, 1H MACD hist -34.85, 20-bar slope -0.062%), outweighing the trailing 15M bounce.
+00:15:48 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140230-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+00:15:49 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.59 — placing PAPER order
+00:15:49 - BTC PAPER position confirmed | fill 0.59 | size 500 | simulated entry fees 0.0000 (current ask)
+00:15:49 - BTC Holding PAPER DOWN to market resolution
+00:15:49 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140215-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140215-15-DOWN-1725009937
+00:29:45 - BTC Waiting for market data
+00:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+00:30:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+00:30:07 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140230-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140230-30-DOWN-1725897750
+00:30:08 - BTC PAPER DOWN closed | entry 0.59 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +205.0000 | held_to_resolution
+00:30:09 - BTC New PAPER session (KXBTC15M-26DEC140245-45, shard 2)
+00:30:09 - BTC Requesting AI analytics with 14.85 minutes remaining
+00:30:09 - BTC Requesting GOOGLE analysis and credit charge
+00:32:02 - BTC GOOGLE Gemini 4 Neon decision | UP | credits charged | remaining credit=1750 | tokens in/out/reasoning=11285/12696/12505
+00:32:02 - BTC AI reason | Price is slightly above open (+0.011%) with 892s left. Despite all_bearish higher-timeframe structure, immediate spot momentum and exhaustion favor a bounce: raw (+0.015% over 15 ticks, R2 0.95) and adjusted (+0.115% over 15 ticks, +0.102% above raw at 47286.6) spot are rising steadily. 1m RSI is oversold (22.09) after a ~2x-ATR 15m drop, 1m 3-bar return turned positive (+0.038%) above 47220.6 support, and 15m MACD histogram stays positive (+7.12).
+00:32:02 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140245-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+00:32:03 - BTC GOOGLE Gemini 4 Neon chose UP | Obey_model=YES | trade side=UP | current ask 0.72 — placing PAPER order
+00:32:03 - BTC PAPER position confirmed | fill 0.72 | size 500 | simulated entry fees 0.0000 (current ask)
+00:32:03 - BTC Holding PAPER UP to market resolution
+00:44:48 - BTC Waiting for market data
+00:45:01 - BTC PAPER UP held to resolution | PnL settlement pending
+00:45:01 - BTC Waiting for market data
+00:45:04 - BTC PAPER UP closed | entry 0.72 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +140.0000 | held_to_resolution
+00:45:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140245-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140245-45-UP-1726871750
+00:45:40 - BTC New PAPER session (KXBTC15M-26DEC140300-00, shard 2)
+00:45:40 - BTC Requesting AI analytics with 14.35 minutes remaining
+00:45:40 - BTC Requesting GOOGLE analysis and credit charge
+00:46:09 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1729 | tokens in/out/reasoning=11271/2458/2276
+00:46:09 - BTC AI reason | All timeframes are bearishly aligned (weighted score -4) with price already below the 15M open (47312.44 vs 47321.08) at its session low. Immediate pressure favors continuation: 1M shows a bearish EMA stack, RSI 39.8, negative MACD histogram (-4.67), and a consistent 10-bar downtrend (R^2 0.75), backed by steady negative raw spot drift (R^2 0.95) and negative adjusted spot returns. The prior 15M bar left a heavy upper rejection wick from 47517.61, while 1H and 6H bearish regimes confirm downside continuatio
+00:46:09 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140300-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+00:46:10 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.52 — placing PAPER order
+00:46:10 - BTC PAPER position confirmed | fill 0.52 | size 500 | simulated entry fees 0.0000 (current ask)
+00:46:10 - BTC Holding PAPER DOWN to market resolution
+00:59:36 - BTC Waiting for market data
+01:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+01:00:01 - BTC Waiting for market data
+01:00:05 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140300-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140300-00-DOWN-1727718609
+01:00:06 - BTC PAPER DOWN closed | entry 0.52 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +240.0000 | held_to_resolution
+01:00:36 - BTC New PAPER session (KXBTC15M-26DEC140315-15, shard 2)
+01:00:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+01:00:36 - BTC Requesting GOOGLE analysis and credit charge
+01:01:06 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1708 | tokens in/out/reasoning=11259/2759/2573
+01:01:06 - BTC AI reason | Only 4% of the 15M bar has elapsed (864s left), making the +0.017% lead tiny versus 0.305% 15M ATR. Adjusted spot (47292.78) is already below the 47294.50 open with negative 5/15-tick returns and downward regression (R2 0.51), contradicting raw spot. Bearish EMA alignment and sub-50 RSI hold across 1M, 15M, 1H, and 6H, reinforced by negative 15M/1H regressions (R2 0.55/0.65) and 1H MACD histogram (-44.50).
+01:01:06 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140315-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+01:01:07 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.47 — placing PAPER order
+01:01:07 - BTC PAPER position confirmed | fill 0.47 | size 500 | simulated entry fees 0.0000 (current ask)
+01:01:07 - BTC Holding PAPER DOWN to market resolution
+01:14:43 - BTC Waiting for market data
+01:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+01:15:01 - BTC Waiting for market data
+01:15:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+01:15:04 - BTC PAPER DOWN closed | entry 0.47 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -235.0000 | held_to_resolution
+01:15:05 - BTC New PAPER session (KXBTC15M-26DEC140330-30, shard 2)
+01:15:05 - BTC Requesting AI analytics with 14.92 minutes remaining
+01:15:05 - BTC Requesting GOOGLE analysis and credit charge
+01:15:38 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1687 | tokens in/out/reasoning=11283/2661/2489
+01:15:38 - BTC AI reason | All four timeframes are bearishly aligned with price below EMA 8/21/55 and RSI below 50 without oversold conditions. Immediate pressure favors sellers: 1M returns are negative across 1 to 20 bars with 0.4 up-ratio, adjusted spot trades below raw with a negative 20-bar slope (R2 0.42), and the prior 15M bar printed a strong upper-wick rejection from 47347. Strong 15M (R2 0.69) and 1H (R2 0.65) downtrends, negative 1H MACD histogram, and price already slightly below open support a DOWN close.
+01:15:38 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140330-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+01:15:39 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.56 — placing PAPER order
+01:15:39 - BTC PAPER position confirmed | fill 0.56 | size 500 | simulated entry fees 0.0000 (current ask)
+01:15:39 - BTC Holding PAPER DOWN to market resolution
+01:15:39 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140315-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140315-15-DOWN-1728615625
+01:29:37 - BTC Waiting for market data
+01:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+01:30:01 - BTC Waiting for market data
+01:30:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+01:30:04 - BTC PAPER DOWN closed | entry 0.56 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +220.0000 | held_to_resolution
+01:30:04 - BTC New PAPER session (KXBTC15M-26DEC140345-45, shard 2)
+01:30:04 - BTC Requesting AI analytics with 14.93 minutes remaining
+01:30:04 - BTC Requesting GOOGLE analysis and credit charge
+01:30:34 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1666 | tokens in/out/reasoning=11205/3034/2869
+01:30:34 - BTC AI reason | All four timeframes align bearish with active breakdowns below 20-bar support on 1M, 15M, and 1H. Immediate pressure remains downward: raw spot regression shows R2 0.966 negative drift, adjusted spot leads lower at -0.024% vs raw, and 1M 10-bar regression is -0.044%/bar (R2 0.901). Latest closed 1M/15M and live bars sit at range_position 0 with no lower-wick rejection, outweighing 1M RSI oversold bounce risk (18.1) with 897s remaining.
+01:30:34 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140345-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+01:30:35 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.57 — placing PAPER order
+01:30:35 - BTC PAPER position confirmed | fill 0.57 | size 500 | simulated entry fees 0.0000 (current ask)
+01:30:35 - BTC Holding PAPER DOWN to market resolution
+01:30:35 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140330-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140330-30-DOWN-1729487953
+01:44:37 - BTC Waiting for market data
+01:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+01:45:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+01:45:11 - BTC PAPER DOWN closed | entry 0.57 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +215.0000 | held_to_resolution
+01:45:11 - BTC New PAPER session (KXBTC15M-26DEC140400-00, shard 2)
+01:45:11 - BTC Requesting AI analytics with 14.82 minutes remaining
+01:45:11 - BTC Requesting GOOGLE analysis and credit charge
+01:45:46 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1645 | tokens in/out/reasoning=11236/3038/2829
+01:45:46 - BTC AI reason | Bearish alignment across 15M, 1H, and 6H (EMA 8<21<55, 15M 10-bar regression slope -0.134% with R2 0.84, 1H broke 20-bar low). While 15M/1H Bollinger z-scores below -2 sparked a brief 1M bounce off 46851, it stalled with an upper wick at 46957.59 near 1M EMA 8 and rolled over. Immediate pressure favors continuation lower: both raw and adjusted spot have negative 5/15 returns and downward slopes (R2 0.59/0.76), adjusted spot sits 0.061% below raw at 46915.12, and price is already below open.
+01:45:46 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140400-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+01:45:47 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.57 — placing PAPER order
+01:45:47 - BTC PAPER position confirmed | fill 0.57 | size 500 | simulated entry fees 0.0000 (current ask)
+01:45:47 - BTC Holding PAPER DOWN to market resolution
+01:45:47 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140345-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140345-45-DOWN-1730383890
+01:59:37 - BTC Waiting for market data
+02:00:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+02:00:00 - BTC Waiting for market data
+02:00:05 - BTC PAPER DOWN closed | entry 0.57 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -285.0000 | held_to_resolution
+02:00:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140400-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140400-00-DOWN-1731295593
+02:00:35 - BTC New PAPER session (KXBTC15M-26DEC140415-15, shard 2)
+02:00:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+02:00:35 - BTC Requesting GOOGLE analysis and credit charge
+02:01:08 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1624 | tokens in/out/reasoning=11295/2891/2699
+02:01:08 - BTC AI reason | Bearish multi-timeframe alignment across 15M, 1H, and 6H (stacked EMAs, negative regressions, RSI 36.6-42.5, negative 15M/1H MACD histograms) frames the prior 15M bounce as counter-trend. Immediate pressure favors DOWN: raw (20-bar R2 0.999) and adjusted spot series are negative across 1/5/15-bar returns with adjusted spot 0.077% below raw, while 1M formed a lower high (47032 vs 47044), dropped below EMA8/21 (RSI 47.9), and sits below the 15M open (-0.042%) at the candle low.
+02:01:08 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140415-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+02:01:08 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.73 — placing PAPER order
+02:01:08 - BTC PAPER position confirmed | fill 0.73 | size 500 | simulated entry fees 0.0000 (current ask)
+02:01:08 - BTC Holding PAPER DOWN to market resolution
+02:14:59 - BTC Waiting for market data
+02:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+02:15:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+02:15:11 - BTC PAPER DOWN closed | entry 0.73 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +135.0000 | held_to_resolution
+02:15:11 - BTC New PAPER session (KXBTC15M-26DEC140430-30, shard 2)
+02:15:11 - BTC Requesting AI analytics with 14.82 minutes remaining
+02:15:11 - BTC Requesting GOOGLE analysis and credit charge
+02:16:05 - BTC GOOGLE Gemini 4 Neon decision | UP | credits charged | remaining credit=1603 | tokens in/out/reasoning=11298/5756/5551
+02:16:05 - BTC AI reason | Strong 1M rebound momentum (10-bar slope +0.028%/bar, R2 0.84, MACD hist +10.48, RSI 50.99, 7/10 up bars, price above EMA8/21) and positive raw/adjusted spot 15-bar returns and 20-bar slopes (adjusted +0.027% above raw) favor upside follow-through. Prior 15M bar printed a large lower-wick rejection off 46799.16 with stretched 15M/1H Bollinger z-scores (-1.68/-2.02), supporting a relief bounce despite the bearish 15M/1H/6H trend; price is +0.004% above open with 892s left.
+02:16:05 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140430-30 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+02:16:05 - BTC GOOGLE Gemini 4 Neon chose UP | Obey_model=YES | trade side=UP | current ask 0.58 — placing PAPER order
+02:16:05 - BTC PAPER position confirmed | fill 0.58 | size 500 | simulated entry fees 0.0000 (current ask)
+02:16:05 - BTC Holding PAPER UP to market resolution
+02:16:05 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140415-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140415-15-DOWN-1732217046
+02:29:37 - BTC Waiting for market data
+02:30:01 - BTC PAPER UP held to resolution | PnL settlement pending
+02:30:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+02:30:04 - BTC PAPER UP closed | entry 0.58 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -290.0000 | held_to_resolution
+02:30:05 - BTC New PAPER session (KXBTC15M-26DEC140445-45, shard 2)
+02:30:05 - BTC Requesting AI analytics with 14.92 minutes remaining
+02:30:05 - BTC Requesting GOOGLE analysis and credit charge
+02:30:30 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1582 | tokens in/out/reasoning=11312/2509/2308
+02:30:30 - BTC AI reason | All timeframes (1M, 15M, 1H, 6H) are bearishly aligned with negative EMA ordering and regression slopes. With 896s left and price just below open (-0.0016%), immediate pressure favors continuation lower: adjusted spot trails raw by -0.077% and fell -0.078% over 5 ticks, 1M shows strong 10-bar downward drift (-0.031%/bar, R2 0.85, up-ratio 0.1, MACD -9.12), and the prior 15M candle rejected 47038.71 with a red close amid a 15M trend (-0.113%/bar, R2 0.82, RSI 33.8).
+02:30:30 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140445-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+02:30:30 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.65 — placing PAPER order
+02:30:30 - BTC PAPER position confirmed | fill 0.65 | size 500 | simulated entry fees 0.0000 (current ask)
+02:30:30 - BTC Holding PAPER DOWN to market resolution
+02:30:31 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140430-30 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140430-30-UP-1733114281
+02:44:37 - BTC Waiting for market data
+02:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+02:45:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+02:45:11 - BTC PAPER DOWN closed | entry 0.65 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +175.0000 | held_to_resolution
+02:45:11 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140445-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140445-45-DOWN-1733979515
+02:45:11 - BTC New PAPER session (KXBTC15M-26DEC140500-00, shard 2)
+02:45:11 - BTC Requesting AI analytics with 14.82 minutes remaining
+02:45:11 - BTC Requesting GOOGLE analysis and credit charge
+02:45:53 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1561 | tokens in/out/reasoning=11330/3576/3383
+02:45:53 - BTC AI reason | Bearish multi-timeframe trend favors DOWN despite a brief 1M bounce. Only 8s elapsed with price just below open (-0.004%). Spot pressure is bearish: raw 1/5/15-step returns are negative and adjusted spot sits 0.028% below raw with a negative slope (R2 0.70). On 1M, RSI is weak (40.7) beneath bearish EMAs (8<21<55) and a negative 20-bar slope (R2 0.69). 15M (10-bar R2 0.91, MACD -45.3), 1H (broke 20-bar low, MACD -81.0), and 6H confirm downside momentum.
+02:45:53 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140500-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+02:45:53 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.41 — placing PAPER order
+02:45:53 - BTC PAPER position confirmed | fill 0.41 | size 500 | simulated entry fees 0.0000 (current ask)
+02:45:53 - BTC Holding PAPER DOWN to market resolution
+02:59:36 - BTC Waiting for market data
+03:00:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+03:00:02 - BTC Waiting for market data
+03:00:05 - BTC PAPER DOWN closed | entry 0.41 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +295.0000 | held_to_resolution
+03:00:07 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140500-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140500-00-DOWN-1734902609
+03:00:35 - BTC New PAPER session (KXBTC15M-26DEC140515-15, shard 2)
+03:00:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+03:00:35 - BTC Requesting GOOGLE analysis and credit charge
+03:01:15 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1540 | tokens in/out/reasoning=11225/3647/3451
+03:01:15 - BTC AI reason | Only 3.4% of the 15M candle has elapsed (869s left), making the +0.021% lead negligible versus 0.304% 15M ATR. Bearish momentum dominates 15M, 1H, and 6H (weighted score -3.75), with four straight red 15M closes, strong 10-bar downward regression (R2 0.88, slope -0.124%), and negative MACD (-42.57). Even on 1M, EMAs are bearishly stacked, RSI is 45.1, 10-bar up-ratio is 0.3, and adjusted spot 15-bar return is -0.014%, favoring reversal below the open.
+03:01:15 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140515-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+03:01:15 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.21 — placing PAPER order
+03:01:15 - BTC PAPER position confirmed | fill 0.21 | size 500 | simulated entry fees 0.0000 (current ask)
+03:01:15 - BTC Holding PAPER DOWN to market resolution
+03:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+03:15:02 - BTC Waiting for market data
+03:15:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+03:15:04 - BTC PAPER DOWN closed | entry 0.21 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -105.0000 | held_to_resolution
+03:15:04 - BTC New PAPER session (KXBTC15M-26DEC140530-30, shard 2)
+03:15:04 - BTC Requesting AI analytics with 14.93 minutes remaining
+03:15:04 - BTC Requesting GOOGLE analysis and credit charge
+03:15:38 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1519 | tokens in/out/reasoning=11253/2908/2705
+03:15:38 - BTC AI reason | With 898s remaining, the +0.001% lead above open is negligible. Immediate momentum has rolled over: four consecutive red 1M candles dropped price from 46907.69 to 46863.36 near their lows, leaving 1M 3/5-bar returns negative (-0.04%/-0.09%), price below 1M EMA8, and adjusted spot 1-bar return at -0.026%. This rejection below falling 15M EMA8 (46921.7) aligns with strong bearish trends across 15M (R2 0.845), 1H (R2 0.746, MACD hist -83.7), and 6H (weighted score -2.75).
+03:15:38 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140530-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+03:15:39 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.49 — placing PAPER order
+03:15:39 - BTC PAPER position confirmed | fill 0.49 | size 500 | simulated entry fees 0.0000 (current ask)
+03:15:39 - BTC Holding PAPER DOWN to market resolution
+03:15:40 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140515-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140515-15-DOWN-1735824421
+03:29:37 - BTC Waiting for market data
+03:30:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+03:30:00 - BTC Waiting for market data
+03:30:01 - BTC Waiting for prior-session PnL settlement before starting the next session
+03:30:10 - BTC PAPER DOWN closed | entry 0.49 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +255.0000 | held_to_resolution
+03:30:10 - BTC New PAPER session (KXBTC15M-26DEC140545-45, shard 2)
+03:30:10 - BTC Requesting AI analytics with 14.83 minutes remaining
+03:30:10 - BTC Requesting GOOGLE analysis and credit charge
+03:30:40 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1498 | tokens in/out/reasoning=11239/2882/2721
+03:30:40 - BTC AI reason | All four timeframes are bearish (weighted score -4.75) with 890s left, making the +0.003% live gain negligible versus 15M ATR (0.294%). Four consecutive red 1M bars closed at their lows after rejecting 46910, aligning with negative 1M/15M/1H MACD histograms, bearish EMA stacking, and a consistent 15M downtrend (20-bar slope -0.097%, R2 0.91). Upper-wick rejection on the prior 15M and live 1H bars outweighs the adjusted spot bounce and nearby support.
+03:30:40 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140545-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+03:30:41 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.41 — placing PAPER order
+03:30:41 - BTC PAPER position confirmed | fill 0.41 | size 500 | simulated entry fees 0.0000 (current ask)
+03:30:41 - BTC Holding PAPER DOWN to market resolution
+03:30:41 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140530-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140530-30-DOWN-1736688187
+03:44:50 - BTC Waiting for market data
+03:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+03:45:02 - BTC PAPER DOWN closed | entry 0.41 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -205.0000 | held_to_resolution
+03:45:03 - BTC New PAPER session (KXBTC15M-26DEC140600-00, shard 2)
+03:45:03 - BTC Requesting AI analytics with 14.95 minutes remaining
+03:45:03 - BTC Requesting GOOGLE analysis and credit charge
+03:45:52 - BTC GOOGLE Gemini 4 Neon decision | UP | credits charged | remaining credit=1477 | tokens in/out/reasoning=11224/5429/5232
+03:45:52 - BTC AI reason | Active 15M candle just opened at 46906.21 with strong immediate bullish pressure: 1M has bullish EMA alignment, RSI 62.4, MACD histogram +9.27, 0.8 up-ratio, and high-consistency upward slope (reg_10 R2 0.88), while raw (R2 0.97) and adjusted spot (46917.9, +0.025% 1-bar return) both rise. The prior 15M closed at its high without rejection, 15M 3/5-bar returns are positive, and the live 1H is green near its high (0.97 range position) bouncing from z -1.75, outweighing the bearish higher-timeframe regime.
+03:45:52 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140600-00 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+03:45:53 - BTC GOOGLE Gemini 4 Neon chose UP | Obey_model=YES | trade side=UP | current ask 0.55 — placing PAPER order
+03:45:53 - BTC PAPER position confirmed | fill 0.55 | size 500 | simulated entry fees 0.0000 (current ask)
+03:45:53 - BTC Holding PAPER UP to market resolution
+03:45:53 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140545-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140545-45-DOWN-1737590015
+03:59:39 - BTC Waiting for market data
+04:00:00 - BTC PAPER UP held to resolution | PnL settlement pending
+04:00:00 - BTC Waiting for market data
+04:00:05 - BTC PAPER UP closed | entry 0.55 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -275.0000 | held_to_resolution
+04:00:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140600-00 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140600-00-UP-1738501843
+04:00:40 - BTC New PAPER session (KXBTC15M-26DEC140615-15, shard 2)
+04:00:40 - BTC Requesting AI analytics with 14.33 minutes remaining
+04:00:40 - BTC Requesting GOOGLE analysis and credit charge
+04:01:07 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1456 | tokens in/out/reasoning=11238/2506/2319
+04:01:07 - BTC AI reason | All four timeframes align bearish with price below EMA8/21/55 on 1M, 15M, 1H, and 6H. Immediate pressure is downward: raw spot drifts lower (R2 0.993), adjusted spot trades 0.041% below raw spot, and both have negative 1/5/15-bar returns. Although 861s remain, the live 15M/1M candle is down 0.034% at its exact low (range_position 0) with negative 1M/15M MACD histograms, bearish regression slopes, and non-oversold RSI (1M 44.1, 15M 37.0), favoring continuation below open.
+04:01:07 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140615-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+04:01:08 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.61 — placing PAPER order
+04:01:08 - BTC PAPER position confirmed | fill 0.61 | size 500 | simulated entry fees 0.0000 (current ask)
+04:01:08 - BTC Holding PAPER DOWN to market resolution
+04:14:42 - BTC Waiting for market data
+04:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+04:15:00 - BTC Waiting for market data
+04:15:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+04:15:05 - BTC PAPER DOWN closed | entry 0.61 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +195.0000 | held_to_resolution
+04:15:05 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140615-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140615-15-DOWN-1739417140
+04:15:06 - BTC New PAPER session (KXBTC15M-26DEC140630-30, shard 2)
+04:15:06 - BTC Requesting AI analytics with 14.90 minutes remaining
+04:15:06 - BTC Requesting GOOGLE analysis and credit charge
+04:15:33 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1435 | tokens in/out/reasoning=11298/2702/2516
+04:15:33 - BTC AI reason | With 894s remaining, the +0.001% lead above open is negligible vs 15M ATR (0.283%). All four timeframes are bearish (weighted score -4.75). Immediate 1M pressure is downward after rejection from 46968.18 (10-bar slope -0.033%/bar, R2 0.87, MACD hist -7.79, RSI 41.7), while adjusted spot lags raw by -0.019% with negative returns. Bearish EMA stacks and consistent downtrends on 15M and 1H (R2 0.79-0.82, RSI 35-37) support a lower close.
+04:15:33 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140630-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+04:15:34 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.47 — placing PAPER order
+04:15:34 - BTC PAPER position confirmed | fill 0.47 | size 500 | simulated entry fees 0.0000 (current ask)
+04:15:34 - BTC Holding PAPER DOWN to market resolution
+04:29:35 - BTC Waiting for market data
+04:30:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+04:30:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+04:30:09 - BTC PAPER DOWN closed | entry 0.47 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -235.0000 | held_to_resolution
+04:30:09 - BTC New PAPER session (KXBTC15M-26DEC140645-45, shard 2)
+04:30:09 - BTC Requesting AI analytics with 14.85 minutes remaining
+04:30:09 - BTC Requesting GOOGLE analysis and credit charge
+04:30:43 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1414 | tokens in/out/reasoning=11241/3022/2808
+04:30:43 - BTC AI reason | Price is slightly below the 15M open (-0.011%) with 891s remaining, and immediate spot momentum is firmly negative across raw (20-bar slope -0.001%, R2 0.97) and adjusted series (-0.005%, R2 0.83; adjusted 0.048% below raw). The 1M countertrend bounce is stalling (3-bar return -0.028%, rejecting near 46914) within a bearish 15M (RSI 40.6, 20-bar slope -0.071%, R2 0.73), 1H (RSI 36.9, MACD hist -77.3, R2 0.79 downtrend), and 6H (-1.13% live bar) regime.
+04:30:43 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140645-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+04:30:44 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.55 — placing PAPER order
+04:30:44 - BTC PAPER position confirmed | fill 0.55 | size 500 | simulated entry fees 0.0000 (current ask)
+04:30:44 - BTC Holding PAPER DOWN to market resolution
+04:30:44 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140630-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140630-30-DOWN-1740282984
+04:44:54 - BTC Waiting for market data
+04:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+04:45:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+04:45:09 - BTC PAPER DOWN closed | entry 0.55 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +225.0000 | held_to_resolution
+04:45:09 - BTC New PAPER session (KXBTC15M-26DEC140700-00, shard 2)
+04:45:09 - BTC Requesting AI analytics with 14.85 minutes remaining
+04:45:09 - BTC Requesting GOOGLE analysis and credit charge
+04:45:46 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1393 | tokens in/out/reasoning=11232/3820/3605
+04:45:46 - BTC AI reason | With 893s remaining, the +0.006% lead above open is negligible vs 15M ATR (0.282%). Bearish alignment spans 1M, 1H, and 6H (weighted score -3.25), with price below bearish EMA 8/21/55 stacks on all timeframes. On 1M, RSI is 42.98, MACD histogram is -6.52, and 20-bar regression slopes -0.013% (R2 0.645), while adjusted spot diverges lower (-0.004% vs raw, negative slope), weakening the brief bounce off 46726.88. Strongly bearish 1H momentum (RSI 34.87, MACD -83.53, R2 0.80) favors a close below open.
+04:45:46 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140700-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+04:45:47 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.47 — placing PAPER order
+04:45:47 - BTC PAPER position confirmed | fill 0.47 | size 500 | simulated entry fees 0.0000 (current ask)
+04:45:47 - BTC Holding PAPER DOWN to market resolution
+04:45:47 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140645-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140645-45-DOWN-1741192750
+04:59:38 - BTC Waiting for market data
+05:00:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+05:00:01 - BTC Waiting for market data
+05:00:11 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140700-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140700-00-DOWN-1742095765
+05:00:13 - BTC PAPER DOWN closed | entry 0.47 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -235.0000 | held_to_resolution
+05:00:35 - BTC New PAPER session (KXBTC15M-26DEC140715-15, shard 2)
+05:00:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+05:00:35 - BTC Requesting GOOGLE analysis and credit charge
+05:01:00 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1372 | tokens in/out/reasoning=11243/2520/2287
+05:01:00 - BTC AI reason | BTC is below the 15M open (-0.043%) at its exact bar low (range_position 0) after rejecting 46932.82 with four consecutive red 1M bars (-0.145% over 3M) and price below 1M EMA8/21/55 (RSI 46.7). Both raw (R2 1.00, slope -0.0018%) and adjusted spot series drift lower, with adjusted spot 0.075% below raw. The 15M (EMA8<21<55, RSI 40.1, reg20 -0.052% R2 0.65), 1H (trend -5, reg20 -0.137% R2 0.88, MACD hist -71.8), and 6H (trend -3) regimes are bearishly aligned, favoring continuation below open.
+05:01:00 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140715-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+05:01:01 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.66 — placing PAPER order
+05:01:01 - BTC PAPER position confirmed | fill 0.66 | size 500 | simulated entry fees 0.0000 (current ask)
+05:01:01 - BTC Holding PAPER DOWN to market resolution
+05:14:34 - BTC Waiting for market data
+05:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+05:15:00 - BTC Waiting for market data
+05:15:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+05:15:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140715-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140715-15-DOWN-1743009984
+05:15:07 - BTC PAPER DOWN closed | entry 0.66 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +170.0000 | held_to_resolution
+05:15:08 - BTC New PAPER session (KXBTC15M-26DEC140730-30, shard 2)
+05:15:08 - BTC Requesting AI analytics with 14.88 minutes remaining
+05:15:08 - BTC Requesting GOOGLE analysis and credit charge
+05:15:36 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1351 | tokens in/out/reasoning=11282/2664/2480
+05:15:36 - BTC AI reason | All timeframes (1M, 15M, 1H, 6H) are bearishly aligned with negative EMA stacks and regression slopes. Immediate 1M pressure is strongly negative (broke 20-bar low, 10-bar up-ratio 0.1, RSI 31.64, MACD histogram -5.99, 20-bar R2 0.86), raw spot trends steadily lower (R2 0.997), and adjusted spot (46733.22) is below open (46738.54). The prior 15M bar closed at its low and live bars show zero lower-wick rejection, outweighing nearby 46726.88 support.
+05:15:36 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140730-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+05:15:37 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.35 — placing PAPER order
+05:15:37 - BTC PAPER position confirmed | fill 0.35 | size 500 | simulated entry fees 0.0000 (current ask)
+05:15:37 - BTC Holding PAPER DOWN to market resolution
+05:29:46 - BTC Waiting for market data
+05:30:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+05:30:00 - BTC Waiting for market data
+05:30:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+05:30:10 - BTC PAPER DOWN closed | entry 0.35 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -175.0000 | held_to_resolution
+05:30:10 - BTC New PAPER session (KXBTC15M-26DEC140745-45, shard 2)
+05:30:10 - BTC Requesting AI analytics with 14.83 minutes remaining
+05:30:10 - BTC Requesting GOOGLE analysis and credit charge
+05:30:54 - BTC GOOGLE Gemini 4 Neon decision | UP | credits charged | remaining credit=1330 | tokens in/out/reasoning=11228/4884/4706
+05:30:54 - BTC AI reason | Immediate 1M momentum is bullish (RSI 56.4, MACD histogram +6.29, positive 1-20 bar returns, 70% up-ratio, breakout above 20-bar high 46836.67). Both raw and adjusted spot series show positive 15-bar returns and 20-bar slopes, with adjusted +0.0146% above raw. A strong 15M bounce off 46727-46734 support (MACD histogram +13.26, reclaiming EMA8) and a 1H lower-wick rejection (0.79 range position) outweigh the lagging 1H/6H bearish regime.
+05:30:54 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140745-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+05:30:55 - BTC GOOGLE Gemini 4 Neon chose UP | Obey_model=YES | trade side=UP | current ask 0.50 — placing PAPER order
+05:30:55 - BTC PAPER position confirmed | fill 0.50 | size 500 | simulated entry fees 0.0000 (current ask)
+05:30:55 - BTC Holding PAPER UP to market resolution
+05:30:55 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140730-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140730-30-DOWN-1743885796
+05:44:46 - BTC Waiting for market data
+05:45:02 - BTC PAPER UP held to resolution | PnL settlement pending
+05:45:04 - BTC Waiting for prior-session PnL settlement before starting the next session
+05:45:07 - BTC PAPER UP closed | entry 0.50 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -250.0000 | held_to_resolution
+05:45:08 - BTC New PAPER session (KXBTC15M-26DEC140800-00, shard 2)
+05:45:08 - BTC Requesting AI analytics with 14.87 minutes remaining
+05:45:08 - BTC Requesting GOOGLE analysis and credit charge
+05:45:42 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1309 | tokens in/out/reasoning=11288/3409/3234
+05:45:42 - BTC AI reason | Bearish structure aligns across 1M, 15M, 1H, and 6H (price < EMA8 < EMA21 < EMA55, RSI < 50, up_ratio 0.4). Immediate 1M action shows three straight red closes rolling over from 46794 with negative 1/3/5-bar returns and raw spot drifting down (R2 0.992), inside a strong 1H downtrend (R2 0.878, MACD hist -76.3). Although adjusted spot sits 0.034% higher near 46727 support, multi-timeframe selling pressure and live price below open favor DOWN.
+05:45:42 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140800-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+05:45:42 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.51 — placing PAPER order
+05:45:42 - BTC PAPER position confirmed | fill 0.51 | size 500 | simulated entry fees 0.0000 (current ask)
+05:45:42 - BTC Holding PAPER DOWN to market resolution
+05:45:43 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140745-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140745-45-UP-1744803609
+05:59:42 - BTC Waiting for market data
+06:00:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+06:00:02 - BTC Waiting for market data
+06:00:04 - BTC PAPER DOWN closed | entry 0.51 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -255.0000 | held_to_resolution
+06:00:05 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140800-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140800-00-DOWN-1745691437
+06:00:33 - BTC New PAPER session (KXBTC15M-26DEC140815-15, shard 2)
+06:00:33 - BTC Requesting AI analytics with 14.45 minutes remaining
+06:00:33 - BTC Requesting GOOGLE analysis and credit charge
+06:01:06 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1288 | tokens in/out/reasoning=11317/3515/3336
+06:01:06 - BTC AI reason | All four timeframes align bearish (weighted score -4) with price below the 15m open (-0.0048%). The prior 15m bar showed a sharp upper-wick rejection from 46900 to 46795, driving bearish 1m momentum (10-bar slope -0.0269%, R2 0.70, MACD histogram -5.96, RSI 45.5, below all EMAs). Consistent 1h downtrend pressure (20-bar R2 0.89, MACD histogram -66.92) and non-oversold 1m/15m levels favor downside continuation over minor positive raw-spot tick drift.
+06:01:07 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140815-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+06:01:07 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.43 — placing PAPER order
+06:01:07 - BTC PAPER position confirmed | fill 0.43 | size 500 | simulated entry fees 0.0000 (current ask)
+06:01:07 - BTC Holding PAPER DOWN to market resolution
+06:14:37 - BTC Waiting for market data
+06:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+06:15:00 - BTC Waiting for market data
+06:15:06 - BTC PAPER DOWN closed | entry 0.43 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +285.0000 | held_to_resolution
+06:15:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140815-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140815-15-DOWN-1746616281
+06:15:36 - BTC New PAPER session (KXBTC15M-26DEC140830-30, shard 2)
+06:15:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+06:15:36 - BTC Requesting GOOGLE analysis and credit charge
+06:16:03 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1267 | tokens in/out/reasoning=11324/2918/2722
+06:16:03 - BTC AI reason | Active 15M candle is below open (-0.038%) at its low (range_position 0), rejecting the prior two-minute bounce near 1M EMA21/55. Raw spot trends down consistently (20-bar slope -0.0015%/bar, R2 0.992) with adjusted spot lower (-0.020%). 1M remains below RSI 50 (47.23) with bearish EMAs and negative 20-bar slope, aligned with bearish 15M (RSI 38.56, EMA8<21<55), 1H (R2 0.89 downtrend, MACD hist -69.96, RSI 34.04), and 6H regimes.
+06:16:03 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140830-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+06:16:04 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.58 — placing PAPER order
+06:16:04 - BTC PAPER position confirmed | fill 0.58 | size 500 | simulated entry fees 0.0000 (current ask)
+06:16:04 - BTC Holding PAPER DOWN to market resolution
+06:29:36 - BTC Waiting for market data
+06:30:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+06:30:00 - BTC Waiting for market data
+06:30:05 - BTC PAPER DOWN closed | entry 0.58 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -290.0000 | held_to_resolution
+06:30:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140830-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140830-30-DOWN-1747512718
+06:30:35 - BTC New PAPER session (KXBTC15M-26DEC140845-45, shard 2)
+06:30:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+06:30:35 - BTC Requesting GOOGLE analysis and credit charge
+06:31:46 - BTC GOOGLE Gemini 4 Neon decision | UP | credits charged | remaining credit=1246 | tokens in/out/reasoning=11325/7893/7724
+06:31:46 - BTC AI reason | Strong 1M bullish momentum (trend score +5, EMA 8>21>55, RSI 63.2, MACD histogram +13.7, 10/20-bar regression R^2 ~0.80) and positive 15M MACD histogram (+23.2) support continuation after the 46674 support rejection. The live 15M bar is +0.0156% above open at its high (range_position 1.0), and raw/adjusted spot 15-bar returns and 20-bar slopes remain positive despite bearish 1H/6H regimes and a brief adjusted-spot pullback.
+06:31:46 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140845-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+06:31:46 - BTC GOOGLE Gemini 4 Neon chose UP | Obey_model=YES | trade side=UP | current ask 0.68 — placing PAPER order
+06:31:46 - BTC PAPER position confirmed | fill 0.68 | size 500 | simulated entry fees 0.0000 (current ask)
+06:31:46 - BTC Holding PAPER UP to market resolution
+06:44:37 - BTC Waiting for market data
+06:45:00 - BTC PAPER UP held to resolution | PnL settlement pending
+06:45:02 - BTC Waiting for market data
+06:45:05 - BTC PAPER UP closed | entry 0.68 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +160.0000 | held_to_resolution
+06:45:05 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140845-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140845-45-UP-1748455359
+06:45:36 - BTC New PAPER session (KXBTC15M-26DEC140900-00, shard 2)
+06:45:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+06:45:36 - BTC Requesting GOOGLE analysis and credit charge
+06:46:11 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1225 | tokens in/out/reasoning=11313/3468/3253
+06:46:11 - BTC AI reason | Strong bearish 1H (R^2 0.88, RSI 38.1, MACD hist -60.0) and 6H regimes frame the recent 15M bounce as countertrend. The prior 15M bar rejected from 46949.53 near 15M EMA21 (46908.17) with 15M RSI below 50 (47.0) and Bollinger z-score +1.10. Immediate 1M momentum is fading, showing negative MACD hist (-4.97), negative 10-bar slope (-0.0052%), a lower high at 46912.77, and negative raw spot 1-bar/5-bar returns, with price already below the 46903.07 open (-0.0037%).
+06:46:12 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140900-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+06:46:12 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.49 — placing PAPER order
+06:46:12 - BTC PAPER position confirmed | fill 0.49 | size 500 | simulated entry fees 0.0000 (current ask)
+06:46:12 - BTC Holding PAPER DOWN to market resolution
+06:59:41 - BTC Waiting for market data
+07:00:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+07:00:02 - BTC Waiting for market data
+07:00:02 - BTC PAPER DOWN closed | entry 0.49 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +255.0000 | held_to_resolution
+07:00:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140900-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140900-00-DOWN-1749321015
+07:00:32 - BTC New PAPER session (KXBTC15M-26DEC140915-15, shard 2)
+07:00:32 - BTC Requesting AI analytics with 14.47 minutes remaining
+07:00:32 - BTC Requesting GOOGLE analysis and credit charge
+07:00:59 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1204 | tokens in/out/reasoning=11211/2606/2392
+07:00:59 - BTC AI reason | Price is below the active 15M open (-0.0456%) with strong downward pressure across spot and 1M data: raw spot (R2 0.955) and adjusted spot (-0.056% below raw) are falling, and 1M broke its 20-bar low on a steep decline (10-bar R2 0.896, up_ratio 0.1, RSI 38.6, MACD hist -17.0, range_position 0). The prior 15M bar sharply rejected 47032.38 to close at its low, while 1H (R2 0.87, RSI 36.9, bearish EMAs) and 6H (RSI 41.7, bearish EMAs) confirm a bearish regime with room to 15M support.
+07:00:59 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140915-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+07:00:59 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.62 — placing PAPER order
+07:00:59 - BTC PAPER position confirmed | fill 0.62 | size 500 | simulated entry fees 0.0000 (current ask)
+07:00:59 - BTC Holding PAPER DOWN to market resolution
+07:14:42 - BTC Waiting for market data
+07:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+07:15:00 - BTC Waiting for market data
+07:15:03 - BTC PAPER DOWN closed | entry 0.62 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +190.0000 | held_to_resolution
+07:15:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140915-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140915-15-DOWN-1750208296
+07:15:35 - BTC New PAPER session (KXBTC15M-26DEC140930-30, shard 2)
+07:15:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+07:15:35 - BTC Requesting GOOGLE analysis and credit charge
+07:16:01 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1183 | tokens in/out/reasoning=11282/2679/2503
+07:16:01 - BTC AI reason | Immediate downward pressure aligns with the bearish higher-timeframe regime. Both raw (R2 0.95) and adjusted (R2 0.77) spot series drift lower, with adjusted spot 0.062% below raw. On 1M, three consecutive red bars closed at their lows with price below EMA 8/21/55 and RSI at 45.4. The active 15M bar is 0.014% below its open following two red 15M closes and rejection from 47032, while 1H (R2 0.87 downtrend, RSI 37.1, negative MACD) and 6H confirm a bearish backdrop.
+07:16:01 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140930-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+07:16:02 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.63 — placing PAPER order
+07:16:02 - BTC PAPER position confirmed | fill 0.63 | size 500 | simulated entry fees 0.0000 (current ask)
+07:16:02 - BTC Holding PAPER DOWN to market resolution
+07:29:39 - BTC Waiting for market data
+07:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+07:30:01 - BTC Waiting for market data
+07:30:11 - BTC PAPER DOWN closed | entry 0.63 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +185.0000 | held_to_resolution
+07:30:12 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140930-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140930-30-DOWN-1751110921
+07:30:36 - BTC New PAPER session (KXBTC15M-26DEC140945-45, shard 2)
+07:30:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+07:30:36 - BTC Requesting GOOGLE analysis and credit charge
+07:31:02 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1162 | tokens in/out/reasoning=11332/2569/2375
+07:31:02 - BTC AI reason | Only 3.8% (34s) of the 15M candle has elapsed and the +0.013% lead above open is negligible versus 15M ATR (0.269%). Despite a 2-minute micro-bounce and higher adjusted spot, 1M momentum remains bearish (EMA8<EMA21<EMA55, RSI 39.7, MACD hist -3.87, 20-bar slope -0.013% with R2 0.74), aligned with three consecutive red 15M bars and strong 1H/6H downtrends (1H R2 0.88, RSI 35.9, MACD hist -53.5; cross-timeframe score -3.25).
+07:31:02 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140945-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+07:31:02 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.38 — placing PAPER order
+07:31:02 - BTC PAPER position confirmed | fill 0.38 | size 500 | simulated entry fees 0.0000 (current ask)
+07:31:02 - BTC Holding PAPER DOWN to market resolution
+07:44:39 - BTC Waiting for market data
+07:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+07:45:00 - BTC Waiting for market data
+07:45:02 - BTC PAPER DOWN closed | entry 0.38 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +310.0000 | held_to_resolution
+07:45:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC140945-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140945-45-DOWN-1752011296
+07:45:35 - BTC New PAPER session (KXBTC15M-26DEC141000-00, shard 2)
+07:45:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+07:45:35 - BTC Requesting GOOGLE analysis and credit charge
+07:46:12 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1141 | tokens in/out/reasoning=11287/3822/3619
+07:46:12 - BTC AI reason | With 96% of the 15M candle left (864s), the +0.051% bounce is small vs 15M ATR (0.285%) and looks like a countertrend bounce in an all-bearish regime (4/4 timeframes bearish, close<EMA8<EMA21<EMA55). 1M pressure is negative (5-bar return -0.393%, MACD hist -13.40, 10-bar slope -0.045%, R2 0.693), adjusted spot 1-bar return turned negative (-0.005%), four straight 15M bars closed red, and 1H downtrend is strong (20-bar R2 0.881, MACD hist -56.2).
+07:46:12 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141000-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+07:46:13 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.53 — placing PAPER order
+07:46:13 - BTC PAPER position confirmed | fill 0.53 | size 500 | simulated entry fees 0.0000 (current ask)
+07:46:13 - BTC Holding PAPER DOWN to market resolution
+07:59:36 - BTC Waiting for market data
+08:00:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+08:00:02 - BTC Waiting for market data
+08:00:12 - BTC PAPER DOWN closed | entry 0.53 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +235.0000 | held_to_resolution
+08:00:12 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141000-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141000-00-DOWN-1752921718
+08:00:34 - BTC New PAPER session (KXBTC15M-26DEC141015-15, shard 2)
+08:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+08:00:34 - BTC Requesting GOOGLE analysis and credit charge
+08:01:02 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1120 | tokens in/out/reasoning=11235/2911/2719
+08:01:02 - BTC AI reason | All four timeframes are bearishly aligned (weighted trend score -4.75) with price below EMA 8/21/55 on 1M, 15M, 1H, and 6H, negative MACD histograms on 1M/15M/1H, and strong downward regression consistency on 1M (20-bar R2 0.72) and 1H (20-bar R2 0.89). Although spot series ticked up near 46610.57 support with a stretched 15M Bollinger z-score (-2.22), the +0.018% lead is tiny relative to 15M ATR (0.289%) with 866s remaining, favoring bearish continuation.
+08:01:02 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141015-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+08:01:03 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.32 — placing PAPER order
+08:01:03 - BTC PAPER position confirmed | fill 0.32 | size 500 | simulated entry fees 0.0000 (current ask)
+08:01:03 - BTC Holding PAPER DOWN to market resolution
+08:14:39 - BTC Waiting for market data
+08:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+08:15:00 - BTC Waiting for market data
+08:15:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+08:15:05 - BTC PAPER DOWN closed | entry 0.32 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -160.0000 | held_to_resolution
+08:15:05 - BTC New PAPER session (KXBTC15M-26DEC141030-30, shard 2)
+08:15:05 - BTC Requesting AI analytics with 14.92 minutes remaining
+08:15:05 - BTC Requesting GOOGLE analysis and credit charge
+08:15:40 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1099 | tokens in/out/reasoning=11311/3539/3332
+08:15:40 - BTC AI reason | With 897s left and price barely above open (+0.0025%), immediate 1M momentum has rolled over after the prior 15M bounce rejected from 46936: 1M 10-bar regression is negative (-0.028%/bar, R2 0.792), 1M MACD histogram is negative (-3.46), and price sits below 1M EMA8/EMA21 and 15M EMA21 (46849). This aligns with a strongly bearish higher-timeframe regime on 1H (trend score -5, RSI 39.06, 20-bar slope -0.137%/bar, R2 0.867) and 6H (trend score -3, RSI 41.52), favoring downside continuation.
+08:15:40 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141030-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+08:15:41 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.44 — placing PAPER order
+08:15:41 - BTC PAPER position confirmed | fill 0.44 | size 500 | simulated entry fees 0.0000 (current ask)
+08:15:41 - BTC Holding PAPER DOWN to market resolution
+08:15:41 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141015-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141015-15-DOWN-1753811937
+08:29:37 - BTC Waiting for market data
+08:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+08:30:01 - BTC Waiting for market data
+08:30:06 - BTC PAPER DOWN closed | entry 0.44 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -220.0000 | held_to_resolution
+08:30:11 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141030-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141030-30-DOWN-1754689796
+08:30:35 - BTC New PAPER session (KXBTC15M-26DEC141045-45, shard 2)
+08:30:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+08:30:35 - BTC Requesting GOOGLE analysis and credit charge
+08:31:04 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1078 | tokens in/out/reasoning=11308/2907/2691
+08:31:04 - BTC AI reason | With 866s remaining and only a +0.0085% lead above open, immediate mean-reversion risk dominates. Adjusted spot trades 0.071% below raw spot and trends lower (R^2 0.62, negative 1/5/15 returns) alongside negative raw spot returns, signaling fading momentum right below 20-bar resistance at 47169.57 (0.018% away). The 15M surge is heavily stretched (Bollinger z-score 2.56, +0.49% above EMA 8) inside bearish 1H (20-bar slope -0.127%, R^2 0.79, RSI 47.0) and 6H (RSI 44.2) regimes, favoring a close below 47156.8
+08:31:04 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141045-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+08:31:04 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.56 — placing PAPER order
+08:31:04 - BTC PAPER position confirmed | fill 0.56 | size 500 | simulated entry fees 0.0000 (current ask)
+08:31:04 - BTC Holding PAPER DOWN to market resolution
+08:44:41 - BTC Waiting for market data
+08:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+08:45:00 - BTC Waiting for market data
+08:45:03 - BTC PAPER DOWN closed | entry 0.56 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +220.0000 | held_to_resolution
+08:45:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141045-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141045-45-DOWN-1755612968
+08:45:41 - BTC New PAPER session (KXBTC15M-26DEC141100-00, shard 2)
+08:45:41 - BTC Requesting AI analytics with 14.32 minutes remaining
+08:45:41 - BTC Requesting GOOGLE analysis and credit charge
+08:46:10 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1057 | tokens in/out/reasoning=11252/2722/2540
+08:46:10 - BTC AI reason | Price sits 0.064% below the 15M open at its session low after rejecting 20-bar resistance near 47175. Immediate momentum is negative: raw spot drifts steadily lower (R^2 0.934), adjusted spot lags 0.038% below raw, and 1M MACD histogram is negative (-2.98) with negative 1/3/10/20-bar returns. With 15M stretched at a 1.92 Bollinger z-score inside strongly bearish 1H (20-bar regression R^2 0.80) and 6H regimes, mean reversion and continuation lower are favored.
+08:46:10 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141100-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+08:46:11 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.66 — placing PAPER order
+08:46:11 - BTC PAPER position confirmed | fill 0.66 | size 500 | simulated entry fees 0.0000 (current ask)
+08:46:11 - BTC Holding PAPER DOWN to market resolution
+08:59:37 - BTC Waiting for market data
+09:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+09:00:01 - BTC Waiting for market data
+09:00:02 - BTC PAPER DOWN closed | entry 0.66 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +170.0000 | held_to_resolution
+09:00:05 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141100-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141100-00-DOWN-1756519515
+09:00:35 - BTC New PAPER session (KXBTC15M-26DEC141115-15, shard 2)
+09:00:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+09:00:35 - BTC Requesting GOOGLE analysis and credit charge
+09:01:12 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1036 | tokens in/out/reasoning=11232/3305/3101
+09:01:12 - BTC AI reason | Active 15M candle is early (-0.027% vs open, 866s left) with immediate bearish pressure: raw (R2=0.98) and adjusted (R2=0.71, trading -0.048% below raw) spot regressions slope downward. On 1M, the bounce stalled at EMA 21/55 (~46990-46995) with live bar at its low, RSI 47.3, negative MACD, and downward 20-bar regression (R2=0.65). Despite lagging positive 15M MACD/EMA8>21, the last two 15M bars closed red (up_ratio 0.2) off 47175 resistance inside firmly bearish 1H and 6H regimes.
+09:01:12 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141115-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+09:01:13 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.56 — placing PAPER order
+09:01:13 - BTC PAPER position confirmed | fill 0.56 | size 500 | simulated entry fees 0.0000 (current ask)
+09:01:13 - BTC Holding PAPER DOWN to market resolution
+09:14:34 - BTC Waiting for market data
+09:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+09:15:01 - BTC Waiting for market data
+09:15:11 - BTC PAPER DOWN closed | entry 0.56 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -280.0000 | held_to_resolution
+09:15:11 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141115-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141115-15-DOWN-1757421640
+09:15:37 - BTC New PAPER session (KXBTC15M-26DEC141130-30, shard 2)
+09:15:37 - BTC Requesting AI analytics with 14.38 minutes remaining
+09:15:37 - BTC Requesting GOOGLE analysis and credit charge
+09:16:13 - BTC GOOGLE Gemini 4 Neon decision | UP | credits charged | remaining credit=1015 | tokens in/out/reasoning=11191/3544/3361
+09:16:13 - BTC AI reason | 1M and 15M momentum favor UP: price is +0.05% above open at range_position 1.0, with bullish EMA alignment, positive MACD histograms (1M +7.10, 15M +52.53), RSI above 55 (59.3, 56.9), and positive 20-bar regressions. Raw spot trends higher (R2 0.99) and adjusted spot leads at 47123.62. While 1H/6H regimes are bearish near 47156-47175 resistance with 865s left, live 1H/6H bars are green near highs, supporting a close above open.
+09:16:13 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141130-30 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+09:16:13 - BTC GOOGLE Gemini 4 Neon chose UP | Obey_model=YES | trade side=UP | current ask 0.56 — placing PAPER order
+09:16:13 - BTC PAPER position confirmed | fill 0.56 | size 500 | simulated entry fees 0.0000 (current ask)
+09:16:13 - BTC Holding PAPER UP to market resolution
+09:29:36 - BTC Waiting for market data
+09:30:01 - BTC PAPER UP held to resolution | PnL settlement pending
+09:30:01 - BTC Waiting for market data
+09:30:04 - BTC PAPER UP closed | entry 0.56 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -280.0000 | held_to_resolution
+09:30:05 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141130-30 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141130-30-UP-1758322359
+09:30:40 - BTC New PAPER session (KXBTC15M-26DEC141145-45, shard 2)
+09:30:40 - BTC Requesting AI analytics with 14.33 minutes remaining
+09:30:40 - BTC Requesting GOOGLE analysis and credit charge
+09:31:12 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=994 | tokens in/out/reasoning=11250/3349/3126
+09:31:12 - BTC AI reason | With 861s (95.7%) remaining, the +0.088% lead is small versus 15M ATR (0.374%) and looks like a brief countertrend bounce. 1M momentum remains bearish (reg_10 slope -0.0425%/bar, R2 0.667, MACD hist -19.66, RSI 44.2, EMA8 < EMA21) after sharp rejection from 47211.45. Raw and adjusted spot materially disagree (adjusted return_15 -0.025%, return_1 -0.003%), while 1H (reg_20 R2 0.765 bearish, 0.437% upper rejection wick, range_pos 0.28) and 6H regimes are bearish.
+09:31:12 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141145-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+09:31:12 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.43 — placing PAPER order
+09:31:12 - BTC PAPER position confirmed | fill 0.43 | size 500 | simulated entry fees 0.0000 (current ask)
+09:31:12 - BTC Holding PAPER DOWN to market resolution
+09:44:37 - BTC Waiting for market data
+09:45:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+09:45:02 - BTC Waiting for market data
+09:45:05 - BTC PAPER DOWN closed | entry 0.43 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +285.0000 | held_to_resolution
+09:45:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141145-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141145-45-DOWN-1759221218
+09:45:35 - BTC New PAPER session (KXBTC15M-26DEC141200-00, shard 2)
+09:45:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+09:45:35 - BTC Requesting GOOGLE analysis and credit charge
+09:46:03 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=973 | tokens in/out/reasoning=11265/2627/2427
+09:46:03 - BTC AI reason | Bearish momentum aligns across spot, 1M, 15M, 1H, and 6H. Price sits at 46738.71 below the 46742.20 open with adjusted spot lower at 46715.44 and raw spot drifting down (R2 0.94). On 1M, price broke its 20-bar low with bearish EMAs, negative MACD (-13.09), and zero lower-wick rejection, while 15M and 1H rejected sharply off 47211.45 with room to 46610.57 support and non-oversold RSI (43.1 and 38.9), outweighing 1M oversold bounce risk (RSI 24.3).
+09:46:03 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141200-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+09:46:04 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.56 — placing PAPER order
+09:46:04 - BTC PAPER position confirmed | fill 0.56 | size 500 | simulated entry fees 0.0000 (current ask)
+09:46:04 - BTC Holding PAPER DOWN to market resolution
+09:59:40 - BTC Waiting for market data
+10:00:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+10:00:02 - BTC Waiting for market data
+10:00:11 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141200-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141200-00-DOWN-1760113046
+10:00:12 - BTC PAPER DOWN closed | entry 0.56 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -280.0000 | held_to_resolution
+10:00:34 - BTC New PAPER session (KXBTC15M-26DEC141215-15, shard 2)
+10:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+10:00:34 - BTC Requesting GOOGLE analysis and credit charge
+10:01:36 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=952 | tokens in/out/reasoning=11315/5201/5044
+10:01:36 - BTC AI reason | 15M, 1H (20-bar regression R2 0.77 down, RSI 40.2, MACD hist -17.1), and 6H regimes are all bearish with price below EMA 8/21/55. Although 1M staged an 8-bar countertrend bounce, momentum faded on the prior closed bar and reversed on the live candle (-0.015% vs open, range position 0.042) beneath 1M EMA55 and 15M/1H EMA8 resistance. Negative raw and adjusted spot regressions plus price already below open favor DOWN.
+10:01:36 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141215-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+10:01:37 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.55 — placing PAPER order
+10:01:37 - BTC PAPER position confirmed | fill 0.55 | size 500 | simulated entry fees 0.0000 (current ask)
+10:01:37 - BTC Holding PAPER DOWN to market resolution
+10:14:35 - BTC Waiting for market data
+10:15:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+10:15:02 - BTC Waiting for market data
+10:15:04 - BTC PAPER DOWN closed | entry 0.55 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +225.0000 | held_to_resolution
+10:15:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141215-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141215-15-DOWN-1761046234
+10:15:37 - BTC New PAPER session (KXBTC15M-26DEC141230-30, shard 2)
+10:15:37 - BTC Requesting AI analytics with 14.40 minutes remaining
+10:15:37 - BTC Requesting GOOGLE analysis and credit charge
+10:16:17 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=931 | tokens in/out/reasoning=11232/3502/3289
+10:16:17 - BTC AI reason | Only 4.1% of the 15m candle has elapsed (863s left), making the +0.025% uptick trivial vs 0.40% 15m ATR. All four timeframes are bearish (score -4.75) with downward EMA stacks, negative 1m/15m/1h MACD histograms, non-oversold RSIs (37.6-41.7), and consistent negative slopes (1m 20-bar R^2 0.75; 1h R^2 0.79). Adjusted spot (46652.19) is already below the 46654.05 open and trending down (-0.053% over 15 ticks, R^2 0.82), contradicting the tiny raw-spot bounce and favoring a close below open.
+10:16:17 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141230-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+10:16:18 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.56 — placing PAPER order
+10:16:18 - BTC PAPER position confirmed | fill 0.56 | size 500 | simulated entry fees 0.0000 (current ask)
+10:16:18 - BTC Holding PAPER DOWN to market resolution
+10:29:36 - BTC Waiting for market data
+10:30:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+10:30:00 - BTC Waiting for market data
+10:30:03 - BTC PAPER DOWN closed | entry 0.56 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +220.0000 | held_to_resolution
+10:30:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141230-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141230-30-DOWN-1761926703
+10:30:35 - BTC New PAPER session (KXBTC15M-26DEC141245-45, shard 2)
+10:30:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+10:30:35 - BTC Requesting GOOGLE analysis and credit charge
+10:30:59 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=910 | tokens in/out/reasoning=11267/2315/2118
+10:30:59 - BTC AI reason | With 866s (96.2%) remaining, the +0.0088% lead above open is negligible vs 0.393% 15M ATR. All four timeframes are bearishly aligned (weighted score -4.75) with stacked bearish EMAs, negative 1M/15M/1H MACD histograms, and strong negative regressions (1M R2=0.81, 15M R2=0.91, 1H R2=0.80). RSI (36.9-41.4) shows room to fall, raw spot returns are negative, both spot 20-bar regressions slope down, and adjusted spot (46613.41) sits below the 46617.75 open.
+10:30:59 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141245-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+10:31:00 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.52 — placing PAPER order
+10:31:00 - BTC PAPER position confirmed | fill 0.52 | size 500 | simulated entry fees 0.0000 (current ask)
+10:31:00 - BTC Holding PAPER DOWN to market resolution
+10:44:41 - BTC Waiting for market data
+10:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+10:45:00 - BTC Waiting for market data
+10:45:07 - BTC PAPER DOWN closed | entry 0.52 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -260.0000 | held_to_resolution
+10:45:12 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141245-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141245-45-DOWN-1762809140
+10:45:35 - BTC New PAPER session (KXBTC15M-26DEC141300-00, shard 2)
+10:45:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+10:45:35 - BTC Requesting GOOGLE analysis and credit charge
+10:46:19 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=889 | tokens in/out/reasoning=11224/3724/3532
+10:46:19 - BTC AI reason | Immediate 1M and spot momentum turned sharply lower after rejecting 46823 resistance, with negative 1M 3-bar (-0.128%) and 5-bar (-0.118%) returns, price below 1M EMA8, raw spot falling steadily (R^2 0.993), and adjusted spot below raw (-0.014%). The live 15M bar trades below open (-0.033%) at its low (range_position 0), resuming the strongly bearish 15M (score -5, reg_10 R^2 0.708, EMA8<21<55, MACD hist -12.50), 1H (-5), and 6H (-3) regimes.
+10:46:19 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141300-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+10:46:20 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.62 — placing PAPER order
+10:46:20 - BTC PAPER position confirmed | fill 0.62 | size 500 | simulated entry fees 0.0000 (current ask)
+10:46:20 - BTC Holding PAPER DOWN to market resolution
+10:59:44 - BTC Waiting for market data
+11:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+11:00:01 - BTC Waiting for market data
+11:00:06 - BTC PAPER DOWN closed | entry 0.62 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +190.0000 | held_to_resolution
+11:00:07 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141300-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141300-00-DOWN-1763729000
+11:00:31 - BTC New PAPER session (KXBTC15M-26DEC141315-15, shard 2)
+11:00:31 - BTC Requesting AI analytics with 14.48 minutes remaining
+11:00:31 - BTC Requesting GOOGLE analysis and credit charge
+11:00:55 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=868 | tokens in/out/reasoning=11219/2163/1969
+11:00:55 - BTC AI reason | All four timeframes are aligned bearish (weighted score -4.75) as price breaks prior 20-bar support (46505.33) on 1M, 15M, and 1H. Immediate pressure is strongly negative: 1M has 0% up-ratio over 10 bars, -0.049%/bar regression slope (R2 0.954), MACD histogram -22.82, and bearish EMA stacking, while raw and adjusted spot 20-bar slopes remain negative with adjusted below raw. Despite 1M RSI 21.28 and 869s remaining, zero lower wick and bearish 15M/1H/6H regimes favor downside continuation below open 46505.44
+11:00:55 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141315-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+11:00:55 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.42 — placing PAPER order
+11:00:55 - BTC PAPER position confirmed | fill 0.42 | size 500 | simulated entry fees 0.0000 (current ask)
+11:00:55 - BTC Holding PAPER DOWN to market resolution
+11:14:43 - BTC Waiting for market data
+11:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+11:15:01 - BTC Waiting for market data
+11:15:06 - BTC PAPER DOWN closed | entry 0.42 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +290.0000 | held_to_resolution
+11:15:10 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141315-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141315-15-DOWN-1764604125
+11:15:37 - BTC New PAPER session (KXBTC15M-26DEC141330-30, shard 2)
+11:15:37 - BTC Requesting AI analytics with 14.38 minutes remaining
+11:15:37 - BTC Requesting GOOGLE analysis and credit charge
+11:16:01 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=847 | tokens in/out/reasoning=11239/2524/2315
+11:16:01 - BTC AI reason | All four timeframes align bearishly (weighted score -4.25) with bearish EMA stacks, RSI 32-39, and consistent negative regressions on 15M (R2 0.84), 1H (R2 0.80), and 6H (R2 0.72). 1H broke below its prior 20-bar low (46505.33) after rejecting a bounce to 46566.27, and the live 1M/15M candle is below open (-0.027%) at its low (range_position 0) with negative 1M 1/3/5-bar returns and raw spot downward drift (R2 0.93), outweighing minor support proximity at 46442.24 and adjusted-spot divergence.
+11:16:01 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141330-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+11:16:02 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.61 — placing PAPER order
+11:16:02 - BTC PAPER position confirmed | fill 0.61 | size 500 | simulated entry fees 0.0000 (current ask)
+11:16:02 - BTC Holding PAPER DOWN to market resolution
+11:29:54 - BTC Waiting for market data
+11:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+11:30:02 - BTC Waiting for market data
+11:30:12 - BTC PAPER DOWN closed | entry 0.61 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -305.0000 | held_to_resolution
+11:30:13 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141330-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141330-30-DOWN-1765510578
+11:30:32 - BTC New PAPER session (KXBTC15M-26DEC141345-45, shard 2)
+11:30:32 - BTC Requesting AI analytics with 14.47 minutes remaining
+11:30:32 - BTC Requesting GOOGLE analysis and credit charge
+11:31:14 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=826 | tokens in/out/reasoning=11261/3908/3683
+11:31:14 - BTC AI reason | With 868s (96.4%) left in the 15M candle, the +0.03% lead over open is tiny versus 15M ATR (0.39%). Bearish structure dominates 15M, 1H, and 6H: price sits below EMA 8/21/55 with bearish RSI (37.8-43.1), negative 15M/1H MACD histograms, and consistent negative regressions. The 1M rally stalled at 46632.53 under 15M EMA8 (46640.25), printing four red 1M closes, negative 3- and 5-bar 1M returns (-0.025%, -0.065%), fading 10-bar R-squared (0.23), and negative 5-bar adjusted spot return (-0.033%).
+11:31:14 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141345-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+11:31:14 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.35 — placing PAPER order
+11:31:14 - BTC PAPER position confirmed | fill 0.35 | size 500 | simulated entry fees 0.0000 (current ask)
+11:31:14 - BTC Holding PAPER DOWN to market resolution
+11:44:40 - BTC Waiting for market data
+11:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+11:45:00 - BTC Waiting for market data
+11:45:05 - BTC PAPER DOWN closed | entry 0.35 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -175.0000 | held_to_resolution
+11:45:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141345-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141345-45-DOWN-1766423328
+11:45:34 - BTC New PAPER session (KXBTC15M-26DEC141400-00, shard 2)
+11:45:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+11:45:34 - BTC Requesting GOOGLE analysis and credit charge
+11:46:22 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=805 | tokens in/out/reasoning=11277/5282/5056
+11:46:22 - BTC AI reason | Price (46728.52) sits below the 15M open (46734.00, -0.012%) within a bearish 15M/1H/6H regime (bearish EMA stacks, 15M MACD hist -7.80, 1H reg20 -0.113% R2 0.775, 6H reg10 -0.343% R2 0.689). The 1M countertrend rally is fading below 46741.72 resistance: 1M RSI is stretched (67.14), reg10 slowed vs reg20, 1M bar_3/bar_1 returns turned negative with red closes near lows, and spot ticks drift lower (raw reg20 R2 0.724, adjusted 5-bar -0.007%).
+11:46:22 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141400-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+11:46:22 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.78 — placing PAPER order
+11:46:22 - BTC PAPER position confirmed | fill 0.78 | size 500 | simulated entry fees 0.0000 (current ask)
+11:46:22 - BTC Holding PAPER DOWN to market resolution
+11:59:36 - BTC Waiting for market data
+12:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+12:00:01 - BTC Waiting for market data
+12:00:11 - BTC PAPER DOWN closed | entry 0.78 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +110.0000 | held_to_resolution
+12:00:13 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141400-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141400-00-DOWN-1767331109
+12:00:32 - BTC New PAPER session (KXBTC15M-26DEC141415-15, shard 2)
+12:00:32 - BTC Requesting AI analytics with 14.47 minutes remaining
+12:00:32 - BTC Requesting GOOGLE analysis and credit charge
+12:01:10 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=784 | tokens in/out/reasoning=11222/3125/2939
+12:01:10 - BTC AI reason | With 870s remaining, the +0.006% lead over open is negligible versus 0.369% 15M ATR. All four timeframes align bearish (1H reg20 slope -0.11% with R2 0.76, 6H reg10 slope -0.35% with R2 0.70, 15M EMA8<EMA21<EMA55, MACD negative). Immediate 1M action shows strong selling after rejection near 46741, with two consecutive red bars closing at lows (bar_3 -0.14%, MACD hist -6.68, RSI 47.2), outweighing the brief 30s spot uptick.
+12:01:10 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141415-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+12:01:10 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.33 — placing PAPER order
+12:01:10 - BTC PAPER position confirmed | fill 0.33 | size 500 | simulated entry fees 0.0000 (current ask)
+12:01:10 - BTC Holding PAPER DOWN to market resolution
+12:14:40 - BTC Waiting for market data
+12:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+12:15:01 - BTC Waiting for market data
+12:15:04 - BTC PAPER DOWN closed | entry 0.33 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +335.0000 | held_to_resolution
+12:15:07 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141415-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141415-15-DOWN-1768219265
+12:15:35 - BTC New PAPER session (KXBTC15M-26DEC141430-30, shard 2)
+12:15:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+12:15:35 - BTC Requesting GOOGLE analysis and credit charge
+12:16:06 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=763 | tokens in/out/reasoning=11192/3053/2855
+12:16:06 - BTC AI reason | With 866s (96.2%) remaining, the +0.036% lead above open is tiny versus 0.359% 15M ATR. All four timeframes are bearish (weighted score -3.5) with RSI below 50 everywhere, negative MACD histograms on 1M/15M/1H, and strong downward 20-bar regressions on 1M (R2 0.68) and 1H (R2 0.77). The brief 2-minute bounce faces immediate resistance at 1M EMA21/55 and 15M EMA8 (46656-46661), while adjusted spot 1-bar and 15-bar returns diverge negatively from raw spot, favoring a reversal below open.
+12:16:06 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141430-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+12:16:06 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.41 — placing PAPER order
+12:16:06 - BTC PAPER position confirmed | fill 0.41 | size 500 | simulated entry fees 0.0000 (current ask)
+12:16:06 - BTC Holding PAPER DOWN to market resolution
+12:29:37 - BTC Waiting for market data
+12:30:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+12:30:00 - BTC Waiting for market data
+12:30:09 - BTC PAPER DOWN closed | entry 0.41 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -205.0000 | held_to_resolution
+12:30:11 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141430-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141430-30-DOWN-1769115078
+12:30:36 - BTC New PAPER session (KXBTC15M-26DEC141445-45, shard 2)
+12:30:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+12:30:36 - BTC Requesting GOOGLE analysis and credit charge
+12:31:15 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=742 | tokens in/out/reasoning=11255/3901/3699
+12:31:15 - BTC AI reason | With 96.1% of the 15M bar left (865s), the +0.025% lead is tiny vs 0.344% 15M ATR. 1M momentum is bearish (3/5/10-bar returns negative, MACD hist -1.63, RSI 49.1, below EMA8/21 after a sharp drop from 46706) and adjusted spot disagrees with raw spot over 5-20 ticks. Prior 15M bars rejected 46715-46716 under bearish EMAs (RSI 46.3), confirming strongly bearish 1H (RSI 39.6, MACD hist -20.0, reg20 r2 0.76) and 6H regimes.
+12:31:15 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141445-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+12:31:16 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.39 — placing PAPER order
+12:31:16 - BTC PAPER position confirmed | fill 0.39 | size 500 | simulated entry fees 0.0000 (current ask)
+12:31:16 - BTC Holding PAPER DOWN to market resolution
+12:44:36 - BTC Waiting for market data
+12:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+12:45:01 - BTC Waiting for market data
+12:45:11 - BTC PAPER DOWN closed | entry 0.39 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -195.0000 | held_to_resolution
+12:45:12 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141445-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141445-45-DOWN-1770024593
+12:45:41 - BTC New PAPER session (KXBTC15M-26DEC141500-00, shard 2)
+12:45:41 - BTC Requesting AI analytics with 14.32 minutes remaining
+12:45:41 - BTC Requesting GOOGLE analysis and credit charge
+12:46:33 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=721 | tokens in/out/reasoning=11277/4814/4624
+12:46:33 - BTC AI reason | Price is already below the 15M open (-0.0256%, range_position 0) with steady downward spot pressure (raw 20-tick slope -0.0008%/bar, R^2 0.993; adjusted spot 0.017% below raw). Although 1M momentum was bullish, it is stretched (Bollinger z-score 1.88, RSI 66.8) and stalling at 1M resistance and 1H EMA 8 inside a bearish 1H/6H regime (negative EMAs, 1H 20-bar R^2 0.74 downtrend, 15M EMA 8 below 21/55), favoring pullback and tiebreaker below open.
+12:46:33 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141500-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+12:46:33 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.77 — placing PAPER order
+12:46:33 - BTC PAPER position confirmed | fill 0.77 | size 500 | simulated entry fees 0.0000 (current ask)
+12:46:33 - BTC Holding PAPER DOWN to market resolution
+12:59:35 - BTC Waiting for market data
+13:00:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+13:00:03 - BTC Waiting for market data
+13:00:06 - BTC PAPER DOWN closed | entry 0.77 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +115.0000 | held_to_resolution
+13:00:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141500-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141500-00-DOWN-1770942234
+13:00:34 - BTC New PAPER session (KXBTC15M-26DEC141515-15, shard 2)
+13:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+13:00:34 - BTC Requesting GOOGLE analysis and credit charge
+13:01:14 - BTC GOOGLE Gemini 4 Neon decision | UP | credits charged | remaining credit=700 | tokens in/out/reasoning=11222/3856/3642
+13:01:14 - BTC AI reason | Price is 0.039% above open with 867s left. Immediate momentum favors UP: 1M has positive 1-20 bar returns, bullish EMA 8/21/55 stack, RSI 62.3, MACD hist +3.06, 10-bar slope +0.013%/bar (R2 0.61), and smooth raw-spot rise (R2 0.996). 15M confirms with 10-bar slope +0.068%/bar (R2 0.74), MACD hist +18.71, and prior lower-wick rebound. Bearish 1H/6H regimes, nearby 46797 resistance, and minor adjusted-spot dip add reversal risk, but aligned 1M/15M momentum and active green lead outweigh them.
+13:01:14 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141515-15 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+13:01:14 - BTC GOOGLE Gemini 4 Neon chose UP | Obey_model=YES | trade side=UP | current ask 0.69 — placing PAPER order
+13:01:14 - BTC PAPER position confirmed | fill 0.69 | size 500 | simulated entry fees 0.0000 (current ask)
+13:01:14 - BTC Holding PAPER UP to market resolution
+13:14:47 - BTC Waiting for market data
+13:15:00 - BTC PAPER UP held to resolution | PnL settlement pending
+13:15:00 - BTC Waiting for market data
+13:15:03 - BTC PAPER UP closed | entry 0.69 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -345.0000 | held_to_resolution
+13:15:05 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141515-15 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141515-15-UP-1771822875
+13:15:41 - BTC New PAPER session (KXBTC15M-26DEC141530-30, shard 2)
+13:15:41 - BTC Requesting AI analytics with 14.32 minutes remaining
+13:15:41 - BTC Requesting GOOGLE analysis and credit charge
+13:16:08 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=679 | tokens in/out/reasoning=11248/2607/2397
+13:16:08 - BTC AI reason | All four timeframes (1M, 15M, 1H, 6H) are bearishly aligned with price below EMA8/21/55. The live 15M candle is -0.068% below open at its low (range_position 0) following a sharp prior-bar rejection from 46811. 1M shows strong downward momentum (R^2 0.941, MACD hist -18.19, broke 20-bar low) and raw spot declines steadily (R^2 0.9996). Despite oversold 1M RSI (24.4) and 858s remaining, 15M RSI (42.2) and Bollinger z (-1.05) leave room toward 46440.62 support, favoring continuation below open.
+13:16:08 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141530-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+13:16:08 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.55 — placing PAPER order
+13:16:08 - BTC PAPER position confirmed | fill 0.55 | size 500 | simulated entry fees 0.0000 (current ask)
+13:16:08 - BTC Holding PAPER DOWN to market resolution
+13:29:37 - BTC Waiting for market data
+13:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+13:30:01 - BTC Waiting for market data
+13:30:06 - BTC PAPER DOWN closed | entry 0.55 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +225.0000 | held_to_resolution
+13:30:07 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141530-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141530-30-DOWN-1772717328
+13:30:41 - BTC New PAPER session (KXBTC15M-26DEC141545-45, shard 2)
+13:30:41 - BTC Requesting AI analytics with 14.32 minutes remaining
+13:30:41 - BTC Requesting GOOGLE analysis and credit charge
+13:31:42 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=658 | tokens in/out/reasoning=11255/6862/6641
+13:31:42 - BTC AI reason | Although BTC is +0.077% above the 15M open on an early 1M/spot bounce, 95.4% (859s) of the candle remains and the lead is small vs 15M ATR (0.331%). 1M stays mixed below EMA21/55 (RSI 45.6, 10-bar R2 0.107, latest adjusted-spot return -0.0025%), signaling a countertrend bounce within a strongly bearish regime across 15M (score -5, RSI 43.1, MACD hist -4.61), 1H (score -5, RSI 38.2, 20-bar R2 0.733), and 6H (score -3, 10-bar R2 0.709, upper-wick rejection).
+13:31:43 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141545-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+13:31:43 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.39 — placing PAPER order
+13:31:43 - BTC PAPER position confirmed | fill 0.39 | size 500 | simulated entry fees 0.0000 (current ask)
+13:31:43 - BTC Holding PAPER DOWN to market resolution
+13:44:39 - BTC Waiting for market data
+13:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+13:45:01 - BTC Waiting for market data
+13:45:10 - BTC PAPER DOWN closed | entry 0.39 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -195.0000 | held_to_resolution
+13:45:12 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141545-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141545-45-DOWN-1773651968
+13:45:37 - BTC New PAPER session (KXBTC15M-26DEC141600-00, shard 2)
+13:45:37 - BTC Requesting AI analytics with 14.38 minutes remaining
+13:45:37 - BTC Requesting GOOGLE analysis and credit charge
+13:46:12 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1137 | tokens in/out/reasoning=11288/2993/2809
+13:46:12 - BTC AI reason | Bearish alignment dominates 15M, 1H, and 6H timeframes (all below EMA 8/21/55, negative 15M/1H MACD histograms, RSI 38-43, and strong negative 1H/6H regression slopes). On 1M, the brief bounce rejected 46592 resistance with negative 1-, 3-, and 5-bar returns, RSI at 48.0, 40% up-ratio, and price below all EMAs, while the prior 15M bar left an upper rejection wick. With 96% of the candle remaining and price already slightly below open (-0.0019%), continuation lower is favored over the minor raw spot uptick.
+13:46:12 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141600-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+13:46:14 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.43 — placing PAPER order
+13:46:14 - BTC PAPER position confirmed | fill 0.43 | size 500 | simulated entry fees 0.0000 (current ask)
+13:46:14 - BTC Holding PAPER DOWN to market resolution
+13:59:42 - BTC Waiting for market data
+14:00:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+14:00:01 - BTC Waiting for market data
+14:00:07 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141600-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141600-00-DOWN-1774522437
+14:00:09 - BTC PAPER DOWN closed | entry 0.43 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +285.0000 | held_to_resolution
+14:00:32 - BTC New PAPER session (KXBTC15M-26DEC141615-15, shard 2)
+14:00:32 - BTC Requesting AI analytics with 14.47 minutes remaining
+14:00:32 - BTC Requesting GOOGLE analysis and credit charge
+14:00:56 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1116 | tokens in/out/reasoning=11241/2410/2227
+14:00:56 - BTC AI reason | All four timeframes are aligned bearish (weighted score -4.75), with price already below the 15M open (46483.45 vs 46495.37). Immediate pressure is strongly downward: 1M broke its 20-bar low with high-consistency negative drift (reg_10 R2 0.82, RSI 34.86, MACD hist -6.96, up_ratio 0.2) and raw spot declines steadily (R2 0.94). Despite early candle timing, 1M Bollinger stretch (-2.27), and a noisy adjusted-spot uptick (still below open), 15M/1H/6H bearish regimes favor continuation lower.
+14:00:56 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141615-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+14:00:57 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.65 — placing PAPER order
+14:00:57 - BTC PAPER position confirmed | fill 0.65 | size 500 | simulated entry fees 0.0000 (current ask)
+14:00:57 - BTC Holding PAPER DOWN to market resolution
+14:14:36 - BTC Waiting for market data
+14:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+14:15:01 - BTC Waiting for market data
+14:15:08 - BTC PAPER DOWN closed | entry 0.65 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +175.0000 | held_to_resolution
+14:15:12 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141615-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141615-15-DOWN-1775405578
+14:15:41 - BTC New PAPER session (KXBTC15M-26DEC141630-30, shard 2)
+14:15:41 - BTC Requesting AI analytics with 14.32 minutes remaining
+14:15:41 - BTC Requesting GOOGLE analysis and credit charge
+14:16:21 - BTC GOOGLE Gemini 4 Neon decision | UP | credits charged | remaining credit=1095 | tokens in/out/reasoning=11283/4586/4386
+14:16:21 - BTC AI reason | Immediate buying pressure favors upside continuation despite bearish 15M/1H/6H trends. The live 15M candle sits +0.025% above open at its high (range_position 1.0) following a 252-point rebound off 46157. Highest-weight 1M signals are bullish (10-bar slope +0.029%/bar, r2 0.76, MACD hist +18.1, RSI 51.0, above EMA8/21) with raw spot (r2 0.99) and adjusted spot (+0.032% above raw) both rising. Stretched 15M/1H Bollinger z-scores (-1.63/-1.53) support further mean-reversion bounce.
+14:16:21 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141630-30 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+14:16:21 - BTC GOOGLE Gemini 4 Neon chose UP | Obey_model=YES | trade side=UP | current ask 0.48 — placing PAPER order
+14:16:21 - BTC PAPER position confirmed | fill 0.48 | size 500 | simulated entry fees 0.0000 (current ask)
+14:16:21 - BTC Holding PAPER UP to market resolution
+14:29:37 - BTC Waiting for market data
+14:30:01 - BTC PAPER UP held to resolution | PnL settlement pending
+14:30:01 - BTC Waiting for market data
+14:30:06 - BTC PAPER UP closed | entry 0.48 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -240.0000 | held_to_resolution
+14:30:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141630-30 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141630-30-UP-1776330000
+14:30:36 - BTC New PAPER session (KXBTC15M-26DEC141645-45, shard 2)
+14:30:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+14:30:36 - BTC Requesting GOOGLE analysis and credit charge
+14:31:11 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1074 | tokens in/out/reasoning=11270/3363/3171
+14:31:11 - BTC AI reason | With 866s (96.2%) remaining, the +0.048% lead is tiny relative to 15M ATR (0.329%). Although 1M shows a short bounce (MACD hist +5.04, RSI 52.2), adjusted spot has rolled over (1-bar -0.018%, 5-bar -0.021%), disagreeing with raw spot below 1M EMA 55 (46424) and broken 1H support (46441). The 15M, 1H, and 6H regimes are uniformly bearish with consistent downtrends (R2 0.72-0.84), bearish EMA stacks, and negative MACD, favoring reversal below open.
+14:31:11 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141645-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+14:31:11 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.33 — placing PAPER order
+14:31:11 - BTC PAPER position confirmed | fill 0.33 | size 500 | simulated entry fees 0.0000 (current ask)
+14:31:11 - BTC Holding PAPER DOWN to market resolution
+14:44:42 - BTC Waiting for market data
+14:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+14:45:01 - BTC Waiting for market data
+14:45:10 - BTC PAPER DOWN closed | entry 0.33 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +335.0000 | held_to_resolution
+14:45:12 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141645-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141645-45-DOWN-1777219750
+14:45:36 - BTC New PAPER session (KXBTC15M-26DEC141700-00, shard 2)
+14:45:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+14:45:36 - BTC Requesting GOOGLE analysis and credit charge
+14:46:40 - BTC GOOGLE Gemini 4 Neon decision | UP | credits charged | remaining credit=1053 | tokens in/out/reasoning=11298/6136/5924
+14:46:40 - BTC AI reason | Price is +0.129% above the 15M open (46392.24 vs 46332.70) with 865s left. Immediate pressure favors UP: raw spot climbs steadily (+0.057% over 15 bars, reg20 R2 0.9998), adjusted spot leads at 46447.58 (+0.119% above raw) with positive returns, and 1M prints strong 1/3/5-bar gains (+0.132%/+0.170%/+0.137%), RSI 53.9, and range_position 1.0 off 46303 support. Despite bearish 15M/1H/6H trends, stretched negative z-scores and the open buffer favor UP.
+14:46:40 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141700-00 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+14:46:40 - BTC GOOGLE Gemini 4 Neon chose UP | Obey_model=YES | trade side=UP | current ask 0.75 — placing PAPER order
+14:46:40 - BTC PAPER position confirmed | fill 0.75 | size 500 | simulated entry fees 0.0000 (current ask)
+14:46:40 - BTC Holding PAPER UP to market resolution
+14:59:37 - BTC Waiting for market data
+15:00:01 - BTC PAPER UP held to resolution | PnL settlement pending
+15:00:01 - BTC Waiting for market data
+15:00:11 - BTC PAPER UP closed | entry 0.75 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +125.0000 | held_to_resolution
+15:00:13 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141700-00 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141700-00-UP-1778149203
+15:00:34 - BTC New PAPER session (KXBTC15M-26DEC141715-15, shard 2)
+15:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+15:00:34 - BTC Requesting GOOGLE analysis and credit charge
+15:00:57 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1032 | tokens in/out/reasoning=11252/2324/2134
+15:00:57 - BTC AI reason | Only 3.8% of the 15M candle has elapsed (866s left) and the +0.033% bounce above open is tiny versus 0.323% 15M ATR, while adjusted spot just ticked negative (-0.0015%). All four timeframes (1M, 15M, 1H, 6H) are bearishly aligned with negative EMAs, MACD histograms, and strong downward regression slopes (15M R2 0.862, 1H R2 0.809). The prior 15M candle rejected a rally to 46476.72 with five consecutive red 15M closes, favoring renewed selling below 46331.58.
+15:00:57 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141715-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+15:00:59 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.35 — placing PAPER order
+15:00:59 - BTC PAPER position confirmed | fill 0.35 | size 500 | simulated entry fees 0.0000 (current ask)
+15:00:59 - BTC Holding PAPER DOWN to market resolution
+15:14:37 - BTC Waiting for market data
+15:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+15:15:00 - BTC Waiting for market data
+15:15:12 - BTC PAPER DOWN closed | entry 0.35 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +325.0000 | held_to_resolution
+15:15:16 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141715-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141715-15-DOWN-1779007437
+15:15:38 - BTC New PAPER session (KXBTC15M-26DEC141730-30, shard 2)
+15:15:38 - BTC Requesting AI analytics with 14.38 minutes remaining
+15:15:38 - BTC Requesting GOOGLE analysis and credit charge
+15:16:05 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=1011 | tokens in/out/reasoning=11178/2521/2330
+15:16:05 - BTC AI reason | All four timeframes (1M, 15M, 1H, 6H) are aligned bearish with negative MACD histograms and downward EMA ordering. Immediate 1M selling broke the prior 20-bar low (46266.63) with consecutive red closes at lows and consistent raw spot drift (R2 0.957). The 15M trend is steady (10-bar regression R2 0.949, 6 consecutive red bars, RSI 33.6) with room toward 46157.18 support, outweighing short-term 1M oversold readings (RSI 28.98, z -2.57) and minor adjusted-spot bounce.
+15:16:05 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141730-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+15:16:05 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.50 — placing PAPER order
+15:16:05 - BTC PAPER position confirmed | fill 0.50 | size 500 | simulated entry fees 0.0000 (current ask)
+15:16:05 - BTC Holding PAPER DOWN to market resolution
+15:29:50 - BTC Waiting for market data
+15:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+15:30:01 - BTC Waiting for market data
+15:30:12 - BTC PAPER DOWN closed | entry 0.50 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +250.0000 | held_to_resolution
+15:30:12 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141730-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141730-30-DOWN-1779914125
+15:30:36 - BTC New PAPER session (KXBTC15M-26DEC141745-45, shard 2)
+15:30:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+15:30:36 - BTC Requesting GOOGLE analysis and credit charge
+15:31:03 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=990 | tokens in/out/reasoning=11250/2704/2514
+15:31:03 - BTC AI reason | Only 3.9% of the 15M candle has elapsed (865s left), making the +0.024% lead tiny versus 15M ATR (0.313%). All four timeframes (1M, 15M, 1H, 6H) are bearishly aligned with negative EMAs, MACD histograms, sub-42 RSI, and consistent negative 10-bar regression slopes (R2 0.72 on 1M, 0.91 on 15M). Seven straight closed 15M bars are red, price remains below 1M EMA8, and adjusted spot 1- and 5-bar returns have turned negative, favoring a fade below open.
+15:31:03 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141745-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+15:31:03 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.31 — placing PAPER order
+15:31:03 - BTC PAPER position confirmed | fill 0.31 | size 500 | simulated entry fees 0.0000 (current ask)
+15:31:03 - BTC Holding PAPER DOWN to market resolution
+15:44:39 - BTC Waiting for market data
+15:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+15:45:00 - BTC Waiting for market data
+15:45:05 - BTC PAPER DOWN closed | entry 0.31 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +345.0000 | held_to_resolution
+15:45:05 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141745-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141745-45-DOWN-1780812140
+15:45:34 - BTC New PAPER session (KXBTC15M-26DEC141800-00, shard 2)
+15:45:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+15:45:34 - BTC Requesting GOOGLE analysis and credit charge
+15:46:00 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=969 | tokens in/out/reasoning=11206/2362/2188
+15:46:00 - BTC AI reason | All four timeframes (1M, 15M, 1H, 6H) are bearishly aligned with active breakdowns below prior 20-bar lows and zero lower wicks (range_position 0). Price is already below the 15M open (-0.057%) following a failed 1M bounce and six straight red 1M bars, with consistent negative drift (1M 10-bar reg R2 0.88; raw spot R2 0.91) and negative short-term adjusted spot returns (-0.036% over 5 ticks). Despite oversold RSI/Bollinger levels and 866s left, lack of rejection favors downward continuation.
+15:46:00 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141800-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+15:46:00 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.61 — placing PAPER order
+15:46:00 - BTC PAPER position confirmed | fill 0.61 | size 500 | simulated entry fees 0.0000 (current ask)
+15:46:00 - BTC Holding PAPER DOWN to market resolution
+15:59:39 - BTC Waiting for market data
+16:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+16:00:01 - BTC Waiting for market data
+16:00:06 - BTC PAPER DOWN closed | entry 0.61 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +195.0000 | held_to_resolution
+16:00:07 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141800-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141800-00-DOWN-1781708703
+16:00:33 - BTC New PAPER session (KXBTC15M-26DEC141815-15, shard 2)
+16:00:33 - BTC Requesting AI analytics with 14.45 minutes remaining
+16:00:33 - BTC Requesting GOOGLE analysis and credit charge
+16:00:59 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=948 | tokens in/out/reasoning=11222/2404/2248
+16:00:59 - BTC AI reason | All four timeframes are strongly bearish with negative regressions and EMA alignment, and 6H broke prior 20-bar support. Although 15M RSI (15.83) and Bollinger z (-2.53) are stretched, the 3-minute bounce from 45118 decelerated under 1M EMA8 (45236) and rolled over at the live open (range position 0). Raw spot drifts steadily lower (R2 0.978), and adjusted spot trades 0.047% below raw, favoring continuation below the 45231.31 open.
+16:00:59 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141815-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+16:01:00 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.57 — placing PAPER order
+16:01:00 - BTC PAPER position confirmed | fill 0.57 | size 500 | simulated entry fees 0.0000 (current ask)
+16:01:00 - BTC Holding PAPER DOWN to market resolution
+16:14:37 - BTC Waiting for market data
+16:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+16:15:00 - BTC Waiting for market data
+16:15:05 - BTC PAPER DOWN closed | entry 0.57 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -285.0000 | held_to_resolution
+16:15:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141815-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141815-15-DOWN-1782608609
+16:15:36 - BTC New PAPER session (KXBTC15M-26DEC141830-30, shard 2)
+16:15:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+16:15:36 - BTC Requesting GOOGLE analysis and credit charge
+16:16:07 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=927 | tokens in/out/reasoning=11251/3217/3039
+16:16:07 - BTC AI reason | BTC trades below the active 15M open (-0.064%) at its bar low as a countertrend bounce from 45079.54 rolls over. Three consecutive red 1M candles closing at their lows (-0.183% over 3m) pushed price below 1M EMA8/EMA21 with RSI at 44.69 and steady negative raw spot drift (R2 0.976). Despite oversold 15M/1H RSI and positive adjusted spot drift, 15M, 1H, and 6H regimes are strongly bearish (all trend score -5, negative MACD, 6H breaking 20-bar low), favoring downward continuation.
+16:16:07 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141830-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+16:16:08 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.41 — placing PAPER order
+16:16:08 - BTC PAPER position confirmed | fill 0.41 | size 500 | simulated entry fees 0.0000 (current ask)
+16:16:08 - BTC Holding PAPER DOWN to market resolution
+16:29:38 - BTC Waiting for market data
+16:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+16:30:01 - BTC Waiting for market data
+16:30:04 - BTC PAPER DOWN closed | entry 0.41 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -205.0000 | held_to_resolution
+16:30:05 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141830-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141830-30-DOWN-1783516812
+16:30:36 - BTC New PAPER session (KXBTC15M-26DEC141845-45, shard 2)
+16:30:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+16:30:36 - BTC Requesting GOOGLE analysis and credit charge
+16:31:09 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=906 | tokens in/out/reasoning=11233/3157/2978
+16:31:09 - BTC AI reason | Strong bearish 15M/1H/6H regime (all trend_score -5) caps the 20-minute bounce below broken 6H support (45660.29) and 15M EMA 8 (45753.83). Immediate pressure favors DOWN: 1M 10-bar regression stalled at -0.0011%/bar (R2 0.0016), raw and adjusted spot series show negative 20-bar slopes (R2 0.96 and 0.90) with adjusted spot 0.079% below raw, and the live bar sits at its low (-0.012% vs open).
+16:31:09 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141845-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+16:31:10 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.62 — placing PAPER order
+16:31:10 - BTC PAPER position confirmed | fill 0.62 | size 500 | simulated entry fees 0.0000 (current ask)
+16:31:10 - BTC Holding PAPER DOWN to market resolution
+16:44:39 - BTC Waiting for market data
+16:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+16:45:01 - BTC Waiting for market data
+16:45:04 - BTC PAPER DOWN closed | entry 0.62 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -310.0000 | held_to_resolution
+16:45:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141845-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141845-45-DOWN-1784418546
+16:45:37 - BTC New PAPER session (KXBTC15M-26DEC141900-00, shard 2)
+16:45:37 - BTC Requesting AI analytics with 14.38 minutes remaining
+16:45:37 - BTC Requesting GOOGLE analysis and credit charge
+16:46:16 - BTC GOOGLE Gemini 4 Neon decision | UP | credits charged | remaining credit=885 | tokens in/out/reasoning=11208/3338/3155
+16:46:16 - BTC AI reason | Immediate momentum favors UP: 1M is strongly bullish (EMA 8>21>55, 8/10 up bars, R2=0.81 upward slope, broke 20-bar high) with 5 straight green 1M closes and live bars at highs with zero upper-wick rejection. Raw spot trends steadily up (R2=0.96) and adjusted spot trades +0.053% higher. Three green 15M bars and a +1.06% live 1H bounce from oversold extremes (1H/6H z-scores -1.98/-2.40) support near-term continuation above the 45693.61 open despite the broader bearish regime.
+16:46:16 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141900-00 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+16:46:17 - BTC GOOGLE Gemini 4 Neon chose UP | Obey_model=YES | trade side=UP | current ask 0.73 — placing PAPER order
+16:46:17 - BTC PAPER position confirmed | fill 0.73 | size 500 | simulated entry fees 0.0000 (current ask)
+16:46:17 - BTC Holding PAPER UP to market resolution
+16:59:37 - BTC Waiting for market data
+17:00:00 - BTC PAPER UP held to resolution | PnL settlement pending
+17:00:02 - BTC Waiting for market data
+17:00:10 - BTC PAPER UP closed | entry 0.73 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -365.0000 | held_to_resolution
+17:00:11 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141900-00 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141900-00-UP-1785325656
+17:00:34 - BTC New PAPER session (KXBTC15M-26DEC141915-15, shard 2)
+17:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+17:00:34 - BTC Requesting GOOGLE analysis and credit charge
+17:00:57 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=864 | tokens in/out/reasoning=11286/2216/2040
+17:00:57 - BTC AI reason | All timeframes align bearish (weighted score -4.5) and the prior 15M candle rejected strongly from 45811.19 to close red at 45688.85 below 15M EMA8. Immediate 1M pressure is negative (1/3/5/10-bar returns negative, 10-bar slope -0.026% with R2 0.66, MACD histogram -16.67, up-ratio 0.3), raw spot trends steadily down (R2 0.91), adjusted spot trades lower at 45673.9, and the live 15M bar sits at its low below open.
+17:00:57 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141915-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+17:00:57 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.55 — placing PAPER order
+17:00:57 - BTC PAPER position confirmed | fill 0.55 | size 500 | simulated entry fees 0.0000 (current ask)
+17:00:57 - BTC Holding PAPER DOWN to market resolution
+17:14:40 - BTC Waiting for market data
+17:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+17:15:01 - BTC Waiting for market data
+17:15:09 - BTC PAPER DOWN closed | entry 0.55 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -275.0000 | held_to_resolution
+17:15:12 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141915-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141915-15-DOWN-1786205953
+17:15:36 - BTC New PAPER session (KXBTC15M-26DEC141930-30, shard 2)
+17:15:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+17:15:36 - BTC Requesting GOOGLE analysis and credit charge
+17:15:57 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=843 | tokens in/out/reasoning=11279/1906/1732
+17:15:57 - BTC AI reason | All four timeframes (1M, 15M, 1H, 6H) are bearishly aligned with negative EMAs, MACD histograms, RSI below 44, and downward regression slopes. Immediate 1M momentum is strongly negative across 1-to-20-bar returns (10-bar R2 0.63, MACD hist -11.91) with raw spot drifting steadily lower (R2 0.98). After repeated upper-wick rejections near 45805-45811 on 15M and 1H bars, the live 15M candle trades below open (-0.06%) at its session low, favoring downward continuation.
+17:15:57 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141930-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+17:15:58 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.64 — placing PAPER order
+17:15:58 - BTC PAPER position confirmed | fill 0.64 | size 500 | simulated entry fees 0.0000 (current ask)
+17:15:58 - BTC Holding PAPER DOWN to market resolution
+17:29:37 - BTC Waiting for market data
+17:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+17:30:01 - BTC Waiting for market data
+17:30:07 - BTC PAPER DOWN closed | entry 0.64 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +180.0000 | held_to_resolution
+17:30:08 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141930-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141930-30-DOWN-1787106500
+17:30:41 - BTC New PAPER session (KXBTC15M-26DEC141945-45, shard 2)
+17:30:41 - BTC Requesting AI analytics with 14.32 minutes remaining
+17:30:41 - BTC Requesting GOOGLE analysis and credit charge
+17:31:34 - BTC GOOGLE Gemini 4 Neon decision | UP | credits charged | remaining credit=822 | tokens in/out/reasoning=11292/5367/5159
+17:31:34 - BTC AI reason | Active candle is +0.041% above open with 862s left. Short-term momentum favors UP: 1M shows strong upside drift (10-bar slope +0.023%/bar, R2 0.80), MACD histogram +7.78, RSI 53.54, price above EMA 8/21/55, and live bar at its high (range_position 1.0). Raw spot climbs steadily (R2 0.98) and adjusted spot rose +0.086% over 15 bars. Though 15M/1H/6H regimes are bearish, 15M stabilized after a lower-wick rejection at 45590 with oversold 1H/6H Bollinger z-scores (-1.75/-2.12).
+17:31:34 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141945-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+17:31:35 - BTC GOOGLE Gemini 4 Neon chose UP | Obey_model=YES | trade side=UP | current ask 0.70 — placing PAPER order
+17:31:35 - BTC PAPER position confirmed | fill 0.70 | size 500 | simulated entry fees 0.0000 (current ask)
+17:31:35 - BTC Holding PAPER UP to market resolution
+17:44:34 - BTC Waiting for market data
+17:45:00 - BTC PAPER UP held to resolution | PnL settlement pending
+17:45:00 - BTC Waiting for market data
+17:45:10 - BTC PAPER UP closed | entry 0.70 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +150.0000 | held_to_resolution
+17:45:10 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC141945-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141945-45-UP-1788043640
+17:45:40 - BTC New PAPER session (KXBTC15M-26DEC142000-00, shard 2)
+17:45:40 - BTC Requesting AI analytics with 14.33 minutes remaining
+17:45:40 - BTC Requesting GOOGLE analysis and credit charge
+17:46:13 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=801 | tokens in/out/reasoning=11297/3427/3185
+17:46:13 - BTC AI reason | With 863s remaining, the +0.0019% lead is negligible vs 15M ATR (0.401%). Immediate spot pressure is negative: raw and adjusted 20-bar slopes are -0.000236% (R2 0.58) and -0.00233% (R2 0.67), with adjusted spot 0.033% below raw at 45708.17. Although 1M EMAs and RSI (53.8) are mildly bullish, 1M drift is choppy (reg20 R2 0.10) and the live bar shows upper-wick rejection (range position 0.23) at 15M EMA8 resistance (45725.23) within a strongly bearish 15M/1H/6H regime (1H/6H trend scores -5, R2 0.73-0.81).
+17:46:13 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142000-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+17:46:14 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.58 — placing PAPER order
+17:46:14 - BTC PAPER position confirmed | fill 0.58 | size 500 | simulated entry fees 0.0000 (current ask)
+17:46:14 - BTC Holding PAPER DOWN to market resolution
+17:59:36 - BTC Waiting for market data
+18:00:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+18:00:00 - BTC Waiting for market data
+18:00:09 - BTC PAPER DOWN closed | entry 0.58 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +210.0000 | held_to_resolution
+18:00:11 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142000-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142000-00-DOWN-1788922812
+18:00:34 - BTC New PAPER session (KXBTC15M-26DEC142015-15, shard 2)
+18:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+18:00:34 - BTC Requesting GOOGLE analysis and credit charge
+18:01:12 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=780 | tokens in/out/reasoning=11307/3918/3718
+18:01:12 - BTC AI reason | Active 15M price (45675.92) is below open (45686.89, -0.024%) near its live low (range_position 0.029) with no upper wick. The prior 1M bounce stalled via an upper-wick rejection at 45706.10 against 15M EMA 8 (45708.08), while raw spot drifts lower (R2 0.512) and 1M 10/20-bar returns and up_ratio (0.4) remain weak. 15M shows bearish EMA stacking and RSI 35.44, reinforced by strongly bearish 1H and 6H regimes (trend scores -5, high-R2 downward regressions).
+18:01:12 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142015-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+18:01:12 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.79 — placing PAPER order
+18:01:12 - BTC PAPER position confirmed | fill 0.79 | size 500 | simulated entry fees 0.0000 (current ask)
+18:01:12 - BTC Holding PAPER DOWN to market resolution
+18:14:51 - BTC Waiting for market data
+18:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+18:15:00 - BTC Waiting for market data
+18:15:11 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142015-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142015-15-DOWN-1789820937
+18:15:11 - BTC PAPER DOWN closed | entry 0.79 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +105.0000 | held_to_resolution
+18:15:39 - BTC New PAPER session (KXBTC15M-26DEC142030-30, shard 2)
+18:15:39 - BTC Requesting AI analytics with 14.35 minutes remaining
+18:15:39 - BTC Requesting GOOGLE analysis and credit charge
+18:16:43 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=759 | tokens in/out/reasoning=11259/6646/6446
+18:16:43 - BTC AI reason | Active 15M candle is barely above open (+0.002%, 864s left vs 0.395% 15M ATR). Despite a 1M rebound (10-bar slope +0.029%, R2 0.90), momentum stalled and both raw and adjusted spot series turned negative over 5/15/20 ticks (R2 0.70/0.56), with adjusted spot at 45617.92 (-0.026% below raw and below the 45628.84 open). Strongly bearish 1H/6H regimes (trend scores -5, RSI 32.7/35.1) and bearish 15M EMAs/RSI 34.3 favor DOWN.
+18:16:43 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142030-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+18:16:44 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.64 — placing PAPER order
+18:16:44 - BTC PAPER position confirmed | fill 0.64 | size 500 | simulated entry fees 0.0000 (current ask)
+18:16:44 - BTC Holding PAPER DOWN to market resolution
+18:29:39 - BTC Waiting for market data
+18:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+18:30:01 - BTC Waiting for market data
+18:30:04 - BTC PAPER DOWN closed | entry 0.64 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +180.0000 | held_to_resolution
+18:30:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142030-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142030-30-DOWN-1790752359
+18:30:36 - BTC New PAPER session (KXBTC15M-26DEC142045-45, shard 2)
+18:30:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+18:30:36 - BTC Requesting GOOGLE analysis and credit charge
+18:31:04 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=738 | tokens in/out/reasoning=11256/2605/2409
+18:31:04 - BTC AI reason | All timeframes are bearish (1M/15M/1H/6H). Although only 2.7% of the 15M candle has elapsed with price at 45500.02 vs 45513.82 open, immediate selling pressure is strong: 1M broke its 20-bar low (45514.57) with three consecutive red bars closing at their lows, 10-bar regression slope -0.035%/bar (R2 0.84), negative MACD (-7.23), and steady raw spot decline (R2 0.99). 15M has room to 45079.5 support, and 1H/6H downtrends confirm continuation over minor adjusted-spot divergence.
+18:31:04 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142045-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+18:31:05 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.49 — placing PAPER order
+18:31:05 - BTC PAPER position confirmed | fill 0.49 | size 500 | simulated entry fees 0.0000 (current ask)
+18:31:05 - BTC Holding PAPER DOWN to market resolution
+18:44:34 - BTC Waiting for market data
+18:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+18:45:01 - BTC Waiting for market data
+18:45:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+18:45:03 - BTC PAPER DOWN closed | entry 0.49 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -245.0000 | held_to_resolution
+18:45:03 - BTC New PAPER session (KXBTC15M-26DEC142100-00, shard 2)
+18:45:03 - BTC Requesting AI analytics with 14.95 minutes remaining
+18:45:03 - BTC Requesting GOOGLE analysis and credit charge
+18:45:36 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=717 | tokens in/out/reasoning=11274/2889/2731
+18:45:36 - BTC AI reason | Spot series and immediate 1M momentum are turning lower in alignment with strongly bearish 15M, 1H, and 6H regimes. Raw spot shows consistent downward drift (R^2 0.94) with adjusted spot even lower, while 1M action rejected 45601 resistance (4 of last 5 closed bars red, RSI 49.7, below EMA8, up-ratio 0.3). Higher timeframes show bearish EMA stacks, strong negative regressions, and weak RSI (32-35), favoring continuation below the 45572.41 open with 897s remaining.
+18:45:37 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142100-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+18:45:37 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.58 — placing PAPER order
+18:45:37 - BTC PAPER position confirmed | fill 0.58 | size 500 | simulated entry fees 0.0000 (current ask)
+18:45:37 - BTC Holding PAPER DOWN to market resolution
+18:45:37 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142045-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC142045-45-DOWN-1791613562
+18:59:37 - BTC Waiting for market data
+19:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+19:00:01 - BTC Waiting for market data
+19:00:09 - BTC PAPER DOWN closed | entry 0.58 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +210.0000 | held_to_resolution
+19:00:11 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142100-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142100-00-DOWN-1792485796
+19:00:37 - BTC New PAPER session (KXBTC15M-26DEC142115-15, shard 2)
+19:00:37 - BTC Requesting AI analytics with 14.38 minutes remaining
+19:00:37 - BTC Requesting GOOGLE analysis and credit charge
+19:01:05 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=696 | tokens in/out/reasoning=11262/2866/2664
+19:01:05 - BTC AI reason | All four timeframes are aligned bearish (weighted score -4.25) with 96% of the 15M candle remaining, making the tiny +0.0054% lead over open negligible versus 0.368% 15M ATR. Immediate 1M momentum remains bearish (10-bar slope -0.0254%/bar, R2 0.803, MACD hist -7.25, bearish EMA stack, RSI 41.7) after six straight red 1M bars, while 15M (R2 0.756), 1H (MACD hist -97.18), and 6H (R2 0.811) confirm strong downward pressure favoring a fade of the minor bounce.
+19:01:05 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142115-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+19:01:06 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.39 — placing PAPER order
+19:01:06 - BTC PAPER position confirmed | fill 0.39 | size 500 | simulated entry fees 0.0000 (current ask)
+19:01:06 - BTC Holding PAPER DOWN to market resolution
+19:14:48 - BTC Waiting for market data
+19:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+19:15:01 - BTC Waiting for market data
+19:15:08 - BTC PAPER DOWN closed | entry 0.39 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +305.0000 | held_to_resolution
+19:15:11 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142115-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142115-15-DOWN-1793414703
+19:15:36 - BTC New PAPER session (KXBTC15M-26DEC142130-30, shard 2)
+19:15:37 - BTC Requesting AI analytics with 14.40 minutes remaining
+19:15:37 - BTC Requesting GOOGLE analysis and credit charge
+19:15:58 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=675 | tokens in/out/reasoning=11292/2164/1989
+19:15:58 - BTC AI reason | All four timeframes are aligned bearish (weighted trend score -4.25). Immediate pressure is strongly downward: 1M shows seven straight red closed bars, a prior 20-bar low break, negative MACD (-16.04), RSI 33.78, and a consistent 10-bar downtrend (slope -0.056%/bar, R2 0.971). Adjusted spot leads lower (-0.037% vs raw) with negative recent returns on both spot series. The prior 15M candle rejected 45689 to close on its low, and 15M remains below declining EMAs with room above support (0.90% away).
+19:15:59 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142130-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+19:15:59 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.50 — placing PAPER order
+19:15:59 - BTC PAPER position confirmed | fill 0.50 | size 500 | simulated entry fees 0.0000 (current ask)
+19:15:59 - BTC Holding PAPER DOWN to market resolution
+19:29:39 - BTC Waiting for market data
+19:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+19:30:01 - BTC Waiting for market data
+19:30:03 - BTC PAPER DOWN closed | entry 0.50 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -250.0000 | held_to_resolution
+19:30:07 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142130-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC142130-30-DOWN-1794307765
+19:30:35 - BTC New PAPER session (KXBTC15M-26DEC142145-45, shard 2)
+19:30:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+19:30:35 - BTC Requesting GOOGLE analysis and credit charge
+19:31:22 - BTC GOOGLE Gemini 4 Neon decision | UP | credits charged | remaining credit=654 | tokens in/out/reasoning=11286/4816/4644
+19:31:22 - BTC AI reason | Strong 1M bullish momentum (up-ratio 0.8, 10-bar regression +0.044%/bar with R2 0.87, RSI 62.1, MACD hist +17.9) and positive raw/adjusted spot trends favor continuation above the 45616.06 open (now 45623.63, range position 1.0). The prior 15M bar reversed to close at its high, reclaiming 15M EMA8 with positive 15M MACD (+29.52) and neutral z-score (-0.24), outweighing the stretched bearish 1H/6H regime.
+19:31:22 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142145-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+19:31:23 - BTC GOOGLE Gemini 4 Neon chose UP | Obey_model=YES | trade side=UP | current ask 0.31 — placing PAPER order
+19:31:23 - BTC PAPER position confirmed | fill 0.31 | size 500 | simulated entry fees 0.0000 (current ask)
+19:31:23 - BTC Holding PAPER UP to market resolution
+19:44:36 - BTC Waiting for market data
+19:45:01 - BTC PAPER UP held to resolution | PnL settlement pending
+19:45:01 - BTC Waiting for market data
+19:45:10 - BTC PAPER UP closed | entry 0.31 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -155.0000 | held_to_resolution
+19:45:11 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142145-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC142145-45-UP-1795231406
+19:45:37 - BTC New PAPER session (KXBTC15M-26DEC142200-00, shard 2)
+19:45:37 - BTC Requesting AI analytics with 14.38 minutes remaining
+19:45:37 - BTC Requesting GOOGLE analysis and credit charge
+19:46:01 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=633 | tokens in/out/reasoning=11292/2026/1818
+19:46:01 - BTC AI reason | With 867s (96.3%) left, the +0.014% lead above open is negligible versus 15M ATR (0.382%). All four timeframes are aligned bearish: 1M shows consistent downward drift (reg_20 slope -0.029%/bar, R2 0.84, MACD hist -14.4, up-ratio 0.2), adjusted spot trails raw by -0.008% with negative 5/15-bar returns, 15M reg_10 is -0.069%/bar (R2 0.72) after a heavy sell-off bar, and 1H/6H trade near lows (range_position <0.03) with bearish EMAs and negative MACD.
+19:46:01 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142200-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+19:46:02 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.46 — placing PAPER order
+19:46:02 - BTC PAPER position confirmed | fill 0.46 | size 500 | simulated entry fees 0.0000 (current ask)
+19:46:02 - BTC Holding PAPER DOWN to market resolution
+19:59:37 - BTC Waiting for market data
+20:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+20:00:01 - BTC Waiting for market data
+20:00:08 - BTC PAPER DOWN closed | entry 0.46 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +270.0000 | held_to_resolution
+20:00:10 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142200-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142200-00-DOWN-1796110781
+20:00:35 - BTC New PAPER session (KXBTC15M-26DEC142215-15, shard 2)
+20:00:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+20:00:35 - BTC Requesting GOOGLE analysis and credit charge
+20:01:00 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=612 | tokens in/out/reasoning=11263/2269/2087
+20:01:00 - BTC AI reason | BTC is -0.051% below the 15M open (45196.93 vs 45220.14) with zero lower wick, and adjusted spot (45177.78) trades 0.042% below raw spot. Immediate 1M momentum is sharply bearish, breaking the prior 20-bar low with R2=0.81 negative drift, negative MACD (-12.28), and full red closes at lows. All four timeframes (1M, 15M, 1H, 6H) align bearish with consistent downward regressions and negative MACD histograms. Despite low RSI and 868s left, no rejection appears yet, favoring DOWN continuation.
+20:01:00 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142215-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:01:01 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.67 — placing PAPER order
+20:01:01 - BTC PAPER position confirmed | fill 0.67 | size 500 | simulated entry fees 0.0000 (current ask)
+20:01:01 - BTC Holding PAPER DOWN to market resolution
+20:14:57 - BTC Waiting for market data
+20:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+20:15:01 - BTC Waiting for market data
+20:15:04 - BTC PAPER DOWN closed | entry 0.67 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -335.0000 | held_to_resolution
+20:15:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142215-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC142215-15-DOWN-1797009390
+20:15:36 - BTC New PAPER session (KXBTC15M-26DEC142230-30, shard 2)
+20:15:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+20:15:36 - BTC Requesting GOOGLE analysis and credit charge
+20:16:01 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=591 | tokens in/out/reasoning=11316/2706/2527
+20:16:01 - BTC AI reason | Active 15M bar trades at its low (-0.044% below open) following three consecutive red 1M candles closing on their lows (-0.132% 3-bar return) after rejecting near 1M EMA 55 (45374.66). Immediate momentum turned negative with 1M close below EMA 8, 1M RSI at 49.62, and raw spot drifting lower (R2 0.991). Higher timeframes remain strongly bearish across 15M, 1H, and 6H (weighted trend -2.75, negative EMAs, R2 0.65-0.81), framing the prior bounce as countertrend.
+20:16:01 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142230-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:16:02 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.57 — placing PAPER order
+20:16:02 - BTC PAPER position confirmed | fill 0.57 | size 500 | simulated entry fees 0.0000 (current ask)
+20:16:02 - BTC Holding PAPER DOWN to market resolution
+20:29:36 - BTC Waiting for market data
+20:30:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+20:30:02 - BTC Waiting for market data
+20:30:12 - BTC PAPER DOWN closed | entry 0.57 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +215.0000 | held_to_resolution
+20:30:12 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142230-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142230-30-DOWN-1797910609
+20:30:37 - BTC New PAPER session (KXBTC15M-26DEC142245-45, shard 2)
+20:30:37 - BTC Requesting AI analytics with 14.38 minutes remaining
+20:30:37 - BTC Requesting GOOGLE analysis and credit charge
+20:31:05 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=570 | tokens in/out/reasoning=11299/2303/2123
+20:31:05 - BTC AI reason | All four timeframes are bearishly aligned (weighted trend -4.25) with price already below open (-0.04%) and adjusted spot even lower (-0.058% vs raw). Immediate 1M momentum is strongly negative: five straight red closes at lows plus a live low breakdown below 20-bar support (45264.37), negative 1M MACD (-9.19), and raw spot R-squared 0.998 downward drift. Prior 15M and live 1H upper wicks show failed bounce rejection near 45420.60, with room to 15M/1H support at 45079.54 despite mild oversold readings.
+20:31:05 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142245-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:31:06 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.67 — placing PAPER order
+20:31:06 - BTC PAPER position confirmed | fill 0.67 | size 500 | simulated entry fees 0.0000 (current ask)
+20:31:06 - BTC Holding PAPER DOWN to market resolution
+20:44:37 - BTC Waiting for market data
+20:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+20:45:00 - BTC Waiting for market data
+20:45:02 - BTC PAPER DOWN closed | entry 0.67 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +165.0000 | held_to_resolution
+20:45:03 - BTC New PAPER session (KXBTC15M-26DEC142300-00, shard 2)
+20:45:03 - BTC Requesting AI analytics with 14.95 minutes remaining
+20:45:03 - BTC Requesting GOOGLE analysis and credit charge
+20:45:31 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=549 | tokens in/out/reasoning=11330/2460/2291
+20:45:31 - BTC AI reason | All four timeframes (1M, 15M, 1H, 6H) are aligned bearish with negative EMA stacks, negative MACD histograms, and high-R2 downward regression slopes. Immediate pressure favors continuation: raw spot trends lower (R2 0.961), adjusted spot trades below raw with negative 5- and 15-bar returns, 1M remains below EMA8 (RSI 35.2, BB z -0.87), and the prior 15M bar plus live 1H/6H bars sit near their lows. Despite oversold 1H RSI (28.2) near support, reversal lacks confirmation and price is below open.
+20:45:31 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142300-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:45:31 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.56 — placing PAPER order
+20:45:32 - BTC PAPER position confirmed | fill 0.56 | size 500 | simulated entry fees 0.0000 (current ask)
+20:45:32 - BTC Holding PAPER DOWN to market resolution
+20:45:32 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142245-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142245-45-DOWN-1798814531
+20:59:35 - BTC Waiting for market data
+21:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+21:00:01 - BTC Waiting for market data
+21:00:06 - BTC PAPER DOWN closed | entry 0.56 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +220.0000 | held_to_resolution
+21:00:06 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142300-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142300-00-DOWN-1799680031
+21:00:36 - BTC New PAPER session (KXBTC15M-26DEC142315-15, shard 2)
+21:00:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+21:00:36 - BTC Requesting GOOGLE analysis and credit charge
+21:01:00 - BTC GOOGLE Gemini 4 Neon decision | DOWN | credits charged | remaining credit=528 | tokens in/out/reasoning=11332/2414/2178
+21:01:00 - BTC AI reason | Only 3.7% of the 15M candle has elapsed (867s left), making the +0.008% lead negligible against a 0.365% 15M ATR. Adjusted spot (45129.94) is already below the 45131.73 open with falling 1/5/15-bar returns (slope -0.0014%, R2 0.75), and raw 1/5-bar returns turned negative. 1M remains below EMA 8/21/55 (RSI 42.8), and all timeframes (1M/15M/1H/6H) are bearishly aligned with strong downward regressions on 15M (R2 0.82), 1H (R2 0.77), and 6H (R2 0.80), outweighing nearby support at 45079.5.
+21:01:00 - MODEL PREDICTION AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142315-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+21:01:01 - BTC GOOGLE Gemini 4 Neon chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.36 — placing PAPER order
+21:01:02 - BTC PAPER position confirmed | fill 0.36 | size 500 | simulated entry fees 0.0000 (current ask)
+21:01:02 - BTC Holding PAPER DOWN to market resolution
+21:14:34 - BTC Waiting for market data
+21:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+21:15:00 - BTC Waiting for market data
+21:15:09 - BTC PAPER DOWN closed | entry 0.36 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +320.0000 | held_to_resolution
+21:15:10 - MODEL OUTCOME AUDIT | provider=GOOGLE | model=google/gemini-4-neon | asset=BTC | market=KXBTC15M-26DEC142315-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142315-15-DOWN-1800610187

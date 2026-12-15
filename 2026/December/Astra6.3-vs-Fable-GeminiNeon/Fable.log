@@ -1,0 +1,1407 @@
+=== Agent #2 log started 2026-12-13-20-21-52.218 ===
+20:21:52 - Application Started | PAPER MODE | BTC 15-minute AI direction strategy | provider: ANTHROPIC | model: Claude Fable 5.2 | Obey model: YES | AI request at 15m remaining | order size: 500 | Agent PnL limits: +4000000.0000/-20000000.0000
+20:21:52 - PAPER MODE | current-ask simulated fills | no live orders
+20:21:53 - BTC New PAPER session (KXBTC15M-26DEC132230-30, shard 2)
+20:21:53 - BTC Requesting AI analytics with 8.12 minutes remaining
+20:21:53 - BTC Requesting ANTHROPIC analysis and credit charge
+20:22:00 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=2112 | tokens in/out/reasoning=9267/208/0
+20:22:00 - BTC AI reason | Active candle is 0.222% below its open (47423.13 vs 47528.85) with 46% elapsed and 488s left, a deficit of about 0.6x 15M ATR. Price sits at the candle low with no lower wick; 1M momentum is bearish (five straight red bars, regression_10 slope negative with R2 0.82, MACD histogram negative, broke prior 20 low). 15M and 1H trends are bearish with bearish_majority alignment. 1M RSI 27 and z -2.48 flag bounce risk, but recovering above the open looks unlikely.
+20:22:00 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC132230-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:22:00 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.88 — placing PAPER order
+20:22:00 - BTC PAPER position confirmed | fill 0.88 | size 500 | simulated entry fees 0.0000 (current ask)
+20:22:00 - BTC Holding PAPER DOWN to market resolution
+20:29:40 - BTC Waiting for market data
+20:30:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+20:30:00 - BTC Waiting for market data
+20:30:05 - BTC PAPER DOWN closed | entry 0.88 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +60.0000 | held_to_resolution
+20:30:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC132230-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC132230-30-DOWN-1711869468
+20:30:25 - BTC New PAPER session (KXBTC15M-26DEC132245-45, shard 2)
+20:30:25 - BTC Requesting AI analytics with 14.58 minutes remaining
+20:30:25 - BTC Requesting ANTHROPIC analysis and credit charge
+20:30:34 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=2091 | tokens in/out/reasoning=9294/343/136
+20:30:34 - BTC AI reason | Active candle is 2.6% elapsed and flat versus its open (+0.00007%), so the body carries no information. 1M momentum is strongly bearish (20-bar regression slope -0.037%/bar, R2 0.94, MACD histogram negative, price below EMA 8/21/55), with three straight red 15M closes and bearish 15M and 1H trend scores. Adjusted spot 47271.67 sits below the open. 1M RSI 22 and nearby support at 47256 pose bounce risk, but the near-equality tiebreaker also resolves DOWN.
+20:30:34 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC132245-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:30:34 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.47 — placing PAPER order
+20:30:34 - BTC PAPER position confirmed | fill 0.47 | size 500 | simulated entry fees 0.0000 (current ask)
+20:30:34 - BTC Holding PAPER DOWN to market resolution
+20:44:39 - BTC Waiting for market data
+20:45:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+20:45:02 - BTC Waiting for market data
+20:45:12 - BTC PAPER DOWN closed | entry 0.47 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -235.0000 | held_to_resolution
+20:45:12 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC132245-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC132245-45-DOWN-1712383109
+20:45:13 - BTC New PAPER session (KXBTC15M-26DEC132300-00, shard 2)
+20:45:13 - BTC Requesting AI analytics with 14.78 minutes remaining
+20:45:13 - BTC Requesting ANTHROPIC analysis and credit charge
+20:45:22 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=2070 | tokens in/out/reasoning=9279/367/177
+20:45:22 - BTC AI reason | Candle just opened (0.9% elapsed) with price 0.0056% below the open. The last three 1-minute bars closed red after rejection at 47410, fading the prior bounce. 15M and 1H are bearish: price below EMA 8/21, RSI near 42, negative MACD histograms, cross-timeframe bearish majority. 1M MACD histogram and regression slope are positive but momentum is weakening. Evidence is near balanced to mildly bearish, and the tiebreaker (price below open) points DOWN.
+20:45:22 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC132300-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:45:22 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.43 — placing PAPER order
+20:45:22 - BTC PAPER position confirmed | fill 0.43 | size 500 | simulated entry fees 0.0000 (current ask)
+20:45:22 - BTC Holding PAPER DOWN to market resolution
+20:59:56 - BTC Waiting for market data
+21:00:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+21:00:00 - BTC Waiting for market data
+21:00:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC132300-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC132300-00-DOWN-1713271484
+21:00:07 - BTC PAPER DOWN closed | entry 0.43 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +285.0000 | held_to_resolution
+21:00:15 - BTC New PAPER session (KXBTC15M-26DEC132315-15, shard 2)
+21:00:15 - BTC Requesting AI analytics with 14.75 minutes remaining
+21:00:15 - BTC Requesting ANTHROPIC analysis and credit charge
+21:00:22 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=2057 | tokens in/out/reasoning=9277/205/0
+21:00:22 - BTC AI reason | Only 15s into the candle, price is 0.026% below the open (47337.98 vs 47350.21). 1M momentum is bearish: four straight red closes, RSI 36.7, negative MACD histogram, 10-bar slope negative with R2 0.72, and a break below prior 20-bar low. 15M and 1H are bearish (EMA ordering down, RSI ~42, negative MACD histograms); 6H is mixed. The 1M Bollinger z of -2.2 gives some bounce risk, but multi-timeframe alignment favors continuation lower.
+21:00:22 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC132315-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+21:00:22 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.52 — placing PAPER order
+21:00:22 - BTC PAPER position confirmed | fill 0.52 | size 500 | simulated entry fees 0.0000 (current ask)
+21:00:22 - BTC Holding PAPER DOWN to market resolution
+21:14:37 - BTC Waiting for market data
+21:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+21:15:01 - BTC Waiting for market data
+21:15:07 - BTC PAPER DOWN closed | entry 0.52 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +240.0000 | held_to_resolution
+21:15:08 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC132315-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC132315-15-DOWN-1714171343
+21:15:24 - BTC New PAPER session (KXBTC15M-26DEC132330-30, shard 2)
+21:15:24 - BTC Requesting AI analytics with 14.60 minutes remaining
+21:15:24 - BTC Requesting ANTHROPIC analysis and credit charge
+21:15:30 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=2036 | tokens in/out/reasoning=9284/215/0
+21:15:30 - BTC AI reason | Active candle is 2.6% elapsed and sits slightly below its open (-0.006%) at the bar low. 1M momentum is consistently bearish: 10-bar regression slope negative with R2 0.89, RSI 32.8, negative and widening MACD histogram, EMAs bearishly stacked, prior-20 low broken. 15M and 1H are also bearish (trend scores -5, RSI ~40, negative MACD histograms), 6H mixed. Oversold stretch (1M z -1.56) poses some bounce risk, but evidence and the tiebreaker favor DOWN.
+21:15:30 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC132330-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+21:15:31 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.54 — placing PAPER order
+21:15:31 - BTC PAPER position confirmed | fill 0.54 | size 500 | simulated entry fees 0.0000 (current ask)
+21:15:31 - BTC Holding PAPER DOWN to market resolution
+21:29:44 - BTC Waiting for market data
+21:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+21:30:02 - BTC Waiting for market data
+21:30:14 - BTC PAPER DOWN closed | entry 0.54 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +230.0000 | held_to_resolution
+21:30:14 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC132330-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC132330-30-DOWN-1715080078
+21:30:27 - BTC New PAPER session (KXBTC15M-26DEC132345-45, shard 2)
+21:30:27 - BTC Requesting AI analytics with 14.55 minutes remaining
+21:30:27 - BTC Requesting ANTHROPIC analysis and credit charge
+21:30:36 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=2007 | tokens in/out/reasoning=9250/404/197
+21:30:36 - BTC AI reason | Price 47236.24 is slightly below the 47240.99 open with 3% of the candle elapsed. 15M and 1H are bearish (trend score -5 each, RSI ~39-40, negative MACD histograms, price below EMA 8/21/55, three consecutive red 15M bars). Adjusted spot sits 0.043% below raw with negative 1/5/15-bar returns. The 1M bounce from 47188 is a countertrend move with weak regression consistency. Cross-timeframe alignment is bearish majority; the tiebreaker also favors DOWN.
+21:30:36 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC132345-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+21:30:37 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.60 — placing PAPER order
+21:30:37 - BTC PAPER position confirmed | fill 0.60 | size 500 | simulated entry fees 0.0000 (current ask)
+21:30:37 - BTC Holding PAPER DOWN to market resolution
+21:44:39 - BTC Waiting for market data
+21:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+21:45:02 - BTC Waiting for market data
+21:45:05 - BTC PAPER DOWN closed | entry 0.60 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +200.0000 | held_to_resolution
+21:45:08 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC132345-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC132345-45-DOWN-1715986093
+21:45:28 - BTC New PAPER session (KXBTC15M-26DEC140000-00, shard 2)
+21:45:28 - BTC Requesting AI analytics with 14.53 minutes remaining
+21:45:28 - BTC Requesting ANTHROPIC analysis and credit charge
+21:45:44 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=1986 | tokens in/out/reasoning=9266/845/638
+21:45:44 - BTC AI reason | Evidence is nearly balanced. 1M, 15M and 1H trends are bearish with four straight red 15M bars, but immediate pressure has turned up: the last two 1M bars closed at their highs after a bounce from 47155, 1M MACD histogram is near flat, raw and adjusted spot returns and regression slopes are positive, and adjusted spot sits above raw. Price is stretched near 47131 support (1H Bollinger z -2.17). Tiebreaker: current 47176.52 is above the 47170.10 open, though only 3% of the candle has elapsed.
+21:45:44 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140000-00 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+21:45:45 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.57 — placing PAPER order
+21:45:45 - BTC PAPER position confirmed | fill 0.57 | size 500 | simulated entry fees 0.0000 (current ask)
+21:45:45 - BTC Holding PAPER UP to market resolution
+21:59:36 - BTC Waiting for market data
+22:00:00 - BTC PAPER UP held to resolution | PnL settlement pending
+22:00:00 - BTC Waiting for market data
+22:00:03 - BTC PAPER UP closed | entry 0.57 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +215.0000 | held_to_resolution
+22:00:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140000-00 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140000-00-UP-1716894000
+22:00:25 - BTC New PAPER session (KXBTC15M-26DEC140015-15, shard 2)
+22:00:25 - BTC Requesting AI analytics with 14.58 minutes remaining
+22:00:25 - BTC Requesting ANTHROPIC analysis and credit charge
+22:00:41 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1965 | tokens in/out/reasoning=9259/846/639
+22:00:41 - BTC AI reason | Live candle is only +0.014% above open with 3% elapsed, a lead far smaller than 1m ATR (16) or 15M ATR (150), so easily reversed. The prior 15M bar rejected 47318 with a large upper wick and the last five closed 1m bars were all red, showing the bounce fading. 15M and 1H are bearish (EMA 8<21<55, negative MACD histograms, RSI ~41, negative regression slopes). 1m MACD/RSI and adjusted spot are mildly positive, but the weight of evidence favors a close at or below open.
+22:00:41 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140015-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+22:00:42 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.45 — placing PAPER order
+22:00:42 - BTC PAPER position confirmed | fill 0.45 | size 500 | simulated entry fees 0.0000 (current ask)
+22:00:42 - BTC Holding PAPER DOWN to market resolution
+22:14:37 - BTC Waiting for market data
+22:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+22:15:02 - BTC Waiting for market data
+22:15:12 - BTC PAPER DOWN closed | entry 0.45 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -225.0000 | held_to_resolution
+22:15:16 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140015-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140015-15-DOWN-1717791171
+22:15:21 - BTC New PAPER session (KXBTC15M-26DEC140030-30, shard 2)
+22:15:21 - BTC Requesting AI analytics with 14.65 minutes remaining
+22:15:21 - BTC Requesting ANTHROPIC analysis and credit charge
+22:15:34 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=1944 | tokens in/out/reasoning=9250/680/478
+22:15:34 - BTC AI reason | Evidence is nearly balanced with only 2% of the candle elapsed. Price is 0.0156% above the open, tiny against 15M ATR of 0.31%. 1M pressure leans up: 3- and 5-bar returns positive, RSI 53, price above EMA 8/21/55, sharp rebound from 47229.7, and the last two 15M candles closed green with higher lows. Against this, 15M and 1H trends are bearish and 1M MACD histogram is negative. The tiebreaker (current price above the open) resolves to UP, with low confidence.
+22:15:34 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140030-30 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+22:15:35 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.66 — placing PAPER order
+22:15:35 - BTC PAPER position confirmed | fill 0.66 | size 500 | simulated entry fees 0.0000 (current ask)
+22:15:35 - BTC Holding PAPER UP to market resolution
+22:29:37 - BTC Waiting for market data
+22:30:01 - BTC PAPER UP held to resolution | PnL settlement pending
+22:30:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+22:30:03 - BTC PAPER UP closed | entry 0.66 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +170.0000 | held_to_resolution
+22:30:05 - BTC New PAPER session (KXBTC15M-26DEC140045-45, shard 2)
+22:30:05 - BTC Requesting AI analytics with 14.93 minutes remaining
+22:30:05 - BTC Requesting ANTHROPIC analysis and credit charge
+22:30:14 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1923 | tokens in/out/reasoning=9278/423/208
+22:30:14 - BTC AI reason | Active candle is 0.6% elapsed and only +0.0005% above its open, so the body is negligible. 1m pressure is fading: 5- and 10-bar returns are -0.05% and -0.09%, MACD histogram is negative, RSI is 48, price is below EMA8/21, and the last closed 1m bar finished red at its low. The prior 15m bar left a large upper wick rejecting 47343. 15M and 1H are bearish (EMA ordering, negative MACD, RSI ~41-42) with bearish-majority alignment. Near-balance at the open also resolves DOWN.
+22:30:14 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140045-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+22:30:14 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.54 — placing PAPER order
+22:30:14 - BTC PAPER position confirmed | fill 0.54 | size 500 | simulated entry fees 0.0000 (current ask)
+22:30:14 - BTC Holding PAPER DOWN to market resolution
+22:30:14 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140030-30 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140030-30-UP-1718683921
+22:44:39 - BTC Waiting for market data
+22:45:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+22:45:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+22:45:04 - BTC PAPER DOWN closed | entry 0.54 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -270.0000 | held_to_resolution
+22:45:04 - BTC New PAPER session (KXBTC15M-26DEC140100-00, shard 2)
+22:45:04 - BTC Requesting AI analytics with 14.93 minutes remaining
+22:45:04 - BTC Requesting ANTHROPIC analysis and credit charge
+22:45:15 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=1902 | tokens in/out/reasoning=9254/474/267
+22:45:15 - BTC AI reason | Candle has just opened (897s left) with price marginally above open (+0.0024%), so evidence rests on momentum. 1M is bullish: EMA 8>21>55, RSI 58, positive MACD histogram, three straight green bars closing at highs, 10-bar return +0.11%. 15M shows four consecutive green closes and a positive MACD histogram; adjusted spot sits above raw. Risks: 1H regime bearish, resistance at 47331-47346, 1M Bollinger z 1.64. Near-balanced; tiebreaker of price above open favors UP.
+22:45:15 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140100-00 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+22:45:15 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.66 — placing PAPER order
+22:45:15 - BTC PAPER position confirmed | fill 0.66 | size 500 | simulated entry fees 0.0000 (current ask)
+22:45:15 - BTC Holding PAPER UP to market resolution
+22:45:16 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140045-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140045-45-DOWN-1719563390
+22:59:41 - BTC Waiting for market data
+23:00:00 - BTC PAPER UP held to resolution | PnL settlement pending
+23:00:00 - BTC Waiting for market data
+23:00:08 - BTC PAPER UP closed | entry 0.66 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +170.0000 | held_to_resolution
+23:00:12 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140100-00 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140100-00-UP-1720464531
+23:00:32 - BTC New PAPER session (KXBTC15M-26DEC140115-15, shard 2)
+23:00:32 - BTC Requesting AI analytics with 14.47 minutes remaining
+23:00:32 - BTC Requesting ANTHROPIC analysis and credit charge
+23:00:42 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=1881 | tokens in/out/reasoning=9230/408/201
+23:00:42 - BTC AI reason | Only 3% of the candle has elapsed, with price 0.04% above the open at the bar high. 1M momentum is strongly bullish: five straight green bars, break of the prior 20-bar high, positive MACD histogram, EMA 8>21>55, 10-bar slope R2 0.84. 15M shows five straight green closes, a positive MACD histogram and price back above EMA21. Risks are a stretched 1M (RSI 72, z 2.32) and bearish 1H/6H regimes, but short-term evidence and the distance-from-open tiebreaker favor UP.
+23:00:42 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140115-15 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+23:00:43 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.67 — placing PAPER order
+23:00:43 - BTC PAPER position confirmed | fill 0.67 | size 500 | simulated entry fees 0.0000 (current ask)
+23:00:43 - BTC Holding PAPER UP to market resolution
+23:14:35 - BTC Waiting for market data
+23:15:01 - BTC PAPER UP held to resolution | PnL settlement pending
+23:15:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+23:15:04 - BTC PAPER UP closed | entry 0.67 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +165.0000 | held_to_resolution
+23:15:05 - BTC New PAPER session (KXBTC15M-26DEC140130-30, shard 2)
+23:15:05 - BTC Requesting AI analytics with 14.92 minutes remaining
+23:15:05 - BTC Requesting ANTHROPIC analysis and credit charge
+23:15:16 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=1860 | tokens in/out/reasoning=9264/750/529
+23:15:16 - BTC AI reason | Active candle is only 0.6% elapsed and flat to its open (-0.0004%), so the call rests on momentum. 1M trend is bullish: EMA 8>21>55, regression_20 slope positive with R2 0.79, RSI 69, MACD histogram positive, 4 of the last 5 closed 1M bars green. 15M has six straight green closes and a positive MACD histogram. Risks: 1H and 6H regimes are bearish, 1M resistance at 47603 was just rejected, adjusted spot sits below raw, and price is stretched (z 1.3). Momentum is judged slightly stronger.
+23:15:16 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140130-30 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+23:15:16 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.47 — placing PAPER order
+23:15:16 - BTC PAPER position confirmed | fill 0.47 | size 500 | simulated entry fees 0.0000 (current ask)
+23:15:16 - BTC Holding PAPER UP to market resolution
+23:15:16 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140115-15 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140115-15-UP-1721391671
+23:29:41 - BTC Waiting for market data
+23:30:00 - BTC PAPER UP held to resolution | PnL settlement pending
+23:30:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+23:30:12 - BTC PAPER UP closed | entry 0.47 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -235.0000 | held_to_resolution
+23:30:12 - BTC New PAPER session (KXBTC15M-26DEC140145-45, shard 2)
+23:30:12 - BTC Requesting AI analytics with 14.80 minutes remaining
+23:30:12 - BTC Requesting ANTHROPIC analysis and credit charge
+23:30:21 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1839 | tokens in/out/reasoning=9253/439/213
+23:30:21 - BTC AI reason | Active candle is 1% elapsed and effectively flat at the open (+0.00016%), so the forecast rests on momentum. 1-minute pressure is bearish: 20-bar slope negative with R2 0.79, MACD histogram -12.5, RSI 44, EMA8 below EMA21, returns negative over 3 to 20 bars. The prior 15M candle was red, closing at its low after rejecting 47603. 1H and 6H regimes are bearish (cross-timeframe score -2.5). The positive 15M MACD histogram and 10-bar slope are outweighed; near-equality at open also resolves DOWN.
+23:30:21 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140145-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+23:30:22 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.46 — placing PAPER order
+23:30:22 - BTC PAPER position confirmed | fill 0.46 | size 500 | simulated entry fees 0.0000 (current ask)
+23:30:22 - BTC Holding PAPER DOWN to market resolution
+23:30:22 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140130-30 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140130-30-UP-1722265171
+23:44:34 - BTC Waiting for market data
+23:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+23:45:00 - BTC Waiting for market data
+23:45:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+23:45:02 - BTC PAPER DOWN closed | entry 0.46 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -230.0000 | held_to_resolution
+23:45:03 - BTC New PAPER session (KXBTC15M-26DEC140200-00, shard 2)
+23:45:03 - BTC Requesting AI analytics with 14.95 minutes remaining
+23:45:03 - BTC Requesting ANTHROPIC analysis and credit charge
+23:45:13 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1818 | tokens in/out/reasoning=9266/375/163
+23:45:13 - BTC AI reason | Candle just opened (0.4% elapsed) with price marginally below open (-0.0014%). 1M pressure is bearish: negative 1/3/5/10-bar returns, RSI 45, negative MACD histogram, price below EMA 8/21, raw spot regression slope negative with R2 0.99. 1H and 6H regimes are bearish (cross-timeframe bearish majority, score -1.75), and the 1H bar shows upper-wick rejection from 47603. 15M bullish recovery signals are fading. Tiebreaker (at or below open) also resolves DOWN.
+23:45:13 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140200-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+23:45:13 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.50 — placing PAPER order
+23:45:13 - BTC PAPER position confirmed | fill 0.50 | size 500 | simulated entry fees 0.0000 (current ask)
+23:45:13 - BTC Holding PAPER DOWN to market resolution
+23:45:14 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140145-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140145-45-DOWN-1723170609
+23:59:38 - BTC Waiting for market data
+00:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+00:00:01 - BTC Waiting for market data
+00:00:02 - BTC PAPER DOWN closed | entry 0.50 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +250.0000 | held_to_resolution
+00:00:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140200-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140200-00-DOWN-1724062375
+00:00:34 - BTC New PAPER session (KXBTC15M-26DEC140215-15, shard 2)
+00:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+00:00:34 - BTC Requesting ANTHROPIC analysis and credit charge
+00:00:43 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1797 | tokens in/out/reasoning=9252/364/146
+00:00:43 - BTC AI reason | Active candle is 0.08% below its open (47414.04 vs 47451.77), about 0.29 of 15M ATR, with price at the candle low. 1M momentum is firmly bearish: six of the last seven closed bars red, 10-bar slope negative with R2 0.80, MACD histogram -10, broke prior 20-bar low. 1H and 6H regimes are bearish (bearish_majority, score -3.25). Reversal risk exists: 1M RSI 30, z -2.7, only 4% elapsed, and adjusted spot returns disagree with raw. Balance still favors DOWN.
+00:00:43 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140215-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+00:00:44 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.69 — placing PAPER order
+00:00:44 - BTC PAPER position confirmed | fill 0.69 | size 500 | simulated entry fees 0.0000 (current ask)
+00:00:44 - BTC Holding PAPER DOWN to market resolution
+00:14:43 - BTC Waiting for market data
+00:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+00:15:01 - BTC Waiting for prior-session PnL settlement before starting the next session
+00:15:10 - BTC PAPER DOWN closed | entry 0.69 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -345.0000 | held_to_resolution
+00:15:10 - BTC New PAPER session (KXBTC15M-26DEC140230-30, shard 2)
+00:15:10 - BTC Requesting AI analytics with 14.83 minutes remaining
+00:15:11 - BTC Requesting ANTHROPIC analysis and credit charge
+00:15:22 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1776 | tokens in/out/reasoning=9271/553/328
+00:15:22 - BTC AI reason | Evidence is nearly balanced with the candle only 1.2% elapsed. Price is 47512.03, slightly below the 47514.54 open. Immediate pressure leans down: 1M 3- and 5-bar returns are -0.027% and -0.077%, four of the last five closed 1M bars were red after rejection at 47553.83, raw spot 20-bar slope is negative (R2 0.99) and adjusted spot sits below raw. 1H and 6H regimes are bearish. Positive 15M MACD histogram and RSI near 52 are not enough to offset; the tiebreaker (below open) gives DOWN.
+00:15:22 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140230-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+00:15:23 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.53 — placing PAPER order
+00:15:23 - BTC PAPER position confirmed | fill 0.53 | size 500 | simulated entry fees 0.0000 (current ask)
+00:15:23 - BTC Holding PAPER DOWN to market resolution
+00:15:23 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140215-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140215-15-DOWN-1724993062
+00:29:37 - BTC Waiting for market data
+00:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+00:30:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+00:30:08 - BTC PAPER DOWN closed | entry 0.53 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +235.0000 | held_to_resolution
+00:30:09 - BTC New PAPER session (KXBTC15M-26DEC140245-45, shard 2)
+00:30:09 - BTC Requesting AI analytics with 14.85 minutes remaining
+00:30:09 - BTC Requesting ANTHROPIC analysis and credit charge
+00:30:27 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=1755 | tokens in/out/reasoning=9291/987/778
+00:30:27 - BTC AI reason | Only 8s elapsed; price is +0.011% above open, tiny versus 15M ATR of 0.30%. All four timeframes are bearish and the prior 15M bar fell ~0.59%, but the 1M selloff looks exhausted: RSI 22, 47220.6 low held across the last three bars, and the last 1M bars stalled with small ranges. Raw and adjusted spot series both show positive short returns and positive regression slopes (R2 0.95/0.76). Evidence is close; the tiebreaker (price above open) and bounce signs favor UP, with low conviction.
+00:30:27 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140245-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+00:30:27 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.71 — placing PAPER order
+00:30:27 - BTC PAPER position confirmed | fill 0.71 | size 500 | simulated entry fees 0.0000 (current ask)
+00:30:27 - BTC Holding PAPER UP to market resolution
+00:30:27 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140230-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140230-30-DOWN-1725871718
+00:44:43 - BTC Waiting for market data
+00:45:01 - BTC PAPER UP held to resolution | PnL settlement pending
+00:45:01 - BTC Waiting for market data
+00:45:04 - BTC PAPER UP closed | entry 0.71 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +145.0000 | held_to_resolution
+00:45:07 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140245-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140245-45-UP-1726776359
+00:45:35 - BTC New PAPER session (KXBTC15M-26DEC140300-00, shard 2)
+00:45:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+00:45:35 - BTC Requesting ANTHROPIC analysis and credit charge
+00:45:42 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1742 | tokens in/out/reasoning=9293/202/0
+00:45:42 - BTC AI reason | Price is 0.016% below the active open with only 4% elapsed. 1-minute momentum is bearish: RSI 40, negative and widening MACD histogram, 10-bar regression slope -0.047%/bar with R2 0.75, price below EMA 8/21/55, and the prior 15M candle rejected its 47517 high to close near 47321 with a large upper wick. All four timeframes are bearish (1H MACD histogram negative, RSI 42). The adjusted spot series is mildly positive, but the weight of evidence favors a close at or below the open.
+00:45:42 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140300-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+00:45:42 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.58 — placing PAPER order
+00:45:42 - BTC PAPER position confirmed | fill 0.58 | size 500 | simulated entry fees 0.0000 (current ask)
+00:45:42 - BTC Holding PAPER DOWN to market resolution
+00:59:36 - BTC Waiting for market data
+01:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+01:00:01 - BTC Waiting for market data
+01:00:06 - BTC PAPER DOWN closed | entry 0.58 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +210.0000 | held_to_resolution
+01:00:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140300-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140300-00-DOWN-1727691296
+01:00:36 - BTC New PAPER session (KXBTC15M-26DEC140315-15, shard 2)
+01:00:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+01:00:36 - BTC Requesting ANTHROPIC analysis and credit charge
+01:00:52 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1713 | tokens in/out/reasoning=9291/882/677
+01:00:52 - BTC AI reason | Live candle is only +0.017% above its open with 4% elapsed, a tiny body versus 15M ATR of 144 and easily reversed. 15M, 1H and 6H are all bearish: price sits below EMA 8/21/55, RSI is 42-45, and the 1H MACD histogram is negative. On 1M, price remains below EMA21/55 with lower highs after rejection at 47342. Adjusted spot (47292.78) is below the target open with a negative 5-bar return and regression slope. The short 1M bounce is weak evidence against this backdrop.
+01:00:52 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140315-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+01:00:52 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.47 — placing PAPER order
+01:00:52 - BTC PAPER position confirmed | fill 0.47 | size 500 | simulated entry fees 0.0000 (current ask)
+01:00:52 - BTC Holding PAPER DOWN to market resolution
+01:14:36 - BTC Waiting for market data
+01:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+01:15:01 - BTC Waiting for market data
+01:15:04 - BTC Waiting for prior-session PnL settlement before starting the next session
+01:15:07 - BTC PAPER DOWN closed | entry 0.47 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -235.0000 | held_to_resolution
+01:15:07 - BTC New PAPER session (KXBTC15M-26DEC140330-30, shard 2)
+01:15:07 - BTC Requesting AI analytics with 14.88 minutes remaining
+01:15:07 - BTC Requesting ANTHROPIC analysis and credit charge
+01:15:13 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1692 | tokens in/out/reasoning=9305/229/0
+01:15:13 - BTC AI reason | Candle just opened (0.6% elapsed); price 47296.54 is marginally below open 47297.00. All four timeframes are bearish (weighted score -3.5): price below EMA 8/21/55 on 1M, 15M and 1H, RSI under 50 throughout, 1H MACD histogram negative and expanding, 15M 10-bar slope negative (R2 0.69). 1M momentum is flat with up-ratio 0.4 and repeated rejections near 47347. Slightly positive 1M/15M MACD histograms are weak offsets. Near-balanced evidence; tiebreaker at/below open favors DOWN.
+01:15:13 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140330-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+01:15:14 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.47 — placing PAPER order
+01:15:14 - BTC PAPER position confirmed | fill 0.47 | size 500 | simulated entry fees 0.0000 (current ask)
+01:15:14 - BTC Holding PAPER DOWN to market resolution
+01:15:14 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140315-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140315-15-DOWN-1728601437
+01:29:40 - BTC Waiting for market data
+01:30:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+01:30:00 - BTC Waiting for market data
+01:30:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+01:30:05 - BTC PAPER DOWN closed | entry 0.47 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +265.0000 | held_to_resolution
+01:30:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140330-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140330-30-DOWN-1729462906
+01:30:06 - BTC New PAPER session (KXBTC15M-26DEC140345-45, shard 2)
+01:30:06 - BTC Requesting AI analytics with 14.90 minutes remaining
+01:30:06 - BTC Requesting ANTHROPIC analysis and credit charge
+01:30:14 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1671 | tokens in/out/reasoning=9262/377/171
+01:30:14 - BTC AI reason | Active candle has just opened (897s left) with price 0.005% below open. All four timeframes are bearish (weighted score -4.75). 1M regression is consistently negative (R2 ~0.90), up-ratio 0.2, MACD histograms negative on 1M/15M/1H, and the prior 15M bar closed at its low, breaking 20-bar support. 1M RSI 18 and 15M Bollinger z -1.86 signal bounce risk, but no rejection wick or fading momentum is visible yet; the tiebreaker (price below open) also points DOWN.
+01:30:15 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140345-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+01:30:15 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.53 — placing PAPER order
+01:30:15 - BTC PAPER position confirmed | fill 0.53 | size 500 | simulated entry fees 0.0000 (current ask)
+01:30:15 - BTC Holding PAPER DOWN to market resolution
+01:44:36 - BTC Waiting for market data
+01:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+01:45:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+01:45:12 - BTC PAPER DOWN closed | entry 0.53 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +235.0000 | held_to_resolution
+01:45:12 - BTC New PAPER session (KXBTC15M-26DEC140400-00, shard 2)
+01:45:12 - BTC Requesting AI analytics with 14.80 minutes remaining
+01:45:12 - BTC Requesting ANTHROPIC analysis and credit charge
+01:45:20 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1650 | tokens in/out/reasoning=9269/487/272
+01:45:20 - BTC AI reason | Candle is only 1.4% elapsed with price 0.0099% below its open. 15M, 1H and 6H are all bearish (EMA stacks down, negative MACD histograms on 15M/1H, RSI 34-36, 1H broke its prior 20-bar low). The 1M bounce from 46851 stalled near 46948, with the last bars flat to red, and adjusted spot sits below raw. Oversold 15M z-score (-2.1) and a positive 1M MACD histogram pose bounce risk, but the tiebreaker (price below open) and bearish alignment favor DOWN.
+01:45:20 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140400-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+01:45:20 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.53 — placing PAPER order
+01:45:20 - BTC PAPER position confirmed | fill 0.53 | size 500 | simulated entry fees 0.0000 (current ask)
+01:45:20 - BTC Holding PAPER DOWN to market resolution
+01:45:20 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140345-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140345-45-DOWN-1730364062
+01:59:34 - BTC Waiting for market data
+02:00:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+02:00:02 - BTC Waiting for market data
+02:00:04 - BTC PAPER DOWN closed | entry 0.53 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -265.0000 | held_to_resolution
+02:00:05 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140400-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140400-00-DOWN-1731268859
+02:00:35 - BTC New PAPER session (KXBTC15M-26DEC140415-15, shard 2)
+02:00:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+02:00:35 - BTC Requesting ANTHROPIC analysis and credit charge
+02:00:39 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1629 | tokens in/out/reasoning=9294/214/0
+02:00:39 - BTC AI reason | Active candle is 0.042% below its open (46996.01 vs 47015.58) at ~4% elapsed, sitting at its low with no lower wick. Spot returns are negative across 1/5/15 bars and adjusted spot is below raw. 15M, 1H and 6H are all bearish (EMA ordering down, RSI ~37, negative MACD histograms on 15M/1H, bearish_majority alignment). The 1-minute bounce stalled near 47044 resistance with a lower high. Displacement is small versus 15M ATR and much time remains, but the evidence favors DOWN.
+02:00:39 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140415-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+02:00:40 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.66 — placing PAPER order
+02:00:40 - BTC PAPER position confirmed | fill 0.66 | size 500 | simulated entry fees 0.0000 (current ask)
+02:00:40 - BTC Holding PAPER DOWN to market resolution
+02:14:36 - BTC Waiting for market data
+02:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+02:15:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+02:15:10 - BTC PAPER DOWN closed | entry 0.66 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +170.0000 | held_to_resolution
+02:15:11 - BTC New PAPER session (KXBTC15M-26DEC140430-30, shard 2)
+02:15:11 - BTC Requesting AI analytics with 14.82 minutes remaining
+02:15:11 - BTC Requesting ANTHROPIC analysis and credit charge
+02:15:21 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=1608 | tokens in/out/reasoning=9275/633/404
+02:15:21 - BTC AI reason | Candle just opened (0.9% elapsed) with price 0.004% above open, so the call rests on momentum. 1M pressure is up: rebound from 46799 to 46940, regression_10 slope +0.028%/bar with R2 0.84, MACD histogram +10.5, up_ratio 0.7, adjusted spot above raw. The prior 15M bar left a long lower wick rejecting the 46799 low, and 15M/1H Bollinger z of -1.68/-2.02 favor a mean-reversion bounce. Bearish 15M/1H/6H regime limits conviction; the tiebreaker (price above open) also points UP.
+02:15:21 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140430-30 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+02:15:22 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.62 — placing PAPER order
+02:15:22 - BTC PAPER position confirmed | fill 0.62 | size 500 | simulated entry fees 0.0000 (current ask)
+02:15:22 - BTC Holding PAPER UP to market resolution
+02:15:22 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140415-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140415-15-DOWN-1732188921
+02:29:37 - BTC Waiting for market data
+02:30:01 - BTC PAPER UP held to resolution | PnL settlement pending
+02:30:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+02:30:04 - BTC PAPER UP closed | entry 0.62 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -310.0000 | held_to_resolution
+02:30:05 - BTC New PAPER session (KXBTC15M-26DEC140445-45, shard 2)
+02:30:05 - BTC Requesting AI analytics with 14.93 minutes remaining
+02:30:05 - BTC Requesting ANTHROPIC analysis and credit charge
+02:30:11 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1587 | tokens in/out/reasoning=9304/220/0
+02:30:11 - BTC AI reason | Candle just opened (0.4% elapsed) with price marginally below open (-0.0016%). All four timeframes are bearish (weighted score -4.75): 15M and 1H EMAs bearishly stacked, negative MACD histograms, RSI 34-35, 15M regression_10 slope -0.113%/bar with R2 0.82. 1M shows 8 of the last 9 closed bars red, up_ratio 0.1, negative MACD histogram. Adjusted spot sits below raw. Tiebreaker at or below open also resolves DOWN. Mean-reversion risk near 1H support noted.
+02:30:11 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140445-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+02:30:12 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.62 — placing PAPER order
+02:30:12 - BTC PAPER position confirmed | fill 0.62 | size 500 | simulated entry fees 0.0000 (current ask)
+02:30:12 - BTC Holding PAPER DOWN to market resolution
+02:30:12 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140430-30 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140430-30-UP-1733070656
+02:44:39 - BTC Waiting for market data
+02:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+02:45:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+02:45:10 - BTC PAPER DOWN closed | entry 0.62 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +190.0000 | held_to_resolution
+02:45:10 - BTC New PAPER session (KXBTC15M-26DEC140500-00, shard 2)
+02:45:10 - BTC Requesting AI analytics with 14.83 minutes remaining
+02:45:10 - BTC Requesting ANTHROPIC analysis and credit charge
+02:45:19 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1566 | tokens in/out/reasoning=9301/442/218
+02:45:19 - BTC AI reason | Candle is only 8s old and sits 0.004% below its open, so the read rests on context. 15M, 1H and 6H are all bearish: EMAs stacked down, negative MACD histograms on 15M and 1H, 15M regression_10 slope -0.135%/bar with R2 0.91, three straight red 15M closes, and 1H broke its prior 20-bar low. The 1M bounce off 46759.8 (three green bars, positive MACD histogram) and oversold readings (15M RSI 31, 1H z -2.33) pose reversal risk, but the tiebreaker of price at or below open favors DOWN.
+02:45:19 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140500-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+02:45:20 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.49 — placing PAPER order
+02:45:20 - BTC PAPER position confirmed | fill 0.49 | size 500 | simulated entry fees 0.0000 (current ask)
+02:45:20 - BTC Holding PAPER DOWN to market resolution
+02:45:20 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140445-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140445-45-DOWN-1733960671
+02:59:39 - BTC Waiting for market data
+03:00:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+03:00:02 - BTC Waiting for market data
+03:00:05 - BTC PAPER DOWN closed | entry 0.49 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +255.0000 | held_to_resolution
+03:00:05 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140500-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140500-00-DOWN-1734869234
+03:00:35 - BTC New PAPER session (KXBTC15M-26DEC140515-15, shard 2)
+03:00:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+03:00:35 - BTC Requesting ANTHROPIC analysis and credit charge
+03:00:50 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1545 | tokens in/out/reasoning=9252/825/606
+03:00:50 - BTC AI reason | Live candle is only +0.025% above open (about 0.08 of 15M ATR) with 96% of time remaining, so the lead is easily reversed. 15M, 1H and 6H are all bearish: four straight red 15M closes, 15M regression_10 slope -0.124%/bar (R2 0.88), negative and widening MACD histograms on 15M and 1H, price below all EMAs. 1M shows a lower high after the 46830 bounce, RSI 45.7, price under EMA21/55. Oversold stretch and positive adjusted spot are counter-risks, but bearish evidence outweighs.
+03:00:50 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140515-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+03:00:50 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.30 — placing PAPER order
+03:00:50 - BTC PAPER position confirmed | fill 0.30 | size 500 | simulated entry fees 0.0000 (current ask)
+03:00:50 - BTC Holding PAPER DOWN to market resolution
+03:14:36 - BTC Waiting for market data
+03:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+03:15:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+03:15:04 - BTC PAPER DOWN closed | entry 0.30 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -150.0000 | held_to_resolution
+03:15:05 - BTC New PAPER session (KXBTC15M-26DEC140530-30, shard 2)
+03:15:05 - BTC Requesting AI analytics with 14.92 minutes remaining
+03:15:05 - BTC Requesting ANTHROPIC analysis and credit charge
+03:15:15 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1524 | tokens in/out/reasoning=9262/477/285
+03:15:15 - BTC AI reason | Active candle has just opened (0.2% elapsed) and is only +0.001% above its open, so the edge is negligible. The prior 15M bar was rejected at 46907.69 and the last four closed 1M bars were red, with 1M 3- and 5-bar returns negative and price below the 1M EMA8. 15M, 1H and 6H are all bearish (RSI about 35-42, negative regression slopes, 15M and 1H MACD histograms negative). Fading bounce inside a downtrend favors a close at or below the open.
+03:15:15 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140530-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+03:15:16 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.54 — placing PAPER order
+03:15:16 - BTC PAPER position confirmed | fill 0.54 | size 500 | simulated entry fees 0.0000 (current ask)
+03:15:16 - BTC Holding PAPER DOWN to market resolution
+03:15:16 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140515-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140515-15-DOWN-1735799375
+03:29:36 - BTC Waiting for market data
+03:30:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+03:30:00 - BTC Waiting for market data
+03:30:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+03:30:10 - BTC PAPER DOWN closed | entry 0.54 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +230.0000 | held_to_resolution
+03:30:10 - BTC New PAPER session (KXBTC15M-26DEC140545-45, shard 2)
+03:30:10 - BTC Requesting AI analytics with 14.83 minutes remaining
+03:30:10 - BTC Requesting ANTHROPIC analysis and credit charge
+03:30:20 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1503 | tokens in/out/reasoning=9257/418/219
+03:30:20 - BTC AI reason | Active candle is only 1% elapsed and +0.003% above its open, a negligible body versus 15M ATR of 0.29%. All four timeframes are bearish (weighted score -4.75): 1M has four straight red bars after rejection at 46909.99, negative MACD histogram, RSI 41; 15M and 1H RSI are near 34 with negative, consistent regression slopes and price below EMAs. Nearby support at 46793/46760 and the positive adjusted spot drift are bounce risks, but bearish continuation evidence is stronger.
+03:30:20 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140545-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+03:30:21 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.37 — placing PAPER order
+03:30:21 - BTC PAPER position confirmed | fill 0.37 | size 500 | simulated entry fees 0.0000 (current ask)
+03:30:21 - BTC Holding PAPER DOWN to market resolution
+03:30:21 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140530-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140530-30-DOWN-1736664562
+03:44:39 - BTC Waiting for market data
+03:45:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+03:45:02 - BTC Waiting for market data
+03:45:02 - BTC PAPER DOWN closed | entry 0.37 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -185.0000 | held_to_resolution
+03:45:03 - BTC New PAPER session (KXBTC15M-26DEC140600-00, shard 2)
+03:45:03 - BTC Requesting AI analytics with 14.95 minutes remaining
+03:45:03 - BTC Requesting ANTHROPIC analysis and credit charge
+03:45:20 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1482 | tokens in/out/reasoning=9253/997/787
+03:45:20 - BTC AI reason | Candle is exactly at its open with 900s left. 1M momentum is bullish (RSI 62, MACD hist +9.3, 8/10 up) but gains are decelerating, 1M Bollinger z is 1.49, and price sits just under the 46910 level that rejected the prior two 15M bars. 15M, 1H and 6H are all bearish (15M RSI 39, 1H MACD hist -81), and raw and adjusted spot disagree, adding reversal weight. Evidence is near balanced, so the tiebreaker applies: equality at the open resolves DOWN.
+03:45:20 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140600-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+03:45:21 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.41 — placing PAPER order
+03:45:21 - BTC PAPER position confirmed | fill 0.41 | size 500 | simulated entry fees 0.0000 (current ask)
+03:45:21 - BTC Holding PAPER DOWN to market resolution
+03:45:21 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140545-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140545-45-DOWN-1737569718
+03:59:37 - BTC Waiting for market data
+04:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+04:00:01 - BTC Waiting for market data
+04:00:06 - BTC PAPER DOWN closed | entry 0.41 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +295.0000 | held_to_resolution
+04:00:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140600-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140600-00-DOWN-1738470125
+04:00:41 - BTC New PAPER session (KXBTC15M-26DEC140615-15, shard 2)
+04:00:41 - BTC Requesting AI analytics with 14.33 minutes remaining
+04:00:41 - BTC Requesting ANTHROPIC analysis and credit charge
+04:00:47 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1461 | tokens in/out/reasoning=9276/191/0
+04:00:47 - BTC AI reason | Price 46837.85 is below the active open 46853.75 (-0.034%) with the live bar at its low. All four timeframes are bearish (weighted score -4.75): 1M MACD histogram negative, RSI 44, negative regression slopes; 15M and 1H EMAs bearishly stacked, RSI ~35-37, 1H MACD histogram expanding negative. Adjusted spot is even lower than raw. Only 4% elapsed so reversal is possible, but momentum and regime favor a close at or below the open.
+04:00:47 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140615-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+04:00:47 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.65 — placing PAPER order
+04:00:47 - BTC PAPER position confirmed | fill 0.65 | size 500 | simulated entry fees 0.0000 (current ask)
+04:00:47 - BTC Holding PAPER DOWN to market resolution
+04:14:54 - BTC Waiting for market data
+04:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+04:15:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+04:15:06 - BTC PAPER DOWN closed | entry 0.65 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +175.0000 | held_to_resolution
+04:15:07 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140615-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140615-15-DOWN-1739396125
+04:15:07 - BTC New PAPER session (KXBTC15M-26DEC140630-30, shard 2)
+04:15:07 - BTC Requesting AI analytics with 14.88 minutes remaining
+04:15:07 - BTC Requesting ANTHROPIC analysis and credit charge
+04:15:16 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1440 | tokens in/out/reasoning=9299/410/204
+04:15:16 - BTC AI reason | Active candle is 0.6% elapsed and only 0.0012% above its open, a negligible edge versus 15M ATR of 0.28%. All four timeframes are bearish (weighted score -4.75). The prior 15M candle rejected 46968 with a large upper wick and closed red; the last 10 1M bars slope down (R2 0.87), 1M MACD histogram is negative, RSI 41.7, price sits below 1M and 15M EMAs, and adjusted spot is below raw. Support at 46820 is close, but the evidence favors a close at or below the open.
+04:15:16 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140630-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+04:15:17 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.50 — placing PAPER order
+04:15:17 - BTC PAPER position confirmed | fill 0.50 | size 500 | simulated entry fees 0.0000 (current ask)
+04:15:17 - BTC Holding PAPER DOWN to market resolution
+04:29:35 - BTC Waiting for market data
+04:30:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+04:30:00 - BTC Waiting for market data
+04:30:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+04:30:07 - BTC PAPER DOWN closed | entry 0.50 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -250.0000 | held_to_resolution
+04:30:08 - BTC New PAPER session (KXBTC15M-26DEC140645-45, shard 2)
+04:30:08 - BTC Requesting AI analytics with 14.87 minutes remaining
+04:30:08 - BTC Requesting ANTHROPIC analysis and credit charge
+04:30:20 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1419 | tokens in/out/reasoning=9274/577/357
+04:30:20 - BTC AI reason | Candle just opened (0.8% elapsed) with price 0.0087% below open. 1M upswing is fading: last 3-bar return -0.026% after a stall at 46914, near the top of the recent 15M range (46800-46930) where prior candles were rejected. Adjusted spot sits 0.07% below raw with a negative regression slope (R2 0.80). 1H and 6H regimes are bearish (EMAs stacked down, RSI 37/42, 1H MACD histogram negative). 1M MACD/RSI are bullish, but evidence is near balanced and the tiebreaker favors DOWN.
+04:30:20 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140645-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+04:30:21 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.64 — placing PAPER order
+04:30:21 - BTC PAPER position confirmed | fill 0.64 | size 500 | simulated entry fees 0.0000 (current ask)
+04:30:21 - BTC Holding PAPER DOWN to market resolution
+04:30:21 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140630-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140630-30-DOWN-1740266000
+04:44:34 - BTC Waiting for market data
+04:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+04:45:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+04:45:09 - BTC PAPER DOWN closed | entry 0.64 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +180.0000 | held_to_resolution
+04:45:09 - BTC New PAPER session (KXBTC15M-26DEC140700-00, shard 2)
+04:45:09 - BTC Requesting AI analytics with 14.85 minutes remaining
+04:45:09 - BTC Requesting ANTHROPIC analysis and credit charge
+04:45:22 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1398 | tokens in/out/reasoning=9272/654/448
+04:45:22 - BTC AI reason | Only 0.8% of the candle has elapsed and price is just 0.006% above the open, negligible against a 15M ATR of 0.28%. 1M, 1H and 6H are all bearish (weighted trend score -3.25): price sits below EMA 8/21/55 on each, the 1M MACD histogram is negative and the 1H histogram is -83.5. The prior 15M bar closed red with a new low at 46726.88. The last 1M bounce and the slightly positive 15M MACD histogram are weaker counter-evidence, so DOWN is a modest lean.
+04:45:22 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140700-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+04:45:23 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.54 — placing PAPER order
+04:45:23 - BTC PAPER position confirmed | fill 0.54 | size 500 | simulated entry fees 0.0000 (current ask)
+04:45:23 - BTC Holding PAPER DOWN to market resolution
+04:45:23 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140645-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140645-45-DOWN-1741169562
+04:59:40 - BTC Waiting for market data
+05:00:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+05:00:00 - BTC Waiting for market data
+05:00:11 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140700-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140700-00-DOWN-1742071828
+05:00:12 - BTC PAPER DOWN closed | entry 0.54 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -270.0000 | held_to_resolution
+05:00:36 - BTC New PAPER session (KXBTC15M-26DEC140715-15, shard 2)
+05:00:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+05:00:36 - BTC Requesting ANTHROPIC analysis and credit charge
+05:00:42 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1385 | tokens in/out/reasoning=9262/192/0
+05:00:42 - BTC AI reason | Price 46843.14 is 0.049% below the 46866.05 open with the live bar at its low (range_position 0) after three straight red 1-minute bars rejecting 46932. 1M 3- and 5-bar returns are negative, RSI 46, price below EMA8/21. 15M RSI 40 and below EMAs; 1H and 6H regimes bearish (cross-timeframe bearish_majority, score -2.25). Only 4% elapsed so reversal is possible, but momentum and regime favor a close at or below open.
+05:00:42 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140715-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+05:00:43 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.69 — placing PAPER order
+05:00:43 - BTC PAPER position confirmed | fill 0.69 | size 500 | simulated entry fees 0.0000 (current ask)
+05:00:43 - BTC Holding PAPER DOWN to market resolution
+05:14:39 - BTC Waiting for market data
+05:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+05:15:00 - BTC Waiting for market data
+05:15:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+05:15:05 - BTC PAPER DOWN closed | entry 0.69 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +155.0000 | held_to_resolution
+05:15:05 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140715-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140715-15-DOWN-1742991953
+05:15:06 - BTC New PAPER session (KXBTC15M-26DEC140730-30, shard 2)
+05:15:06 - BTC Requesting AI analytics with 14.92 minutes remaining
+05:15:06 - BTC Requesting ANTHROPIC analysis and credit charge
+05:15:14 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1356 | tokens in/out/reasoning=9287/332/120
+05:15:14 - BTC AI reason | Candle just opened (0.6% elapsed) with price 0.0053% below open. All four timeframes bearish (weighted score -4). 1M momentum is persistently negative: up-ratio 0.1, regression_20 slope -0.0187%/bar with R2 0.86, MACD histogram -5.9, price below EMA 8/21/55, broke prior 20-bar low. Prior 15M bar closed at its low; 1H MACD histogram expanding negative. Nearby support at 46726.88 and RSI ~32 pose some bounce risk, but continuation evidence dominates.
+05:15:14 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140730-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+05:15:14 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.45 — placing PAPER order
+05:15:14 - BTC PAPER position confirmed | fill 0.45 | size 500 | simulated entry fees 0.0000 (current ask)
+05:15:14 - BTC Holding PAPER DOWN to market resolution
+05:29:36 - BTC Waiting for market data
+05:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+05:30:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+05:30:08 - BTC PAPER DOWN closed | entry 0.45 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -225.0000 | held_to_resolution
+05:30:09 - BTC New PAPER session (KXBTC15M-26DEC140745-45, shard 2)
+05:30:09 - BTC Requesting AI analytics with 14.85 minutes remaining
+05:30:09 - BTC Requesting ANTHROPIC analysis and credit charge
+05:30:23 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=1335 | tokens in/out/reasoning=9272/718/514
+05:30:23 - BTC AI reason | Candle just opened (under 1% elapsed) with price marginally above open (+0.006%). 1-minute pressure is bullish: EMA 8>21, RSI 56, positive MACD histogram, up-ratio 0.7, positive 5/10/20-bar returns, break of prior 20-bar high, last bar closing at its high. 15M MACD histogram is positive and adjusted spot sits above raw. 1H/6H regime is bearish and 15M bars have alternated in a range, so evidence is near balanced; the tiebreaker (price above open) favors UP.
+05:30:23 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140745-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+05:30:23 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.55 — placing PAPER order
+05:30:23 - BTC PAPER position confirmed | fill 0.55 | size 500 | simulated entry fees 0.0000 (current ask)
+05:30:23 - BTC Holding PAPER UP to market resolution
+05:30:24 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140730-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140730-30-DOWN-1743863046
+05:44:39 - BTC Waiting for market data
+05:45:01 - BTC PAPER UP held to resolution | PnL settlement pending
+05:45:01 - BTC Waiting for market data
+05:45:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+05:45:07 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140745-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140745-45-UP-1744772484
+05:45:08 - BTC PAPER UP closed | entry 0.55 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -275.0000 | held_to_resolution
+05:45:08 - BTC New PAPER session (KXBTC15M-26DEC140800-00, shard 2)
+05:45:08 - BTC Requesting AI analytics with 14.87 minutes remaining
+05:45:08 - BTC Requesting ANTHROPIC analysis and credit charge
+05:45:18 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1314 | tokens in/out/reasoning=9314/536/322
+05:45:18 - BTC AI reason | Candle is only ~1% elapsed with price marginally below open (-0.0026%), so evidence is nearly balanced. Last three 1-minute bars closed red with EMA8 below EMA21 and RSI 46.6. 15M, 1H and 6H are all bearish (RSI 39/35/41, negative regression slopes, price below EMAs, 1H MACD histogram negative). Offsetting: adjusted spot sits above raw, 1M and 15M MACD histograms are positive, and support at 46726.9 is near. Tiebreaker of price at or below open resolves DOWN.
+05:45:18 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140800-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+05:45:19 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.48 — placing PAPER order
+05:45:19 - BTC PAPER position confirmed | fill 0.48 | size 500 | simulated entry fees 0.0000 (current ask)
+05:45:19 - BTC Holding PAPER DOWN to market resolution
+05:59:35 - BTC Waiting for market data
+06:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+06:00:02 - BTC Waiting for market data
+06:00:04 - BTC PAPER DOWN closed | entry 0.48 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -240.0000 | held_to_resolution
+06:00:07 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140800-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140800-00-DOWN-1745667640
+06:00:34 - BTC New PAPER session (KXBTC15M-26DEC140815-15, shard 2)
+06:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+06:00:34 - BTC Requesting ANTHROPIC analysis and credit charge
+06:00:40 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1293 | tokens in/out/reasoning=9320/219/0
+06:00:40 - BTC AI reason | Only 3.8% of the candle elapsed with price 0.0048% below open, so the body is negligible. Evidence leans bearish: the prior 15M bar spiked to 46900 and was fully rejected back to ~46795; 1M 10-bar slope is negative (R2 0.70), MACD histogram negative, price below 1M EMAs, RSI 45. All four timeframes are bearish (1H RSI 35, strong downtrend R2 0.89). 15M MACD histogram positive and nearby support at 46727 are minor offsets. Tiebreaker (at/below open) also favors DOWN.
+06:00:40 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140815-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+06:00:41 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.47 — placing PAPER order
+06:00:41 - BTC PAPER position confirmed | fill 0.47 | size 500 | simulated entry fees 0.0000 (current ask)
+06:00:41 - BTC Holding PAPER DOWN to market resolution
+06:14:48 - BTC Waiting for market data
+06:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+06:15:01 - BTC Waiting for market data
+06:15:05 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140815-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140815-15-DOWN-1746589984
+06:15:06 - BTC PAPER DOWN closed | entry 0.47 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +265.0000 | held_to_resolution
+06:15:36 - BTC New PAPER session (KXBTC15M-26DEC140830-30, shard 2)
+06:15:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+06:15:36 - BTC Requesting ANTHROPIC analysis and credit charge
+06:15:45 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1272 | tokens in/out/reasoning=9317/415/198
+06:15:45 - BTC AI reason | Price 46745.63 is 0.038% below the active open 46763.58 with only 3.7% of the candle elapsed, so the gap is small versus 15M ATR (0.27%) and reversible. Background is bearish: 15M, 1H and 6H trend scores negative, price below EMA 8/21/55 on each, 1H MACD histogram negative, RSI 34-41. The 1M bounce from 46673.88 is fading, with the live bar sitting at its low and raw spot regression negative (R2 0.99). Balance of evidence and the distance-from-open tiebreaker favor DOWN.
+06:15:45 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140830-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+06:15:45 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.55 — placing PAPER order
+06:15:45 - BTC PAPER position confirmed | fill 0.55 | size 500 | simulated entry fees 0.0000 (current ask)
+06:15:45 - BTC Holding PAPER DOWN to market resolution
+06:29:37 - BTC Waiting for market data
+06:30:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+06:30:00 - BTC Waiting for market data
+06:30:05 - BTC PAPER DOWN closed | entry 0.55 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -275.0000 | held_to_resolution
+06:30:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140830-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140830-30-DOWN-1747494328
+06:30:35 - BTC New PAPER session (KXBTC15M-26DEC140845-45, shard 2)
+06:30:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+06:30:35 - BTC Requesting ANTHROPIC analysis and credit charge
+06:30:50 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1251 | tokens in/out/reasoning=9299/812/607
+06:30:50 - BTC AI reason | Only 3.8% of the candle has elapsed and price is just +0.016% above open, tiny versus 15M ATR of 0.28%. The 1M rally stalled at 46886 with two red bars, 3-bar return is negative, and adjusted spot 1- and 5-bar returns are negative. 15M bars have alternated red/green in a 46675-46930 range with price now near the upper end, and the 1H and 6H regimes are bearish (price below EMAs, 1H MACD histogram negative). Mean reversion below the open looks slightly more likely than continuation.
+06:30:50 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140845-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+06:30:50 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.30 — placing PAPER order
+06:30:50 - BTC PAPER position confirmed | fill 0.30 | size 500 | simulated entry fees 0.0000 (current ask)
+06:30:50 - BTC Holding PAPER DOWN to market resolution
+06:44:35 - BTC Waiting for market data
+06:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+06:45:00 - BTC Waiting for market data
+06:45:06 - BTC PAPER DOWN closed | entry 0.30 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -150.0000 | held_to_resolution
+06:45:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140845-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC140845-45-DOWN-1748399406
+06:45:36 - BTC New PAPER session (KXBTC15M-26DEC140900-00, shard 2)
+06:45:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+06:45:36 - BTC Requesting ANTHROPIC analysis and credit charge
+06:45:44 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1230 | tokens in/out/reasoning=9293/349/149
+06:45:45 - BTC AI reason | Price is 0.0037% below the active open with 96% of the candle remaining, so evidence is nearly balanced and the tiebreaker points DOWN. 1M MACD histogram is negative and the 10-bar slope is slightly negative after a sharp rejection from 46949.5. Price sits just under the 15M EMA21 (46908) after two green 15M bars in a choppy, alternating range. 1H and 6H regimes are bearish (EMA ordering, 1H RSI 38, negative 1H MACD histogram), limiting upside continuation.
+06:45:45 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140900-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+06:45:45 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.51 — placing PAPER order
+06:45:45 - BTC PAPER position confirmed | fill 0.51 | size 500 | simulated entry fees 0.0000 (current ask)
+06:45:45 - BTC Holding PAPER DOWN to market resolution
+06:59:45 - BTC Waiting for market data
+07:00:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+07:00:02 - BTC Waiting for market data
+07:00:02 - BTC PAPER DOWN closed | entry 0.51 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +245.0000 | held_to_resolution
+07:00:05 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140900-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140900-00-DOWN-1749294140
+07:00:33 - BTC New PAPER session (KXBTC15M-26DEC140915-15, shard 2)
+07:00:33 - BTC Requesting AI analytics with 14.45 minutes remaining
+07:00:33 - BTC Requesting ANTHROPIC analysis and credit charge
+07:00:44 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1209 | tokens in/out/reasoning=9279/470/266
+07:00:44 - BTC AI reason | Price is 0.0456% below the active open with the live bar at its low only 3.6% into the candle. 1M pressure is bearish: six straight red bars, 10-bar slope -0.038%/bar at R2 0.90, RSI 38.6, negative MACD histogram, break of the prior 20-bar low. The prior 15M bar rejected 47032 and closed at its low. Adjusted spot sits below raw, and 1H/6H regimes are bearish. Mean-reversion risk (1M z -1.73, choppy 15M sequence) is outweighed.
+07:00:44 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140915-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+07:00:45 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.66 — placing PAPER order
+07:00:45 - BTC PAPER position confirmed | fill 0.66 | size 500 | simulated entry fees 0.0000 (current ask)
+07:00:45 - BTC Holding PAPER DOWN to market resolution
+07:14:37 - BTC Waiting for market data
+07:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+07:15:01 - BTC Waiting for market data
+07:15:04 - BTC PAPER DOWN closed | entry 0.66 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +170.0000 | held_to_resolution
+07:15:05 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140915-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140915-15-DOWN-1750193671
+07:15:36 - BTC New PAPER session (KXBTC15M-26DEC140930-30, shard 2)
+07:15:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+07:15:36 - BTC Requesting ANTHROPIC analysis and credit charge
+07:15:44 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1188 | tokens in/out/reasoning=9295/363/142
+07:15:44 - BTC AI reason | Price 46862.64 sits below the 46869.22 open (-0.014%) with the candle only ~4% elapsed and the live bar at its low. 1-minute pressure is negative: last bars red, 3- and 5-bar returns -0.106% and -0.065%, price below EMA 8/21/55, RSI 45. Raw and adjusted spot regressions slope down, with adjusted below raw. 1H and 6H regimes are bearish (RSI 37/42, EMAs stacked down). 15M is mixed with a positive MACD histogram, not enough to offset; the tiebreaker also points DOWN.
+07:15:44 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140930-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+07:15:45 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.60 — placing PAPER order
+07:15:45 - BTC PAPER position confirmed | fill 0.60 | size 500 | simulated entry fees 0.0000 (current ask)
+07:15:45 - BTC Holding PAPER DOWN to market resolution
+07:29:47 - BTC Waiting for market data
+07:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+07:30:01 - BTC Waiting for market data
+07:30:11 - BTC PAPER DOWN closed | entry 0.60 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +200.0000 | held_to_resolution
+07:30:12 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140930-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140930-30-DOWN-1751093625
+07:30:35 - BTC New PAPER session (KXBTC15M-26DEC140945-45, shard 2)
+07:30:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+07:30:35 - BTC Requesting ANTHROPIC analysis and credit charge
+07:30:48 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1167 | tokens in/out/reasoning=9300/644/429
+07:30:48 - BTC AI reason | Live candle is only +0.013% above its open with 96% of time remaining, negligible versus 15M ATR of 0.27%. 1M trend is bearish (EMA 8<21<55, RSI 39.7, MACD histogram negative, 20-bar slope negative with R2 0.74), the last three 15M candles closed red, and 1H and 6H regimes are bearish (1H RSI 35.9, MACD histogram expanding negative). The two-bar 1M bounce off 46772 support and positive 15M MACD histogram are weaker counter-evidence, so continuation lower is favoured.
+07:30:48 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140945-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+07:30:49 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.36 — placing PAPER order
+07:30:49 - BTC PAPER position confirmed | fill 0.36 | size 500 | simulated entry fees 0.0000 (current ask)
+07:30:49 - BTC Holding PAPER DOWN to market resolution
+07:44:37 - BTC Waiting for market data
+07:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+07:45:01 - BTC Waiting for market data
+07:45:04 - BTC PAPER DOWN closed | entry 0.36 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +320.0000 | held_to_resolution
+07:45:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC140945-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC140945-45-DOWN-1751997718
+07:45:36 - BTC New PAPER session (KXBTC15M-26DEC141000-00, shard 2)
+07:45:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+07:45:36 - BTC Requesting ANTHROPIC analysis and credit charge
+07:45:51 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=1146 | tokens in/out/reasoning=9288/813/619
+07:45:51 - BTC AI reason | Evidence is nearly balanced, so the tiebreaker applies: price is 0.051% above the open (46752.30 vs 46728.39) with the live bar at its high and no upper wick. Price sits just above the 46674-46730 support zone that held repeatedly, adjusted spot is above raw (+0.068%), and 15M MACD histogram is positive. Against this: all four timeframes are bearish, 1M momentum fell sharply over the prior five bars, and only 4% of the candle has elapsed, so the small body is readily reversible.
+07:45:51 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141000-00 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+07:45:52 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.56 — placing PAPER order
+07:45:52 - BTC PAPER position confirmed | fill 0.56 | size 500 | simulated entry fees 0.0000 (current ask)
+07:45:52 - BTC Holding PAPER UP to market resolution
+07:59:39 - BTC Waiting for market data
+08:00:01 - BTC PAPER UP held to resolution | PnL settlement pending
+08:00:01 - BTC Waiting for market data
+08:00:11 - BTC PAPER UP closed | entry 0.56 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -280.0000 | held_to_resolution
+08:00:13 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141000-00 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141000-00-UP-1752900531
+08:00:34 - BTC New PAPER session (KXBTC15M-26DEC141015-15, shard 2)
+08:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+08:00:34 - BTC Requesting ANTHROPIC analysis and credit charge
+08:00:48 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1125 | tokens in/out/reasoning=9257/757/538
+08:00:48 - BTC AI reason | Price is only +0.018% above the open with 96% of the candle remaining, a lead far smaller than 15M ATR (0.29%) and easily reversed. All four timeframes are bearish (weighted score -4.75): five consecutive red 15M closes, price below EMA 8/21/55 on every timeframe, negative 1M and 1H MACD histograms, RSI 33-38. The latest 1M bounce to 46700 was rejected back to 46611 support. A 15M Bollinger z of -2.22 and firmer adjusted spot pose mean-reversion risk, but the downtrend outweighs it.
+08:00:48 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141015-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+08:00:48 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.40 — placing PAPER order
+08:00:48 - BTC PAPER position confirmed | fill 0.40 | size 500 | simulated entry fees 0.0000 (current ask)
+08:00:48 - BTC Holding PAPER DOWN to market resolution
+08:14:45 - BTC Waiting for market data
+08:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+08:15:03 - BTC Waiting for prior-session PnL settlement before starting the next session
+08:15:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141015-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141015-15-DOWN-1753797265
+08:15:06 - BTC PAPER DOWN closed | entry 0.40 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -200.0000 | held_to_resolution
+08:15:07 - BTC New PAPER session (KXBTC15M-26DEC141030-30, shard 2)
+08:15:07 - BTC Requesting AI analytics with 14.88 minutes remaining
+08:15:07 - BTC Requesting ANTHROPIC analysis and credit charge
+08:15:18 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1104 | tokens in/out/reasoning=9292/510/292
+08:15:18 - BTC AI reason | Candle is only 7s old and just +0.007% above open, negligible versus 15M ATR of 0.31%. The prior 15M bar rejected 46936 and closed at 46822, leaving a large upper wick. 1M shows lower highs, a negative 10-bar slope (R2 0.79), negative MACD histogram and price below EMA8. 1H and 6H regimes are bearish (EMA ordering, RSI 39/42, 1H MACD histogram negative). Offsetting: positive 15M MACD histogram and adjusted spot slightly above raw. Balance favors fade to at or below open.
+08:15:18 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141030-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+08:15:18 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.52 — placing PAPER order
+08:15:18 - BTC PAPER position confirmed | fill 0.52 | size 500 | simulated entry fees 0.0000 (current ask)
+08:15:18 - BTC Holding PAPER DOWN to market resolution
+08:29:42 - BTC Waiting for market data
+08:30:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+08:30:00 - BTC Waiting for market data
+08:30:05 - BTC PAPER DOWN closed | entry 0.52 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -260.0000 | held_to_resolution
+08:30:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141030-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141030-30-DOWN-1754667015
+08:30:40 - BTC New PAPER session (KXBTC15M-26DEC141045-45, shard 2)
+08:30:40 - BTC Requesting AI analytics with 14.33 minutes remaining
+08:30:40 - BTC Requesting ANTHROPIC analysis and credit charge
+08:30:51 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1083 | tokens in/out/reasoning=9277/486/269
+08:30:51 - BTC AI reason | Only 4.6% elapsed and price sits marginally below the open (-0.0007%), at the low of the live bar with an upper wick. Prior 15m candle was a ~2x ATR surge leaving 15m Bollinger z at 2.54, just under 20-bar resistance 47169.57, which already rejected once. Adjusted spot is 0.065% below raw with negative 20-bar slope, and 1H/6H regimes remain bearish. 1m momentum is bullish but MACD histogram is thin. Evidence is near balanced; the tiebreaker (at/below open) resolves DOWN.
+08:30:51 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141045-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+08:30:51 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.55 — placing PAPER order
+08:30:51 - BTC PAPER position confirmed | fill 0.55 | size 500 | simulated entry fees 0.0000 (current ask)
+08:30:51 - BTC Holding PAPER DOWN to market resolution
+08:44:38 - BTC Waiting for market data
+08:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+08:45:01 - BTC Waiting for market data
+08:45:04 - BTC PAPER DOWN closed | entry 0.55 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +225.0000 | held_to_resolution
+08:45:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141045-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141045-45-DOWN-1755600046
+08:45:41 - BTC New PAPER session (KXBTC15M-26DEC141100-00, shard 2)
+08:45:41 - BTC Requesting AI analytics with 14.32 minutes remaining
+08:45:41 - BTC Requesting ANTHROPIC analysis and credit charge
+08:45:51 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1062 | tokens in/out/reasoning=9256/434/232
+08:45:51 - BTC AI reason | Price is 0.064% below the active open (47119.75 vs 47149.79) with the live bar sitting at its low. Repeated rejections near 47170-47175 resistance, 15M Bollinger z of 1.92 is stretched, 1M MACD histogram is negative, adjusted spot is below raw, and 1H/6H regimes are bearish. The 15M bullish momentum is offsetting, but with evidence near balanced the tiebreaker (price below the open) favors DOWN, though the gap is small versus 15M ATR and most of the candle remains.
+08:45:51 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141100-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+08:45:52 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.61 — placing PAPER order
+08:45:52 - BTC PAPER position confirmed | fill 0.61 | size 500 | simulated entry fees 0.0000 (current ask)
+08:45:52 - BTC Holding PAPER DOWN to market resolution
+08:59:39 - BTC Waiting for market data
+09:00:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+09:00:02 - BTC Waiting for market data
+09:00:02 - BTC PAPER DOWN closed | entry 0.61 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +195.0000 | held_to_resolution
+09:00:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141100-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141100-00-DOWN-1756500515
+09:00:35 - BTC New PAPER session (KXBTC15M-26DEC141115-15, shard 2)
+09:00:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+09:00:35 - BTC Requesting ANTHROPIC analysis and credit charge
+09:00:47 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1041 | tokens in/out/reasoning=9261/587/372
+09:00:48 - BTC AI reason | Evidence is nearly balanced, so the tiebreaker applies: price is 0.027% below the active open with 3.8% of the candle elapsed, and the live bar sits at its low. 1M EMA8 is below EMA21, MACD histogram is negative, RSI is 47, and the 20-bar slope is negative; price stalled under 1M EMA21 after the bounce off 46883. Adjusted spot is 0.048% below raw. 1H and 6H regimes are bearish and the last two 15M bars closed red. The 15M bullish MACD and prior lower wick are insufficient offset.
+09:00:48 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141115-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+09:00:48 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.55 — placing PAPER order
+09:00:48 - BTC PAPER position confirmed | fill 0.55 | size 500 | simulated entry fees 0.0000 (current ask)
+09:00:48 - BTC Holding PAPER DOWN to market resolution
+09:14:47 - BTC Waiting for market data
+09:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+09:15:00 - BTC Waiting for market data
+09:15:12 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141115-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141115-15-DOWN-1757396953
+09:15:12 - BTC PAPER DOWN closed | entry 0.55 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -275.0000 | held_to_resolution
+09:15:36 - BTC New PAPER session (KXBTC15M-26DEC141130-30, shard 2)
+09:15:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+09:15:36 - BTC Requesting ANTHROPIC analysis and credit charge
+09:15:46 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=1020 | tokens in/out/reasoning=9249/471/287
+09:15:46 - BTC AI reason | Price is 0.05% above the active open (47119.10 vs 47095.59) with the live bar at its high, but only 4% of the candle has elapsed and the lead is small against 15M ATR of 0.36%. 1M and 15M momentum are bullish (EMA 8>21, positive MACD histograms, RSI 59 and 57). Against this, 1H and 6H are bearish and resistance at 47156-47175 is close. Evidence is mixed, so the tiebreaker (price above open) favors UP.
+09:15:46 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141130-30 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+09:15:46 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.60 — placing PAPER order
+09:15:46 - BTC PAPER position confirmed | fill 0.60 | size 500 | simulated entry fees 0.0000 (current ask)
+09:15:46 - BTC Holding PAPER UP to market resolution
+09:29:36 - BTC Waiting for market data
+09:30:00 - BTC PAPER UP held to resolution | PnL settlement pending
+09:30:00 - BTC Waiting for market data
+09:30:03 - BTC PAPER UP closed | entry 0.60 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -300.0000 | held_to_resolution
+09:30:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141130-30 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141130-30-UP-1758295250
+09:30:40 - BTC New PAPER session (KXBTC15M-26DEC141145-45, shard 2)
+09:30:40 - BTC Requesting AI analytics with 14.33 minutes remaining
+09:30:40 - BTC Requesting ANTHROPIC analysis and credit charge
+09:30:50 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=999 | tokens in/out/reasoning=9249/477/275
+09:30:50 - BTC AI reason | Price is 0.088% above the active open (47006.28 vs 46964.96) with the live bar at its high and no upper wick. Three consecutive green 1-minute bars rebound from 46926 support; 15M MACD histogram is positive, RSI 52, and EMA 8 is above EMA 21. Against this, 1M MACD/EMAs and the 1H/6H regimes are bearish, and the lead is small versus 15M ATR (0.37%) with 861s left. Evidence is nearly balanced, so the tiebreaker of price above the open favors UP.
+09:30:50 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141145-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+09:30:50 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.64 — placing PAPER order
+09:30:50 - BTC PAPER position confirmed | fill 0.64 | size 500 | simulated entry fees 0.0000 (current ask)
+09:30:50 - BTC Holding PAPER UP to market resolution
+09:44:35 - BTC Waiting for market data
+09:45:01 - BTC PAPER UP held to resolution | PnL settlement pending
+09:45:01 - BTC Waiting for market data
+09:45:03 - BTC PAPER UP closed | entry 0.64 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -320.0000 | held_to_resolution
+09:45:05 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141145-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141145-45-UP-1759199187
+09:45:36 - BTC New PAPER session (KXBTC15M-26DEC141200-00, shard 2)
+09:45:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+09:45:36 - BTC Requesting ANTHROPIC analysis and credit charge
+09:45:45 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=978 | tokens in/out/reasoning=9291/359/152
+09:45:45 - BTC AI reason | Price 46738.71 is slightly below the 46742.20 open with 866s left. 1M momentum is strongly bearish: last three closed bars red closing at lows, regression slope negative (R2 0.78), MACD histogram -13.1, EMA 8<21<55, prior 20-bar low broken. Adjusted spot 46715 sits below raw. 1H and 6H regimes are bearish (alignment bearish_majority, score -3.25). Oversold 1M RSI 24 and z -1.95 pose bounce risk, but no rejection wick is visible yet.
+09:45:45 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141200-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+09:45:45 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.60 — placing PAPER order
+09:45:45 - BTC PAPER position confirmed | fill 0.60 | size 500 | simulated entry fees 0.0000 (current ask)
+09:45:45 - BTC Holding PAPER DOWN to market resolution
+09:59:37 - BTC Waiting for market data
+10:00:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+10:00:03 - BTC Waiting for market data
+10:00:10 - BTC PAPER DOWN closed | entry 0.60 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -300.0000 | held_to_resolution
+10:00:11 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141200-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141200-00-DOWN-1760094156
+10:00:34 - BTC New PAPER session (KXBTC15M-26DEC141215-15, shard 2)
+10:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+10:00:34 - BTC Requesting ANTHROPIC analysis and credit charge
+10:00:49 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=957 | tokens in/out/reasoning=9303/743/547
+10:00:49 - BTC AI reason | Evidence is nearly balanced, so the tiebreaker applies: price 46820.50 is below the 46827.64 open (-0.015%) with 865s left. The 1m rebound of eight green bars from 46516 is fading: the last bar had a small body and upper wick, and the live bar is trading near its low. Overhead sit the 1m EMA55 (46846) and 15m EMA8/21 (46883/46899). 15M, 1H and 6H trends are bearish (cross-timeframe score -1.5), which constrains the bounce.
+10:00:49 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141215-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+10:00:50 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.63 — placing PAPER order
+10:00:50 - BTC PAPER position confirmed | fill 0.63 | size 500 | simulated entry fees 0.0000 (current ask)
+10:00:50 - BTC Holding PAPER DOWN to market resolution
+10:14:35 - BTC Waiting for market data
+10:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+10:15:02 - BTC Waiting for market data
+10:15:04 - BTC PAPER DOWN closed | entry 0.63 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +185.0000 | held_to_resolution
+10:15:08 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141215-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141215-15-DOWN-1760998515
+10:15:39 - BTC New PAPER session (KXBTC15M-26DEC141230-30, shard 2)
+10:15:39 - BTC Requesting AI analytics with 14.35 minutes remaining
+10:15:39 - BTC Requesting ANTHROPIC analysis and credit charge
+10:15:50 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=936 | tokens in/out/reasoning=9265/516/313
+10:15:50 - BTC AI reason | Live candle is only +0.025% above its open with 4% elapsed and 861s left; that ~11.5 point body is negligible against 15M ATR of ~186. All four timeframes are bearish (weighted score -4.75): 1M EMAs bearishly stacked, 1M regression_20 slope negative with R2 0.75, RSI ~41, MACD histograms negative on 1M/15M/1H. Prior 15M bar closed red near its low, and adjusted spot sits below raw with a negative slope. The small bounce looks more likely to fade than hold.
+10:15:50 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141230-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+10:15:50 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.50 — placing PAPER order
+10:15:50 - BTC PAPER position confirmed | fill 0.50 | size 500 | simulated entry fees 0.0000 (current ask)
+10:15:50 - BTC Holding PAPER DOWN to market resolution
+10:29:36 - BTC Waiting for market data
+10:30:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+10:30:00 - BTC Waiting for market data
+10:30:05 - BTC PAPER DOWN closed | entry 0.50 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +250.0000 | held_to_resolution
+10:30:05 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141230-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141230-30-DOWN-1761899171
+10:30:35 - BTC New PAPER session (KXBTC15M-26DEC141245-45, shard 2)
+10:30:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+10:30:35 - BTC Requesting ANTHROPIC analysis and credit charge
+10:30:45 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=915 | tokens in/out/reasoning=9293/384/183
+10:30:45 - BTC AI reason | Price is only +0.009% above the open with 96% of the candle remaining, negligible versus 15M ATR of ~183. All four timeframes are bearish (weighted score -4.75): 15M 10-bar regression slope -0.145%/bar with R2 0.91, two consecutive red 15M bars, negative MACD histograms on 1M/15M/1H, RSI near 37-41, price below EMA 8/21/55. The 1M bounce off 46600 is weak after rejection at 46733. Bearish continuation outweighs the tiny positive body.
+10:30:45 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141245-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+10:30:46 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.43 — placing PAPER order
+10:30:46 - BTC PAPER position confirmed | fill 0.43 | size 500 | simulated entry fees 0.0000 (current ask)
+10:30:46 - BTC Holding PAPER DOWN to market resolution
+10:44:35 - BTC Waiting for market data
+10:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+10:45:01 - BTC Waiting for market data
+10:45:08 - BTC PAPER DOWN closed | entry 0.43 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -215.0000 | held_to_resolution
+10:45:11 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141245-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141245-45-DOWN-1762794640
+10:45:36 - BTC New PAPER session (KXBTC15M-26DEC141300-00, shard 2)
+10:45:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+10:45:36 - BTC Requesting ANTHROPIC analysis and credit charge
+10:45:45 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=894 | tokens in/out/reasoning=9278/391/197
+10:45:45 - BTC AI reason | Price is 0.033% below the active open with only 3.8% of the candle elapsed, so the body is small and reversible. Still, 1m momentum has turned down (3-bar -0.13%, 5-bar -0.12%, last bars closing at their lows, price below EMA8) after rejection near 46823. 15M, 1H and 6H are bearish (EMA ordering, negative MACD on 15M/1H, RSI below 50), cross-timeframe alignment is bearish majority. The below-open tiebreaker also points DOWN.
+10:45:45 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141300-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+10:45:45 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.60 — placing PAPER order
+10:45:45 - BTC PAPER position confirmed | fill 0.60 | size 500 | simulated entry fees 0.0000 (current ask)
+10:45:45 - BTC Holding PAPER DOWN to market resolution
+10:59:46 - BTC Waiting for market data
+11:00:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+11:00:02 - BTC Waiting for market data
+11:00:05 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141300-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141300-00-DOWN-1763694328
+11:00:07 - BTC PAPER DOWN closed | entry 0.60 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +200.0000 | held_to_resolution
+11:00:31 - BTC New PAPER session (KXBTC15M-26DEC141315-15, shard 2)
+11:00:31 - BTC Requesting AI analytics with 14.48 minutes remaining
+11:00:31 - BTC Requesting ANTHROPIC analysis and credit charge
+11:00:38 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=881 | tokens in/out/reasoning=9262/357/148
+11:00:38 - BTC AI reason | Price 46504.15 is slightly below the 46505.44 open with 3% of the candle elapsed. The 1M shows 14 consecutive red bars closing at lows, regression R2 0.96 negative, MACD histogram -22.8, up-ratio 0, and a break of the prior 20-bar low. 15M, 1H and 6H are all bearish (EMAs stacked down, negative MACD, RSI 35-40). 1M RSI 21 and z -1.69 flag bounce risk, but no rejection wick or fading acceleration is visible, so continuation is favored.
+11:00:38 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141315-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+11:00:39 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.47 — placing PAPER order
+11:00:39 - BTC PAPER position confirmed | fill 0.47 | size 500 | simulated entry fees 0.0000 (current ask)
+11:00:39 - BTC Holding PAPER DOWN to market resolution
+11:14:52 - BTC Waiting for market data
+11:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+11:15:01 - BTC Waiting for market data
+11:15:08 - BTC PAPER DOWN closed | entry 0.47 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +265.0000 | held_to_resolution
+11:15:10 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141315-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141315-15-DOWN-1764587843
+11:15:42 - BTC New PAPER session (KXBTC15M-26DEC141330-30, shard 2)
+11:15:42 - BTC Requesting AI analytics with 14.30 minutes remaining
+11:15:42 - BTC Requesting ANTHROPIC analysis and credit charge
+11:15:50 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=852 | tokens in/out/reasoning=9275/209/0
+11:15:50 - BTC AI reason | Price 46458.26 is 0.031% below the active open 46472.62 with the live bar at its low. All four timeframes are bearish (weighted score -4.25): 15M EMA 8<21<55, MACD histogram -40.6, RSI 37.7, last two 15M bars red, 1H broke prior 20-bar low. 1M momentum shows a failed bounce from 46566 with four of the last five closed bars red and raw spot regression negative with R2 0.98. Only 5% elapsed so reversal is possible, but nearby support at 46442 is the sole counterweight.
+11:15:50 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141330-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+11:15:50 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.58 — placing PAPER order
+11:15:50 - BTC PAPER position confirmed | fill 0.58 | size 500 | simulated entry fees 0.0000 (current ask)
+11:15:50 - BTC Holding PAPER DOWN to market resolution
+11:29:37 - BTC Waiting for market data
+11:30:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+11:30:00 - BTC Waiting for market data
+11:30:11 - BTC PAPER DOWN closed | entry 0.58 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -290.0000 | held_to_resolution
+11:30:12 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141330-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141330-30-DOWN-1765499281
+11:30:36 - BTC New PAPER session (KXBTC15M-26DEC141345-45, shard 2)
+11:30:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+11:30:36 - BTC Requesting ANTHROPIC analysis and credit charge
+11:30:48 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=831 | tokens in/out/reasoning=9261/607/400
+11:30:48 - BTC AI reason | Evidence is nearly balanced, so the tiebreaker applies: price is 0.032% above the open (46603.21 vs 46588.08) with the live bar at its high, though only 4% elapsed and the body is tiny versus 15M ATR of 183. 1M momentum supports UP: RSI 57.6, positive MACD histogram, EMA8 above EMA21, 20-bar slope positive (R2 0.77), adjusted spot 46613 above the open. Against: 15M, 1H and 6H trends are bearish and the prior four 1M bars faded from 46632.
+11:30:48 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141345-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+11:30:49 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.60 — placing PAPER order
+11:30:49 - BTC PAPER position confirmed | fill 0.60 | size 500 | simulated entry fees 0.0000 (current ask)
+11:30:49 - BTC Holding PAPER UP to market resolution
+11:44:42 - BTC Waiting for market data
+11:45:01 - BTC PAPER UP held to resolution | PnL settlement pending
+11:45:01 - BTC Waiting for market data
+11:45:03 - BTC PAPER UP closed | entry 0.60 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +200.0000 | held_to_resolution
+11:45:05 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141345-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141345-45-UP-1766397546
+11:45:36 - BTC New PAPER session (KXBTC15M-26DEC141400-00, shard 2)
+11:45:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+11:45:36 - BTC Requesting ANTHROPIC analysis and credit charge
+11:45:49 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=810 | tokens in/out/reasoning=9280/673/464
+11:45:49 - BTC AI reason | Evidence is nearly balanced, so the tiebreaker applies: with 4% of the candle elapsed, price is 46728.52, below the 46733.99 open (-0.0117%). 1M trend is still bullish (RSI 67, positive MACD histogram) but is fading: the last 1M bars are red, 3-bar return is negative, and price stalled under 1M resistance at 46741.72. 15M, 1H and 6H are bearish with negative 15M MACD histogram and EMA21 at 46762.94 overhead, so the two-candle bounce looks countertrend.
+11:45:49 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141400-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+11:45:49 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.66 — placing PAPER order
+11:45:49 - BTC PAPER position confirmed | fill 0.66 | size 500 | simulated entry fees 0.0000 (current ask)
+11:45:49 - BTC Holding PAPER DOWN to market resolution
+11:59:51 - BTC Waiting for market data
+12:00:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+12:00:01 - BTC Waiting for market data
+12:00:11 - BTC PAPER DOWN closed | entry 0.66 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +170.0000 | held_to_resolution
+12:00:12 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141400-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141400-00-DOWN-1767297640
+12:00:31 - BTC New PAPER session (KXBTC15M-26DEC141415-15, shard 2)
+12:00:31 - BTC Requesting AI analytics with 14.48 minutes remaining
+12:00:31 - BTC Requesting ANTHROPIC analysis and credit charge
+12:00:44 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=789 | tokens in/out/reasoning=9258/577/371
+12:00:44 - BTC AI reason | Candle is only 3% elapsed and +0.006% above its open, negligible against 15M ATR of 0.37%, so the lead is not decisive. The last two 1-minute bars sold off sharply from about 46738 to 46670 after a second rejection near 46741 resistance. 1M MACD histogram is negative and price sits below 1M EMA 8 and 21. The prior 15M bar closed red, 15M and 1H MACD histograms are negative, and all four timeframes are bearish. The adjusted spot premium is a mild offset, not enough to outweigh this.
+12:00:44 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141415-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+12:00:44 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.43 — placing PAPER order
+12:00:44 - BTC PAPER position confirmed | fill 0.43 | size 500 | simulated entry fees 0.0000 (current ask)
+12:00:44 - BTC Holding PAPER DOWN to market resolution
+12:14:37 - BTC Waiting for market data
+12:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+12:15:01 - BTC Waiting for market data
+12:15:06 - BTC PAPER DOWN closed | entry 0.43 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +285.0000 | held_to_resolution
+12:15:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141415-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141415-15-DOWN-1768193046
+12:15:35 - BTC New PAPER session (KXBTC15M-26DEC141430-30, shard 2)
+12:15:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+12:15:35 - BTC Requesting ANTHROPIC analysis and credit charge
+12:15:49 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=768 | tokens in/out/reasoning=9245/664/463
+12:15:49 - BTC AI reason | Evidence is nearly balanced, so the tiebreaker applies: price is 0.036% above the active open (46655.5 vs 46638.5), with the live bar at its high and no upper wick. Immediate pressure is mildly positive: 1M 1- and 3-bar returns are up, raw spot 20-bar slope is positive with R2 0.94, and price bounced from the 46614-46620 lows. Against this, all four timeframes are bearish, 1M MACD histogram is negative, and only 4% of the candle has elapsed, so reversal risk is high.
+12:15:49 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141430-30 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+12:15:49 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.58 — placing PAPER order
+12:15:49 - BTC PAPER position confirmed | fill 0.58 | size 500 | simulated entry fees 0.0000 (current ask)
+12:15:49 - BTC Holding PAPER UP to market resolution
+12:29:39 - BTC Waiting for market data
+12:30:00 - BTC PAPER UP held to resolution | PnL settlement pending
+12:30:00 - BTC Waiting for market data
+12:30:08 - BTC PAPER UP closed | entry 0.58 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +210.0000 | held_to_resolution
+12:30:12 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141430-30 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141430-30-UP-1769098406
+12:30:36 - BTC New PAPER session (KXBTC15M-26DEC141445-45, shard 2)
+12:30:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+12:30:36 - BTC Requesting ANTHROPIC analysis and credit charge
+12:30:48 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=747 | tokens in/out/reasoning=9271/649/451
+12:30:48 - BTC AI reason | Evidence is nearly balanced: 1H and 6H regimes are bearish and 1M MACD histogram is negative with price just under 1M EMA8/21, but 15M shows higher lows since 46440, a slightly positive MACD histogram and a prior green close. Only 3.9% of the candle has elapsed, so the tiebreaker applies: price is 0.025% above the open (46675.82 vs 46664.16) with the live bar at its high and no upper wick, a small edge relative to 15M ATR of 0.34%. Low conviction UP.
+12:30:48 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141445-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+12:30:49 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.53 — placing PAPER order
+12:30:49 - BTC PAPER position confirmed | fill 0.53 | size 500 | simulated entry fees 0.0000 (current ask)
+12:30:49 - BTC Holding PAPER UP to market resolution
+12:44:37 - BTC Waiting for market data
+12:45:01 - BTC PAPER UP held to resolution | PnL settlement pending
+12:45:01 - BTC Waiting for market data
+12:45:09 - BTC PAPER UP closed | entry 0.53 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +235.0000 | held_to_resolution
+12:45:11 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141445-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141445-45-UP-1769997531
+12:45:37 - BTC New PAPER session (KXBTC15M-26DEC141500-00, shard 2)
+12:45:37 - BTC Requesting AI analytics with 14.38 minutes remaining
+12:45:37 - BTC Requesting ANTHROPIC analysis and credit charge
+12:45:49 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=726 | tokens in/out/reasoning=9274/542/331
+12:45:49 - BTC AI reason | Evidence is nearly balanced, so the tiebreaker applies: price 46785.70 is below the 46796.81 open (-0.024%) with 4% elapsed. The live 1m bar sits at its low after rejecting 46796.9 resistance, and the 1m run-up looks stretched (Bollinger z 1.90, RSI 67). 1H and 6H regimes are bearish (RSI 42, price below EMA21/55), and recent 15M bars have reversed after two-green runs. 1m momentum (EMA order, MACD) still favors UP, so conviction is modest.
+12:45:49 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141500-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+12:45:49 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.63 — placing PAPER order
+12:45:49 - BTC PAPER position confirmed | fill 0.63 | size 500 | simulated entry fees 0.0000 (current ask)
+12:45:49 - BTC Holding PAPER DOWN to market resolution
+12:59:35 - BTC Waiting for market data
+13:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+13:00:02 - BTC Waiting for market data
+13:00:06 - BTC PAPER DOWN closed | entry 0.63 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +185.0000 | held_to_resolution
+13:00:08 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141500-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141500-00-DOWN-1770897828
+13:00:34 - BTC New PAPER session (KXBTC15M-26DEC141515-15, shard 2)
+13:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+13:00:34 - BTC Requesting ANTHROPIC analysis and credit charge
+13:00:44 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=705 | tokens in/out/reasoning=9238/474/264
+13:00:44 - BTC AI reason | Price is 0.039% above the active open with 867s left; the lead is small versus 15M ATR (0.33%) so reversal is possible. 1M momentum favors continuation: RSI 62, positive MACD histogram, EMA 8>21>55, recent bars closing near highs. 15M MACD histogram positive and 10-bar slope up. Risks: resistance near 46797 rejected the prior candle, 1H/6H regime bearish, adjusted spot returns slightly negative. Evidence is mixed-to-slightly bullish; tiebreaker (price above open) gives UP.
+13:00:44 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141515-15 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+13:00:45 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.70 — placing PAPER order
+13:00:45 - BTC PAPER position confirmed | fill 0.70 | size 500 | simulated entry fees 0.0000 (current ask)
+13:00:45 - BTC Holding PAPER UP to market resolution
+13:14:42 - BTC Waiting for market data
+13:15:01 - BTC PAPER UP held to resolution | PnL settlement pending
+13:15:01 - BTC Waiting for market data
+13:15:04 - BTC PAPER UP closed | entry 0.70 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -350.0000 | held_to_resolution
+13:15:05 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141515-15 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141515-15-UP-1771793562
+13:15:41 - BTC New PAPER session (KXBTC15M-26DEC141530-30, shard 2)
+13:15:41 - BTC Requesting AI analytics with 14.32 minutes remaining
+13:15:41 - BTC Requesting ANTHROPIC analysis and credit charge
+13:15:51 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=692 | tokens in/out/reasoning=9263/319/102
+13:15:51 - BTC AI reason | Price 46543.27 is 0.068% below the 46574.86 open with the live bar at its low. 1M momentum is strongly bearish: 10-bar return -0.41%, regression slope negative with R2 0.94, MACD histogram -18.2, EMAs bearish, prior 20-bar low broken. 15M, 1H and 6H are all bearish (weighted score -4). Reversal risks: 1M RSI 24 is oversold, support at 46440 is near, and only 4.7% of the candle has elapsed. Evidence and the distance-from-open tiebreaker both favor DOWN.
+13:15:51 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141530-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+13:15:51 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.61 — placing PAPER order
+13:15:51 - BTC PAPER position confirmed | fill 0.61 | size 500 | simulated entry fees 0.0000 (current ask)
+13:15:51 - BTC Holding PAPER DOWN to market resolution
+13:29:42 - BTC Waiting for market data
+13:30:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+13:30:02 - BTC Waiting for market data
+13:30:06 - BTC PAPER DOWN closed | entry 0.61 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +195.0000 | held_to_resolution
+13:30:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141530-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141530-30-DOWN-1772700203
+13:30:36 - BTC New PAPER session (KXBTC15M-26DEC141545-45, shard 2)
+13:30:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+13:30:36 - BTC Requesting ANTHROPIC analysis and credit charge
+13:30:48 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=663 | tokens in/out/reasoning=9258/573/370
+13:30:48 - BTC AI reason | Live candle is +0.067% above its open (46551.23 vs 46519.99) after a double hold of 1M support near 46498; 1M MACD histogram is positive, up-ratio 0.7, and adjusted spot (46566.13) sits above raw. Against this, 15M/1H/6H are all bearish, the last three 15M bars closed red, and only 4% of the candle has elapsed, so the lead is small (about 0.2 of 15M ATR) and reversible. Evidence is nearly balanced; the tiebreaker on price distance above the open favors UP.
+13:30:48 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141545-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+13:30:49 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.68 — placing PAPER order
+13:30:49 - BTC PAPER position confirmed | fill 0.68 | size 500 | simulated entry fees 0.0000 (current ask)
+13:30:49 - BTC Holding PAPER UP to market resolution
+13:44:40 - BTC Waiting for market data
+13:45:00 - BTC PAPER UP held to resolution | PnL settlement pending
+13:45:00 - BTC Waiting for market data
+13:45:10 - BTC PAPER UP closed | entry 0.68 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +160.0000 | held_to_resolution
+13:45:11 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141545-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141545-45-UP-1773597500
+13:45:41 - BTC New PAPER session (KXBTC15M-26DEC141600-00, shard 2)
+13:45:41 - BTC Requesting AI analytics with 14.32 minutes remaining
+13:45:41 - BTC Requesting ANTHROPIC analysis and credit charge
+13:45:52 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1142 | tokens in/out/reasoning=9267/446/220
+13:45:52 - BTC AI reason | Active candle is only 4% elapsed and sits +0.0007% above its open, negligible versus 15M ATR of 0.31%, so the tiebreaker gives no real edge. 15M, 1H and 6H are all bearish (price below EMA 8/21/55, negative MACD histograms on 15M and 1H, RSI 38-43, weighted trend score -3.25). 1M is mixed: RSI 48, the bounce was rejected at 46592 and 5 of the last 6 closed bars were red. A positive 1M MACD histogram and adjusted spot above raw are mild offsets, but bearish evidence dominates.
+13:45:52 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141600-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+13:45:52 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.44 — placing PAPER order
+13:45:52 - BTC PAPER position confirmed | fill 0.44 | size 500 | simulated entry fees 0.0000 (current ask)
+13:45:52 - BTC Holding PAPER DOWN to market resolution
+13:59:51 - BTC Waiting for market data
+14:00:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+14:00:00 - BTC Waiting for market data
+14:00:08 - BTC PAPER DOWN closed | entry 0.44 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +280.0000 | held_to_resolution
+14:00:11 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141600-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141600-00-DOWN-1774500875
+14:00:33 - BTC New PAPER session (KXBTC15M-26DEC141615-15, shard 2)
+14:00:33 - BTC Requesting AI analytics with 14.45 minutes remaining
+14:00:33 - BTC Requesting ANTHROPIC analysis and credit charge
+14:00:42 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1121 | tokens in/out/reasoning=9271/350/125
+14:00:42 - BTC AI reason | Price 46483.45 is below the 46495.37 open (-0.026%) with 868s left. All four timeframes are bearish (weighted score -4.75). 1M shows EMA 8<21<55, RSI 34.9, expanding negative MACD histogram, regression_10 slope negative with R2 0.82, up-ratio 0.2, last three closed 1M bars red and a break of the prior 20-bar low. 15M and 1H MACD and EMAs confirm. Reversal risks: 1M Bollinger z -2.27 and support at 46440.6 nearby, but they do not outweigh aligned downside momentum.
+14:00:42 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141615-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+14:00:42 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.52 — placing PAPER order
+14:00:42 - BTC PAPER position confirmed | fill 0.52 | size 500 | simulated entry fees 0.0000 (current ask)
+14:00:42 - BTC Holding PAPER DOWN to market resolution
+14:14:38 - BTC Waiting for market data
+14:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+14:15:00 - BTC Waiting for market data
+14:15:10 - BTC PAPER DOWN closed | entry 0.52 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +240.0000 | held_to_resolution
+14:15:11 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141615-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141615-15-DOWN-1775391218
+14:15:40 - BTC New PAPER session (KXBTC15M-26DEC141630-30, shard 2)
+14:15:40 - BTC Requesting AI analytics with 14.33 minutes remaining
+14:15:40 - BTC Requesting ANTHROPIC analysis and credit charge
+14:15:50 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=1100 | tokens in/out/reasoning=9269/472/268
+14:15:50 - BTC AI reason | Only 4% of the candle has elapsed, with price 0.025% above the open at the bar high. 1-minute evidence favors continuation of the rebound from 46157: 10-bar return +0.33%, regression-10 slope positive (R2 0.76), MACD histogram +18, price above EMA 8/21, and adjusted spot above raw. The prior 15M bar left a large lower wick rejecting the lows. 15M, 1H and 6H trends are bearish and the bounce is slowing, so confidence is modest; the tiebreaker (price above open) also points UP.
+14:15:50 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141630-30 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+14:15:50 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.59 — placing PAPER order
+14:15:51 - BTC PAPER position confirmed | fill 0.59 | size 500 | simulated entry fees 0.0000 (current ask)
+14:15:51 - BTC Holding PAPER UP to market resolution
+14:30:00 - BTC PAPER UP held to resolution | PnL settlement pending
+14:30:00 - BTC Waiting for market data
+14:30:05 - BTC PAPER UP closed | entry 0.59 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -295.0000 | held_to_resolution
+14:30:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141630-30 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141630-30-UP-1776299156
+14:30:40 - BTC New PAPER session (KXBTC15M-26DEC141645-45, shard 2)
+14:30:40 - BTC Requesting AI analytics with 14.33 minutes remaining
+14:30:40 - BTC Requesting ANTHROPIC analysis and credit charge
+14:30:50 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=1079 | tokens in/out/reasoning=9277/506/317
+14:30:50 - BTC AI reason | Price is 0.055% above the active open with only 4% of the candle elapsed, so the lead is small against 15M ATR of 0.33%. Immediate pressure is up: four straight green 1M bars off 46302, 1M MACD histogram positive, RSI 52.7, live bar at its high, and adjusted spot above raw. 15M, 1H and 6H trends are bearish, but the hourly bar shows a long lower wick from 46157. Evidence is near balanced; the tiebreaker (price above open) favors UP.
+14:30:50 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141645-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+14:30:51 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.64 — placing PAPER order
+14:30:51 - BTC PAPER position confirmed | fill 0.64 | size 500 | simulated entry fees 0.0000 (current ask)
+14:30:51 - BTC Holding PAPER UP to market resolution
+14:44:37 - BTC Waiting for market data
+14:45:01 - BTC PAPER UP held to resolution | PnL settlement pending
+14:45:01 - BTC Waiting for market data
+14:45:11 - BTC PAPER UP closed | entry 0.64 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -320.0000 | held_to_resolution
+14:45:11 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141645-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141645-45-UP-1777199718
+14:45:36 - BTC New PAPER session (KXBTC15M-26DEC141700-00, shard 2)
+14:45:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+14:45:36 - BTC Requesting ANTHROPIC analysis and credit charge
+14:45:48 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=1058 | tokens in/out/reasoning=9288/589/378
+14:45:48 - BTC AI reason | Live candle is +0.129% (~60 pts, ~0.39 of 15M ATR, ~0.56 of 15M realized vol) above its open, sitting at its high with no upper wick; 1M returns over 1/3/5 bars are positive, RSI 53.9, and adjusted spot is 0.119% above raw. Against this: 15M/1H/6H are all bearish, the last 4 closed 15M bars are red, the prior bar faded a similar early pop, and 96% of the candle remains. Evidence is near balanced, so the distance-from-open tiebreaker favors UP.
+14:45:48 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141700-00 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+14:45:48 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.74 — placing PAPER order
+14:45:48 - BTC PAPER position confirmed | fill 0.74 | size 500 | simulated entry fees 0.0000 (current ask)
+14:45:48 - BTC Holding PAPER UP to market resolution
+14:59:41 - BTC Waiting for market data
+15:00:02 - BTC PAPER UP held to resolution | PnL settlement pending
+15:00:02 - BTC Waiting for market data
+15:00:11 - BTC PAPER UP closed | entry 0.74 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +130.0000 | held_to_resolution
+15:00:11 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141700-00 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141700-00-UP-1778097296
+15:00:34 - BTC New PAPER session (KXBTC15M-26DEC141715-15, shard 2)
+15:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+15:00:34 - BTC Requesting ANTHROPIC analysis and credit charge
+15:00:45 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1037 | tokens in/out/reasoning=9252/459/255
+15:00:45 - BTC AI reason | Live candle is only +0.033% above its open with 3.8% elapsed and 866s left, a lead that is small against 15M ATR of 0.32% and easily reversed. All four timeframes are bearish (weighted score -5), with five consecutive red 15M closes. The prior 15M bar rejected a bounce to 46476.7 and closed near its low. 1M MACD histogram is negative, 10-bar slope is negative and up-ratio is 0.3. 15M RSI of 37 and z-score of -1.43 are not extreme enough to favor a reversal.
+15:00:45 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141715-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+15:00:45 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.42 — placing PAPER order
+15:00:45 - BTC PAPER position confirmed | fill 0.42 | size 500 | simulated entry fees 0.0000 (current ask)
+15:00:45 - BTC Holding PAPER DOWN to market resolution
+15:14:37 - BTC Waiting for market data
+15:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+15:15:01 - BTC Waiting for market data
+15:15:12 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141715-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141715-15-DOWN-1778994359
+15:15:13 - BTC PAPER DOWN closed | entry 0.42 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +290.0000 | held_to_resolution
+15:15:37 - BTC New PAPER session (KXBTC15M-26DEC141730-30, shard 2)
+15:15:37 - BTC Requesting AI analytics with 14.38 minutes remaining
+15:15:37 - BTC Requesting ANTHROPIC analysis and credit charge
+15:15:49 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1016 | tokens in/out/reasoning=9258/349/153
+15:15:49 - BTC AI reason | Price is 0.016% below the active open with 4% elapsed. All four timeframes are bearish (trend score -5): six straight red 15M closes, 15M regression_10 slope -0.082%/bar with R2 0.95, negative MACD histograms throughout. 1M shows accelerating selling (3-bar return -0.23%, broke prior 20-bar low, bars closing at lows). 1M RSI 29 and Bollinger z -2.56 flag bounce risk, but no rejection wick is visible yet, so continuation is favored.
+15:15:49 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141730-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+15:15:50 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.54 — placing PAPER order
+15:15:50 - BTC PAPER position confirmed | fill 0.54 | size 500 | simulated entry fees 0.0000 (current ask)
+15:15:50 - BTC Holding PAPER DOWN to market resolution
+15:29:36 - BTC Waiting for market data
+15:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+15:30:01 - BTC Waiting for market data
+15:30:12 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141730-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141730-30-DOWN-1779898546
+15:30:13 - BTC PAPER DOWN closed | entry 0.54 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +230.0000 | held_to_resolution
+15:30:31 - BTC New PAPER session (KXBTC15M-26DEC141745-45, shard 2)
+15:30:31 - BTC Requesting AI analytics with 14.48 minutes remaining
+15:30:31 - BTC Requesting ANTHROPIC analysis and credit charge
+15:30:42 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=1003 | tokens in/out/reasoning=9253/456/245
+15:30:42 - BTC AI reason | Only 3.4% of the candle has elapsed and price is just +0.02% above the open, negligible against 15M ATR of 0.31%. All four timeframes are bearish (trend score -5): eight straight red 15M closes, 15M regression_10 slope -0.076%/bar with R2 0.92, negative MACD histograms on every timeframe, and price below EMA 8/21/55. The 1M bounce is weak (RSI 40.7, below EMAs). RSI near 34 and support 0.24% below add some bounce risk, but trend continuation outweighs the tiny lead.
+15:30:42 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141745-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+15:30:42 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.36 — placing PAPER order
+15:30:43 - BTC PAPER position confirmed | fill 0.36 | size 500 | simulated entry fees 0.0000 (current ask)
+15:30:43 - BTC Holding PAPER DOWN to market resolution
+15:44:37 - BTC Waiting for market data
+15:45:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+15:45:00 - BTC Waiting for market data
+15:45:05 - BTC PAPER DOWN closed | entry 0.36 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +320.0000 | held_to_resolution
+15:45:05 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141745-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141745-45-DOWN-1780791375
+15:45:36 - BTC New PAPER session (KXBTC15M-26DEC141800-00, shard 2)
+15:45:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+15:45:36 - BTC Requesting ANTHROPIC analysis and credit charge
+15:45:44 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=974 | tokens in/out/reasoning=9244/354/148
+15:45:44 - BTC AI reason | Price is 0.057% below the active open only 4% into the candle, sitting at the candle low with no lower wick. The last five closed 1-minute bars are red, and 1M, 15M, 1H and 6H are all bearish (trend score -5) with negative MACD histograms and fresh breaks of 20-bar lows. Eleven of the last twelve closed 15M bars are red. Oversold RSI (about 20 on 1M and 15M) and 15M Bollinger z of -2.6 pose bounce risk, but no rejection wick or momentum turn is evident yet.
+15:45:44 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141800-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+15:45:45 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.57 — placing PAPER order
+15:45:45 - BTC PAPER position confirmed | fill 0.57 | size 500 | simulated entry fees 0.0000 (current ask)
+15:45:45 - BTC Holding PAPER DOWN to market resolution
+15:59:42 - BTC Waiting for market data
+16:00:02 - BTC PAPER DOWN held to resolution | PnL settlement pending
+16:00:02 - BTC Waiting for market data
+16:00:05 - BTC PAPER DOWN closed | entry 0.57 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +215.0000 | held_to_resolution
+16:00:12 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141800-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141800-00-DOWN-1781693546
+16:00:32 - BTC New PAPER session (KXBTC15M-26DEC141815-15, shard 2)
+16:00:32 - BTC Requesting AI analytics with 14.47 minutes remaining
+16:00:32 - BTC Requesting ANTHROPIC analysis and credit charge
+16:00:43 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=953 | tokens in/out/reasoning=9244/452/248
+16:00:43 - BTC AI reason | Price is 0.029% below the open with 866s left; the live bar sits at its low. All four timeframes are bearish (weighted score -4.5), with 11 straight red 15m closes, an expanding negative 15m MACD histogram and 1m EMAs ordered bearishly. Adjusted spot (45196.84) is below raw. Oversold 15m RSI 15.8, z -2.53 and a three-bar 1m bounce off 45118 pose reversal risk, but the bounce stalled under the open, so continuation and the tiebreaker favor DOWN.
+16:00:43 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141815-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+16:00:44 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.62 — placing PAPER order
+16:00:44 - BTC PAPER position confirmed | fill 0.62 | size 500 | simulated entry fees 0.0000 (current ask)
+16:00:44 - BTC Holding PAPER DOWN to market resolution
+16:14:46 - BTC Waiting for market data
+16:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+16:15:01 - BTC Waiting for market data
+16:15:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141815-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141815-15-DOWN-1782592578
+16:15:07 - BTC PAPER DOWN closed | entry 0.62 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -310.0000 | held_to_resolution
+16:15:36 - BTC New PAPER session (KXBTC15M-26DEC141830-30, shard 2)
+16:15:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+16:15:36 - BTC Requesting ANTHROPIC analysis and credit charge
+16:15:47 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=932 | tokens in/out/reasoning=9264/431/229
+16:15:47 - BTC AI reason | Price is 0.064% below the active open with 4% elapsed, and the last three 1-minute bars are red after the bounce stalled at 45369. 15M, 1H and 6H are all bearish: EMAs stacked down, negative MACD histograms, negative regression slopes, 11 of the last 12 closed 15M bars red. Oversold 15M RSI (19) and a positive 1M MACD histogram pose bounce risk, but the 1M close sits below EMA8/21 and at the bar low. The tiebreaker (price below open) also points DOWN.
+16:15:47 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141830-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+16:15:48 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.51 — placing PAPER order
+16:15:48 - BTC PAPER position confirmed | fill 0.51 | size 500 | simulated entry fees 0.0000 (current ask)
+16:15:48 - BTC Holding PAPER DOWN to market resolution
+16:29:39 - BTC Waiting for market data
+16:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+16:30:01 - BTC Waiting for market data
+16:30:04 - BTC PAPER DOWN closed | entry 0.51 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -255.0000 | held_to_resolution
+16:30:05 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141830-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141830-30-DOWN-1783496546
+16:30:41 - BTC New PAPER session (KXBTC15M-26DEC141845-45, shard 2)
+16:30:41 - BTC Requesting AI analytics with 14.32 minutes remaining
+16:30:41 - BTC Requesting ANTHROPIC analysis and credit charge
+16:30:51 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=911 | tokens in/out/reasoning=9267/540/324
+16:30:51 - BTC AI reason | Evidence is nearly balanced, so the tiebreaker applies: price 45613.88 is below the 45622.11 open (-0.018%) with 4% elapsed and the live bar sitting at its low. 1M bounce momentum is bullish (RSI 63, MACD hist positive) but stalled under 45674.65 resistance with a flat 10-bar slope. Both spot series slope negative and adjusted spot is 0.077% below raw. 15M, 1H and 6H are all bearish (RSI ~32-35, negative MACD, price below EMAs), so the rebound looks countertrend.
+16:30:51 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141845-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+16:30:52 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.66 — placing PAPER order
+16:30:52 - BTC PAPER position confirmed | fill 0.66 | size 500 | simulated entry fees 0.0000 (current ask)
+16:30:52 - BTC Holding PAPER DOWN to market resolution
+16:44:39 - BTC Waiting for market data
+16:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+16:45:01 - BTC Waiting for market data
+16:45:04 - BTC PAPER DOWN closed | entry 0.66 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -330.0000 | held_to_resolution
+16:45:05 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141845-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141845-45-DOWN-1784400843
+16:45:36 - BTC New PAPER session (KXBTC15M-26DEC141900-00, shard 2)
+16:45:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+16:45:36 - BTC Requesting ANTHROPIC analysis and credit charge
+16:45:44 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=890 | tokens in/out/reasoning=9240/393/204
+16:45:44 - BTC AI reason | Price is 0.034% above the target open with only ~4% of the candle elapsed, so the lead is small. 1M momentum favors continuation: five straight green bars, EMA 8>21>55, RSI 68.9, positive MACD histogram, break of prior 20-bar high, live bar at its high. Three consecutive green 15M bars show a rebound from 45079 support. Risks: bearish 15M/1H/6H regime, 1M z-score 1.95 stretched. Tiebreaker (price above open) also points UP.
+16:45:44 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141900-00 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+16:45:45 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.64 — placing PAPER order
+16:45:45 - BTC PAPER position confirmed | fill 0.64 | size 500 | simulated entry fees 0.0000 (current ask)
+16:45:45 - BTC Holding PAPER UP to market resolution
+17:00:01 - BTC PAPER UP held to resolution | PnL settlement pending
+17:00:01 - BTC Waiting for market data
+17:00:10 - BTC PAPER UP closed | entry 0.64 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -320.0000 | held_to_resolution
+17:00:12 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141900-00 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141900-00-UP-1785293500
+17:00:34 - BTC New PAPER session (KXBTC15M-26DEC141915-15, shard 2)
+17:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+17:00:34 - BTC Requesting ANTHROPIC analysis and credit charge
+17:00:41 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=869 | tokens in/out/reasoning=9282/226/0
+17:00:41 - BTC AI reason | Price 45680.95 is below the 45689.09 open (-0.018%) with 867s left; the live bar sits at its low. 1M momentum has rolled over: 10-bar slope negative (R2 0.66), MACD histogram -16.7, up-ratio 0.3, last 5 bars mostly red after rejection at 45811. Prior 15M bar closed red with a large upper wick, ending the bounce. 15M, 1H and 6H are all bearish (EMAs stacked down, negative MACD histograms, RSI ~33-35). The body is small and reversible, but the evidence and tiebreaker favor DOWN.
+17:00:41 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141915-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+17:00:41 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.55 — placing PAPER order
+17:00:41 - BTC PAPER position confirmed | fill 0.55 | size 500 | simulated entry fees 0.0000 (current ask)
+17:00:41 - BTC Holding PAPER DOWN to market resolution
+17:14:35 - BTC Waiting for market data
+17:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+17:15:00 - BTC Waiting for market data
+17:15:10 - BTC PAPER DOWN closed | entry 0.55 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -275.0000 | held_to_resolution
+17:15:11 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141915-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC141915-15-DOWN-1786190109
+17:15:36 - BTC New PAPER session (KXBTC15M-26DEC141930-30, shard 2)
+17:15:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+17:15:36 - BTC Requesting ANTHROPIC analysis and credit charge
+17:15:44 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=848 | tokens in/out/reasoning=9288/367/140
+17:15:44 - BTC AI reason | Active candle is 0.06% below its open (45676.76 vs 45704.30) with 866s left. 1M returns are negative across 1/3/5/10/20 bars, MACD histogram -11.9, 10-bar slope negative (R2 0.63), raw spot regression steadily down (R2 0.98). The prior 15M bars rejected the 45805-45811 area with upper wicks, stalling the bounce. 15M, 1H and 6H are all bearish (RSI 33-35, negative MACD histograms, price below EMAs). Nearby 1M support at 45669 and the early stage of the candle are the main reversal risks.
+17:15:44 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141930-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+17:15:45 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.59 — placing PAPER order
+17:15:45 - BTC PAPER position confirmed | fill 0.59 | size 500 | simulated entry fees 0.0000 (current ask)
+17:15:45 - BTC Holding PAPER DOWN to market resolution
+17:29:35 - BTC Waiting for market data
+17:30:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+17:30:00 - BTC Waiting for market data
+17:30:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141930-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141930-30-DOWN-1787093625
+17:30:08 - BTC PAPER DOWN closed | entry 0.59 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +205.0000 | held_to_resolution
+17:30:41 - BTC New PAPER session (KXBTC15M-26DEC141945-45, shard 2)
+17:30:41 - BTC Requesting AI analytics with 14.32 minutes remaining
+17:30:41 - BTC Requesting ANTHROPIC analysis and credit charge
+17:30:51 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=827 | tokens in/out/reasoning=9260/422/215
+17:30:51 - BTC AI reason | Price is 0.041% above the active open with the live bar at its high, but only 4% of the candle has elapsed, so the lead is small against a 15M ATR of 0.42%. 1M pressure is bullish: 10-bar slope positive (R2 0.80), MACD histogram positive, RSI 53.5, 3/5/10-bar returns positive, and the raw spot 20-bar slope is positive. The 15M, 1H and 6H regimes are bearish, which adds reversal risk. Evidence is nearly balanced; the tiebreaker (price above open) gives UP.
+17:30:51 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141945-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+17:30:51 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.65 — placing PAPER order
+17:30:51 - BTC PAPER position confirmed | fill 0.65 | size 500 | simulated entry fees 0.0000 (current ask)
+17:30:51 - BTC Holding PAPER UP to market resolution
+17:44:43 - BTC Waiting for market data
+17:45:00 - BTC PAPER UP held to resolution | PnL settlement pending
+17:45:01 - BTC Waiting for market data
+17:45:11 - BTC PAPER UP closed | entry 0.65 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +175.0000 | held_to_resolution
+17:45:12 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC141945-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC141945-45-UP-1787999750
+17:45:36 - BTC New PAPER session (KXBTC15M-26DEC142000-00, shard 2)
+17:45:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+17:45:36 - BTC Requesting ANTHROPIC analysis and credit charge
+17:45:50 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=806 | tokens in/out/reasoning=9266/695/498
+17:45:50 - BTC AI reason | Evidence is nearly balanced. The active candle is only 3.6% elapsed and sits +0.0067% above its open, negligible against a 15M ATR of 183. 1M momentum is mildly bullish: EMA 8>21>55, MACD histogram positive, RSI 54, higher lows in recent minutes. 15M MACD histogram has turned slightly positive with a positive 10-bar slope. 1H and 6H remain bearish and adjusted spot trails raw, limiting conviction. Tiebreaker on price above open favors UP.
+17:45:50 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142000-00 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+17:45:50 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.46 — placing PAPER order
+17:45:50 - BTC PAPER position confirmed | fill 0.46 | size 500 | simulated entry fees 0.0000 (current ask)
+17:45:50 - BTC Holding PAPER UP to market resolution
+17:59:41 - BTC Waiting for market data
+18:00:02 - BTC PAPER UP held to resolution | PnL settlement pending
+18:00:02 - BTC Waiting for market data
+18:00:08 - BTC PAPER UP closed | entry 0.46 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -230.0000 | held_to_resolution
+18:00:12 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142000-00 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC142000-00-UP-1788898890
+18:00:34 - BTC New PAPER session (KXBTC15M-26DEC142015-15, shard 2)
+18:00:34 - BTC Requesting AI analytics with 14.43 minutes remaining
+18:00:34 - BTC Requesting ANTHROPIC analysis and credit charge
+18:00:43 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=785 | tokens in/out/reasoning=9294/410/203
+18:00:43 - BTC AI reason | Evidence is nearly balanced, so the tiebreaker applies: price 45675.92 is below the 45686.89 open (-0.024%) with 868s left and the live bar sits at its low. 1H and 6H regimes are bearish (EMAs stacked down, negative MACD histograms, RSI ~33-35); 15M close is below EMA8 and EMA21 with RSI 35. 1M momentum is neutral (RSI 50, weak regression fit), and the last 1M bar was rejected at 45706. The small deficit is easily reversible, so confidence is low.
+18:00:43 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142015-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+18:00:43 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.61 — placing PAPER order
+18:00:43 - BTC PAPER position confirmed | fill 0.61 | size 500 | simulated entry fees 0.0000 (current ask)
+18:00:43 - BTC Holding PAPER DOWN to market resolution
+18:14:37 - BTC Waiting for market data
+18:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+18:15:01 - BTC Waiting for market data
+18:15:11 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142015-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142015-15-DOWN-1789792000
+18:15:11 - BTC PAPER DOWN closed | entry 0.61 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +195.0000 | held_to_resolution
+18:15:37 - BTC New PAPER session (KXBTC15M-26DEC142030-30, shard 2)
+18:15:37 - BTC Requesting AI analytics with 14.38 minutes remaining
+18:15:37 - BTC Requesting ANTHROPIC analysis and credit charge
+18:15:49 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=764 | tokens in/out/reasoning=9264/539/336
+18:15:49 - BTC AI reason | Only 4% of the candle has elapsed and price is marginally above the open (+0.002%), so the call rests on immediate pressure. The 1M data shows a steady rebound from 45477 to about 45630: 10-bar slope positive with R2 0.90, MACD histogram positive, RSI 54, price above EMA 8/21/55, recent bars closing near highs. The prior 15M bar left a long lower wick and 15M MACD histogram is positive. Bearish 1H/6H regimes and resistance near 45686-45706 constrain but do not outweigh this.
+18:15:49 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142030-30 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+18:15:49 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.47 — placing PAPER order
+18:15:49 - BTC PAPER position confirmed | fill 0.47 | size 500 | simulated entry fees 0.0000 (current ask)
+18:15:49 - BTC Holding PAPER UP to market resolution
+18:29:36 - BTC Waiting for market data
+18:30:01 - BTC PAPER UP held to resolution | PnL settlement pending
+18:30:01 - BTC Waiting for market data
+18:30:04 - BTC PAPER UP closed | entry 0.47 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -235.0000 | held_to_resolution
+18:30:07 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142030-30 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC142030-30-UP-1790697687
+18:30:36 - BTC New PAPER session (KXBTC15M-26DEC142045-45, shard 2)
+18:30:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+18:30:36 - BTC Requesting ANTHROPIC analysis and credit charge
+18:30:42 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=751 | tokens in/out/reasoning=9265/216/0
+18:30:42 - BTC AI reason | Price 45500.02 is 0.03% below the 45513.82 open with only 2.7% of the candle elapsed. All four timeframes are bearish (weighted score -4.25): 1M broke its prior 20-bar low, MACD histogram negative and expanding, 10-bar slope negative with R2 0.84, RSI 38. Three consecutive red 15M closes, 1H and 6H EMAs stacked bearish with RSI near 31-34. Mean-reversion risk (1M z -1.95, tiny positive 15M MACD histogram) is outweighed by aligned downside momentum.
+18:30:42 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142045-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+18:30:43 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.54 — placing PAPER order
+18:30:43 - BTC PAPER position confirmed | fill 0.54 | size 500 | simulated entry fees 0.0000 (current ask)
+18:30:43 - BTC Holding PAPER DOWN to market resolution
+18:44:37 - BTC Waiting for market data
+18:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+18:45:02 - BTC Waiting for prior-session PnL settlement before starting the next session
+18:45:03 - BTC PAPER DOWN closed | entry 0.54 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -270.0000 | held_to_resolution
+18:45:04 - BTC New PAPER session (KXBTC15M-26DEC142100-00, shard 2)
+18:45:04 - BTC Requesting AI analytics with 14.93 minutes remaining
+18:45:04 - BTC Requesting ANTHROPIC analysis and credit charge
+18:45:13 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=722 | tokens in/out/reasoning=9282/362/148
+18:45:13 - BTC AI reason | Candle just opened (897s left) with price marginally below open (-0.0016%). 15M, 1H and 6H are all bearish: EMAs stacked down, RSI 32-35, negative regression slopes, negative 1H/6H MACD histograms. 1M is mixed: last two 1m bars red, 3- and 5-bar returns negative, raw spot 20-bar slope negative with R2 0.94, adjusted spot below raw. Positive 15M MACD histogram and prior green 15M bar are weak offsets. Tiebreaker (price at/below open) also resolves DOWN.
+18:45:13 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142100-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+18:45:13 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.46 — placing PAPER order
+18:45:13 - BTC PAPER position confirmed | fill 0.46 | size 500 | simulated entry fees 0.0000 (current ask)
+18:45:13 - BTC Holding PAPER DOWN to market resolution
+18:45:14 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142045-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC142045-45-DOWN-1791591453
+18:59:37 - BTC Waiting for market data
+19:00:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+19:00:01 - BTC Waiting for market data
+19:00:08 - BTC PAPER DOWN closed | entry 0.46 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +270.0000 | held_to_resolution
+19:00:13 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142100-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142100-00-DOWN-1792462281
+19:00:37 - BTC New PAPER session (KXBTC15M-26DEC142115-15, shard 2)
+19:00:37 - BTC Requesting AI analytics with 14.38 minutes remaining
+19:00:37 - BTC Requesting ANTHROPIC analysis and credit charge
+19:00:44 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=701 | tokens in/out/reasoning=9257/446/234
+19:00:44 - BTC AI reason | Live candle is only +0.005% above its open with 4% elapsed, negligible against 15M ATR of 0.37%, so the lead is easily reversed. All four timeframes are bearish (weighted score -4.25): 1M regression_10 slope is negative with R2 0.80, 1M MACD histogram is negative, price sits below EMA 8/21/55, and six of the last seven closed 1M bars were red. 15M shows lower highs and RSI 33; 1H and 6H MACD are negative. The slight 15M MACD uptick and adjusted-spot premium do not offset this.
+19:00:44 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142115-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+19:00:44 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.38 — placing PAPER order
+19:00:44 - BTC PAPER position confirmed | fill 0.38 | size 500 | simulated entry fees 0.0000 (current ask)
+19:00:44 - BTC Holding PAPER DOWN to market resolution
+19:14:41 - BTC Waiting for market data
+19:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+19:15:01 - BTC Waiting for market data
+19:15:08 - BTC PAPER DOWN closed | entry 0.38 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +310.0000 | held_to_resolution
+19:15:11 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142115-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142115-15-DOWN-1793393281
+19:15:35 - BTC New PAPER session (KXBTC15M-26DEC142130-30, shard 2)
+19:15:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+19:15:35 - BTC Requesting ANTHROPIC analysis and credit charge
+19:15:42 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=688 | tokens in/out/reasoning=9281/224/0
+19:15:42 - BTC AI reason | Active candle is 3.7% elapsed and sits slightly below its open (45485.09 vs 45486.23). 1M momentum is strongly bearish: seven consecutive red 1-minute bars after rejection at 45689, regression_10 slope -0.056%/bar with R2 0.97, MACD histogram -16, break of prior 20-bar low. Prior 15M bar closed at its low after a large upper wick. All four timeframes are bearish (1H, 6H EMAs stacked down, negative MACD). Oversold RSI ~32-34 poses bounce risk, but the weight of evidence favors DOWN.
+19:15:42 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142130-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+19:15:42 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.49 — placing PAPER order
+19:15:42 - BTC PAPER position confirmed | fill 0.49 | size 500 | simulated entry fees 0.0000 (current ask)
+19:15:42 - BTC Holding PAPER DOWN to market resolution
+19:29:48 - BTC Waiting for market data
+19:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+19:30:01 - BTC Waiting for market data
+19:30:03 - BTC PAPER DOWN closed | entry 0.49 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -245.0000 | held_to_resolution
+19:30:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142130-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC142130-30-DOWN-1794290921
+19:30:37 - BTC New PAPER session (KXBTC15M-26DEC142145-45, shard 2)
+19:30:37 - BTC Requesting AI analytics with 14.38 minutes remaining
+19:30:37 - BTC Requesting ANTHROPIC analysis and credit charge
+19:30:46 - BTC ANTHROPIC Claude Fable 5.2 decision | UP | credits charged | remaining credit=659 | tokens in/out/reasoning=9281/463/249
+19:30:46 - BTC AI reason | Price is 0.017% above the open with 96% of the candle remaining, so the lead is small, but 1-minute momentum favors continuation: 8 of the last 10 changes up, regression_10 slope positive with R2 0.87, RSI 62, MACD histogram positive, EMA 8 above EMA 21, live bar at its high with no rejection wick. The prior 15M candle closed at its high and 15M MACD histogram is positive. Risks: bearish 1H/6H regime, 1M Bollinger z 1.87, resistance near 45638. Tiebreaker (above open) also points UP.
+19:30:46 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142145-45 | predicted_direction=UP | obey_model=YES | planned_trade_direction=UP
+19:30:46 - BTC ANTHROPIC Claude Fable 5.2 chose UP | Obey_model=YES | trade side=UP | current ask 0.50 — placing PAPER order
+19:30:46 - BTC PAPER position confirmed | fill 0.50 | size 500 | simulated entry fees 0.0000 (current ask)
+19:30:46 - BTC Holding PAPER UP to market resolution
+19:44:36 - BTC Waiting for market data
+19:45:00 - BTC PAPER UP held to resolution | PnL settlement pending
+19:45:00 - BTC Waiting for market data
+19:45:09 - BTC PAPER UP closed | entry 0.50 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -250.0000 | held_to_resolution
+19:45:11 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142145-45 | predicted_direction=UP | trade_direction=UP | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC142145-45-UP-1795195296
+19:45:36 - BTC New PAPER session (KXBTC15M-26DEC142200-00, shard 2)
+19:45:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+19:45:36 - BTC Requesting ANTHROPIC analysis and credit charge
+19:45:44 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=638 | tokens in/out/reasoning=9265/380/182
+19:45:44 - BTC AI reason | Only 3.7% of the candle has elapsed and price is just 0.014% above the open, negligible against 15M ATR of 0.38%. All four timeframes are bearish (weighted score -4.25). 1M shows persistent selling: up-ratio 0.2, regression slope negative with R2 0.84, MACD histogram negative, price below EMA 8/21/55. The prior 15M bar closed red near its low, and RSI near 33 is weak but not extreme. Bounce risk exists, but continuation lower is the stronger hypothesis.
+19:45:44 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142200-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+19:45:45 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.48 — placing PAPER order
+19:45:45 - BTC PAPER position confirmed | fill 0.48 | size 500 | simulated entry fees 0.0000 (current ask)
+19:45:45 - BTC Holding PAPER DOWN to market resolution
+19:59:48 - BTC Waiting for market data
+20:00:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+20:00:00 - BTC Waiting for market data
+20:00:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142200-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142200-00-DOWN-1796093781
+20:00:08 - BTC PAPER DOWN closed | entry 0.48 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +260.0000 | held_to_resolution
+20:00:36 - BTC New PAPER session (KXBTC15M-26DEC142215-15, shard 2)
+20:00:36 - BTC Requesting AI analytics with 14.40 minutes remaining
+20:00:36 - BTC Requesting ANTHROPIC analysis and credit charge
+20:00:42 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=625 | tokens in/out/reasoning=9259/198/0
+20:00:42 - BTC AI reason | Price 45196.93 is 0.051% below the 45220.14 open with the live bar at its low and no lower wick. All four timeframes are bearish (score -5): 1M slope negative with R2 0.81, MACD histogram negative, EMAs bearishly stacked, 1M prior-20 low broken, and the adjusted spot is below raw. Oversold RSI (1M 21.7, 15M 28.6) and support at 45079.5 pose bounce risk with 868s left, but there is no rejection evidence yet, so continuation is favored.
+20:00:42 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142215-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:00:43 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.65 — placing PAPER order
+20:00:43 - BTC PAPER position confirmed | fill 0.65 | size 500 | simulated entry fees 0.0000 (current ask)
+20:00:43 - BTC Holding PAPER DOWN to market resolution
+20:14:39 - BTC Waiting for market data
+20:15:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+20:15:01 - BTC Waiting for market data
+20:15:04 - BTC PAPER DOWN closed | entry 0.65 | exit fill 0.00 | size 500 | simulated fees 0.0000 | net PnL -325.0000 | held_to_resolution
+20:15:07 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142215-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=UP | kalshi_result=yes | prediction_result=MISS | order_id=PAPER-KXBTC15M-26DEC142215-15-DOWN-1796991437
+20:15:37 - BTC New PAPER session (KXBTC15M-26DEC142230-30, shard 2)
+20:15:37 - BTC Requesting AI analytics with 14.38 minutes remaining
+20:15:37 - BTC Requesting ANTHROPIC analysis and credit charge
+20:15:45 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=596 | tokens in/out/reasoning=9282/425/210
+20:15:45 - BTC AI reason | Price is 0.044% below the active open with only 4% of the candle elapsed, so the gap is small, but the evidence leans down. The last three 1-minute bars fell after rejection at 45380.89, and the live bar sits at its low. Raw spot 20-bar slope is negative with R-squared 0.99. 15M, 1H and 6H are all bearish (EMAs stacked down, RSI 31-34, negative 1H/6H MACD histograms). 1M MACD and the prior green 15M bar show a bounce, but it is fading. Tiebreaker (below open) also gives DOWN.
+20:15:45 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142230-30 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:15:46 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.54 — placing PAPER order
+20:15:46 - BTC PAPER position confirmed | fill 0.54 | size 500 | simulated entry fees 0.0000 (current ask)
+20:15:46 - BTC Holding PAPER DOWN to market resolution
+20:29:38 - BTC Waiting for market data
+20:30:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+20:30:02 - BTC Waiting for market data
+20:30:11 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142230-30 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142230-30-DOWN-1797894718
+20:30:11 - BTC PAPER DOWN closed | entry 0.54 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +230.0000 | held_to_resolution
+20:30:37 - BTC New PAPER session (KXBTC15M-26DEC142245-45, shard 2)
+20:30:37 - BTC Requesting AI analytics with 14.38 minutes remaining
+20:30:37 - BTC Requesting ANTHROPIC analysis and credit charge
+20:30:43 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=583 | tokens in/out/reasoning=9290/189/0
+20:30:43 - BTC AI reason | Price 45246.10 is below the active open 45264.15 (-0.04%) with the candle at its low only 4% elapsed. Six consecutive red 1-minute bars, 1M MACD histogram negative, RSI 38, broke prior 20-bar 1M low. All four timeframes bearish (weighted score -4.25) with bearish EMA ordering and negative 1H/6H MACD. Oversold readings and support near 45079.5 pose bounce risk, but momentum and regime favor a close at or below the open.
+20:30:43 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142245-45 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:30:44 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.67 — placing PAPER order
+20:30:44 - BTC PAPER position confirmed | fill 0.67 | size 500 | simulated entry fees 0.0000 (current ask)
+20:30:44 - BTC Holding PAPER DOWN to market resolution
+20:44:57 - BTC Waiting for market data
+20:45:01 - BTC PAPER DOWN held to resolution | PnL settlement pending
+20:45:01 - BTC PAPER DOWN closed | entry 0.67 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +165.0000 | held_to_resolution
+20:45:03 - BTC New PAPER session (KXBTC15M-26DEC142300-00, shard 2)
+20:45:03 - BTC Requesting AI analytics with 14.95 minutes remaining
+20:45:03 - BTC Requesting ANTHROPIC analysis and credit charge
+20:45:09 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=562 | tokens in/out/reasoning=9291/139/0
+20:45:09 - BTC AI reason | Active 15m candle is at 45159.63 vs open 45264.15 (-0.231%, about 104.5 points) with 1 second remaining; 1-minute ATR is only ~20, so a reversal above the open is implausible. Price sits near the candle low (range position 0.05) with no upper wick, and all four timeframes are bearish (weighted trend score -5).
+20:45:09 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142300-00 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+20:45:10 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.54 — placing PAPER order
+20:45:10 - BTC PAPER position confirmed | fill 0.54 | size 500 | simulated entry fees 0.0000 (current ask)
+20:45:10 - BTC Holding PAPER DOWN to market resolution
+20:45:11 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142245-45 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142245-45-DOWN-1798792593
+20:59:37 - BTC Waiting for market data
+21:00:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+21:00:00 - BTC Waiting for market data
+21:00:06 - BTC PAPER DOWN closed | entry 0.54 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +230.0000 | held_to_resolution
+21:00:06 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142300-00 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142300-00-DOWN-1799658921
+21:00:35 - BTC New PAPER session (KXBTC15M-26DEC142315-15, shard 2)
+21:00:35 - BTC Requesting AI analytics with 14.42 minutes remaining
+21:00:35 - BTC Requesting ANTHROPIC analysis and credit charge
+21:00:46 - BTC ANTHROPIC Claude Fable 5.2 decision | DOWN | credits charged | remaining credit=533 | tokens in/out/reasoning=9283/470/261
+21:00:46 - BTC AI reason | Live candle is only +0.008% above its open with 3.7% elapsed, negligible versus 15M ATR of 0.37%, so the lead is easily reversed. All four timeframes are bearish (weighted score -4.5): 15M and 1H EMAs stacked down, negative MACD histograms, consistent negative regression slopes, last three 15M and four 1H bars red. The 1M bounce to 45199 was rejected with three red bars, and adjusted spot (45129.94) sits below the open. Oversold RSI and nearby support at 45079 are the main bounce risk.
+21:00:46 - MODEL PREDICTION AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142315-15 | predicted_direction=DOWN | obey_model=YES | planned_trade_direction=DOWN
+21:00:47 - BTC ANTHROPIC Claude Fable 5.2 chose DOWN | Obey_model=YES | trade side=DOWN | current ask 0.44 — placing PAPER order
+21:00:47 - BTC PAPER position confirmed | fill 0.44 | size 500 | simulated entry fees 0.0000 (current ask)
+21:00:47 - BTC Holding PAPER DOWN to market resolution
+21:14:43 - BTC Waiting for market data
+21:15:00 - BTC PAPER DOWN held to resolution | PnL settlement pending
+21:15:02 - BTC Waiting for market data
+21:15:09 - BTC PAPER DOWN closed | entry 0.44 | exit fill 1.00 | size 500 | simulated fees 0.0000 | net PnL +280.0000 | held_to_resolution
+21:15:11 - MODEL OUTCOME AUDIT | provider=ANTHROPIC | model=anthropic/claude-fable-5.2 | asset=BTC | market=KXBTC15M-26DEC142315-15 | predicted_direction=DOWN | trade_direction=DOWN | trade_status=PAPER_ORDER_PLACED | market_outcome=DOWN | kalshi_result=no | prediction_result=MATCH | order_id=PAPER-KXBTC15M-26DEC142315-15-DOWN-1800595421
